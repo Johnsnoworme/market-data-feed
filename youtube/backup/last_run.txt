@@ -1,5 +1,3 @@
-2026-11-28 22:10 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: j8EaDcK7Hc4 12시간 전 / 8WXUg04sqKg 1일 전 / HqQsZiSJFI8 2일 전
-   사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
-   ✅ 요약: 소수몽키 · j8EaDcK7Hc4 · 다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: mXceqqVdk-w 19시간 전 / BA3yOmLtZto 1일 전 / XE15SvL9NvE 2일 전
+2026-11-29 02:40 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: j8EaDcK7Hc4 16시간 전 / 8WXUg04sqKg 1일 전 / HqQsZiSJFI8 2일 전
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: mXceqqVdk-w 23시간 전 / BA3yOmLtZto 1일 전 / XE15SvL9NvE 2일 전
