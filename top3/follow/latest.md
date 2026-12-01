@@ -2,7 +2,7 @@
 
 > 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 42개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 120개 · 풀백 32개
+### 🏆 내 Top 3 — 추적 122개 · 풀백 32개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [OVV](https://finviz.com/quote.ashx?p=w&t=OVV) | Daily | 10-16 (6주 전) | 🔔 61.8~70% (마지막 방어선) | 69% | 62.5 | 68.77 ~ 62.31 (65.54) | -9.9% |
@@ -42,10 +42,10 @@
 > | [DKS](https://finviz.com/quote.ashx?p=w&t=DKS) | Daily | 11-24 (1주 전) | 🔔 30~38.2% | 32% | 150.55 | 151.36 ~ 133.53 (142.45) | -1.7% |
 > | [HPQ](https://finviz.com/quote.ashx?p=w&t=HPQ) | Daily | 11-26 (0주 전) | 🔔 30~38.2% | 33% | 30.66 | 30.83 ~ 28.62 (29.73) | -1.6% |
 
-> [!note]- 대기 65개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> CCI 30%, EFX 30%, ALNY 30%, RRC 29%, SNDK 29%, CRWD 28%, HTHT 27%, ICLR 25%, CART 25%, NU 24%, CSGP 24%, MSTR 22%, CRL 22%, MDLN 20%, SKM 20%, TU 20%, CDW 20%, PDD 19%, MANH 19%, CRDO 19%, ASTS 19%, NBIX 18%, TLN 18%, U 17%, MRNA 17%, QXO 16%, GPN 15%, RKT 15%, PCOR 13%, OKTA 12%, CHTR 11%, FWONA 11%, GEN 11%, REGN 11%, IDXX 11%, SKHY 11%, FROG 10%, LI 10%, KYMR 9%, XP 8%, ALLE 8%, SPOT 8%, ANT 7%, ASX 7%, ALAB 7%, PANW 7%, GMAB 6%, SAIL 6%, APP 6%, WIT 6%, SNY 6%, COHR 5%, R 4%, ACM 4%, ITUB 4%, BE 4%, GKOS 4%, BBD 3%, HOOD 2%, SMMT 2%, TTWO 1%, HDB 1%, PCVX 1%, ZS 1%, INSM 0%
+> [!note]- 대기 66개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> CCI 30%, EFX 30%, ALNY 30%, RRC 29%, CRWD 28%, HTHT 27%, ICLR 25%, CART 25%, NU 24%, CSGP 24%, MSTR 22%, CRL 22%, MDLN 20%, SKM 20%, TU 20%, CDW 20%, PDD 19%, MANH 19%, CRDO 19%, ASTS 19%, NBIX 18%, TLN 18%, U 17%, MRNA 17%, A 16%, QXO 16%, GPN 15%, RKT 15%, PCOR 13%, OKTA 12%, CHTR 11%, FWONA 11%, GEN 11%, REGN 11%, IDXX 11%, SKHY 11%, FROG 10%, LI 10%, KYMR 9%, XP 8%, ALLE 8%, SPOT 8%, ANT 7%, ASX 7%, ALAB 7%, PANW 7%, GMAB 6%, SAIL 6%, APP 6%, WIT 6%, SNY 6%, COHR 5%, R 4%, ACM 4%, ITUB 4%, BE 4%, GKOS 4%, BBD 3%, HOOD 2%, SMMT 2%, TTWO 1%, HDB 1%, PCVX 1%, ZS 1%, INSM 0%, NET 0%
 
-⚠️ 70% 이탈로 종료: CIEN, INIO, FLUT, PBF, HUBB, MTB, HALO, CRCL, EQNR, PAYP, WDC, SMCI, VG, LITE, SOFI, CLS, VRT, NXT, TEM, XYZ, IONQ, HUBS, AMD
+⚠️ 70% 이탈로 종료: CIEN, INIO, FLUT, PBF, HUBB, MTB, HALO, CRCL, EQNR, PAYP, WDC, SMCI, VG, LITE, SOFI, CLS, VRT, NXT, TEM, XYZ, IONQ, SNDK, HUBS, AMD
 
 ### 🧭 김종봉 후보 — 추적 33개 · 풀백 10개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |

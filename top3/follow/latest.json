@@ -2449,24 +2449,24 @@
       "ticker": "SNDK",
       "kind": "D",
       "src": "T",
-      "date": "2026-11-27",
+      "date": "2026-11-11",
       "name": "Sandisk Corp",
       "sector": "Technology",
-      "chg": "+6.81%",
-      "close": 89.83,
-      "high": 99.07,
-      "low": 67.02,
-      "retr": 28.8,
-      "zone": "🟢 고점 근처 (0~30%)",
+      "chg": "+13.69%",
+      "close": 94.39,
+      "high": 126.38,
+      "low": 100.5,
+      "retr": 123.6,
+      "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
-      "order": 1,
+      "order": 8,
       "lv": {
-        "30": 89.45,
-        "50": 83.04,
-        "70": 76.63
+        "30": 118.62,
+        "50": 113.44,
+        "70": 108.26
       },
-      "weeks": 0,
-      "since": 5.2,
+      "weeks": 2,
+      "since": -22.8,
       "kinds": [
         "D"
       ]
@@ -3330,6 +3330,32 @@
       ]
     },
     {
+      "ticker": "A",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-23",
+      "name": "Agilent Technologies Inc",
+      "sector": "Healthcare",
+      "chg": "+6.79%",
+      "close": 181.25,
+      "high": 188.99,
+      "low": 141.04,
+      "retr": 16.1,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 174.6,
+        "50": 165.01,
+        "70": 155.42
+      },
+      "weeks": 1,
+      "since": 3.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "UTHR",
       "kind": "D",
       "src": "T",
@@ -3876,6 +3902,58 @@
       ]
     },
     {
+      "ticker": "BE",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-30",
+      "name": "Bloom Energy Corporation",
+      "sector": "Energy",
+      "chg": "+18.03%",
+      "close": 192.42,
+      "high": 194.8,
+      "low": 136.88,
+      "retr": 4.1,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 177.42,
+        "50": 165.84,
+        "70": 154.26
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "NET",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-30",
+      "name": "Cloudflare Inc.",
+      "sector": "Technology",
+      "chg": "+11.78%",
+      "close": 331.75,
+      "high": 331.91,
+      "low": 233.62,
+      "retr": 0.2,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 302.42,
+        "50": 282.76,
+        "70": 263.11
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "PCVX",
       "kind": "D",
       "src": "T",
@@ -3952,33 +4030,7 @@
       "kinds": [
         "D"
       ]
-    },
-    {
-      "ticker": "BE",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-30",
-      "name": "Bloom Energy Corp",
-      "sector": "Industrials",
-      "chg": "+18.03%",
-      "close": 192.42,
-      "high": 194.8,
-      "low": 136.88,
-      "retr": 4.1,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 177.42,
-        "50": 165.84,
-        "70": 154.26
-      },
-      "weeks": 0,
-      "since": 0.0,
-      "kinds": [
-        "D"
-      ]
     }
   ],
-  "generated_utc": "2026-12-01T10:13:41.511994+00:00"
+  "generated_utc": "2026-12-01T10:52:51.327899+00:00"
 }
