@@ -2449,24 +2449,24 @@
       "ticker": "SNDK",
       "kind": "D",
       "src": "T",
-      "date": "2026-11-11",
+      "date": "2026-11-27",
       "name": "Sandisk Corp",
       "sector": "Technology",
-      "chg": "+13.69%",
-      "close": 94.39,
-      "high": 126.38,
-      "low": 100.5,
-      "retr": 123.6,
-      "zone": "⚠️ 70% 이탈 → 종료",
+      "chg": "+6.81%",
+      "close": 89.83,
+      "high": 99.07,
+      "low": 67.02,
+      "retr": 28.8,
+      "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
-      "order": 8,
+      "order": 1,
       "lv": {
-        "30": 118.62,
-        "50": 113.44,
-        "70": 108.26
+        "30": 89.45,
+        "50": 83.04,
+        "70": 76.63
       },
-      "weeks": 2,
-      "since": -22.8,
+      "weeks": 0,
+      "since": 5.2,
       "kinds": [
         "D"
       ]
@@ -2579,24 +2579,24 @@
       "ticker": "CBRS",
       "kind": "D",
       "src": "T",
-      "date": "2026-11-13",
+      "date": "2026-11-30",
       "name": "Cerebras Systems Inc",
       "sector": "Technology",
-      "chg": "+11.22%",
+      "chg": "+16.51%",
       "close": 99.56,
-      "high": 120.44,
+      "high": 100.94,
       "low": 77.84,
-      "retr": 49.0,
-      "zone": "🔔 38.2~50%",
-      "alert": true,
-      "order": 3,
+      "retr": 6.0,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
       "lv": {
-        "30": 107.66,
-        "50": 99.14,
-        "70": 90.62
+        "30": 94.01,
+        "50": 89.39,
+        "70": 84.77
       },
-      "weeks": 2,
-      "since": -8.4,
+      "weeks": 0,
+      "since": 0.0,
       "kinds": [
         "D"
       ]
@@ -3902,6 +3902,58 @@
       ]
     },
     {
+      "ticker": "PCVX",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-30",
+      "name": "Vaxcyte Inc",
+      "sector": "Healthcare",
+      "chg": "+26.12%",
+      "close": 65.04,
+      "high": 65.15,
+      "low": 55.08,
+      "retr": 1.1,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 62.13,
+        "50": 60.12,
+        "70": 58.1
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "MSTR",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-30",
+      "name": "Strategy Inc",
+      "sector": "Technology",
+      "chg": "+10.27%",
+      "close": 79.55,
+      "high": 82.18,
+      "low": 70.37,
+      "retr": 22.3,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 78.64,
+        "50": 76.28,
+        "70": 73.91
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "BE",
       "kind": "D",
       "src": "T",
@@ -3954,58 +4006,6 @@
       ]
     },
     {
-      "ticker": "PCVX",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-30",
-      "name": "Vaxcyte Inc",
-      "sector": "Healthcare",
-      "chg": "+22.34%",
-      "close": 65.04,
-      "high": 65.15,
-      "low": 55.08,
-      "retr": 1.1,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 62.13,
-        "50": 60.12,
-        "70": 58.1
-      },
-      "weeks": 0,
-      "since": 0.0,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
-      "ticker": "MSTR",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-30",
-      "name": "Strategy Inc",
-      "sector": "Technology",
-      "chg": "+8.18%",
-      "close": 79.55,
-      "high": 82.18,
-      "low": 70.37,
-      "retr": 22.3,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 78.64,
-        "50": 76.28,
-        "70": 73.91
-      },
-      "weeks": 0,
-      "since": 0.0,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "HOOD",
       "kind": "D",
       "src": "T",
@@ -4032,5 +4032,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-01T10:52:51.327899+00:00"
+  "generated_utc": "2026-12-01T11:10:36.457450+00:00"
 }
