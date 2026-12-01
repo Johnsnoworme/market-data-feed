@@ -781,14 +781,26 @@
   },
   "Ir0dWbfpb3Q": {
     "ch": "ssh",
-    "title": "“3.25% 인상” 올해만 3번째 금리인상 앞으로 ‘이렇게’ 될겁니다｜성상현의 매크로비욘드(박세익 대표 3부)",
-    "name": "2026-12-01 “3.25% 인상” 올해만 3번째 금리인상 앞으로 ‘이렇게’ 될겁니다｜성",
+    "title": "“이 3가지만 봐라” 내년 전망 바꾸겠습니다 그냥 반등 아니고 폭등입니다｜성상현의 매크로비욘드(박세익 대표 3부)",
+    "name": "2026-12-01 “이 3가지만 봐라” 내년 전망 바꾸겠습니다 그냥 반등 아니고 폭등입니다",
     "daily": "2026-12-02",
     "published_utc": "2026-12-01T10:01:32.643514+00:00",
-    "status": "stub",
-    "model": "",
+    "status": "done",
+    "model": "gemini-3.8-flash",
     "tries": 1,
-    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
-    "updated_utc": "2026-12-01T10:13:32+00:00"
+    "error": "",
+    "updated_utc": "2026-12-01T21:33:29+00:00"
+  },
+  "QA44lGfgc1s": {
+    "ch": "sosumonkey",
+    "title": "AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까",
+    "name": "2026-12-01 AI발 사이버 팬데믹 임박 월가 천재 레오폴드의 섬뜩한 경고, 현실될까",
+    "daily": "2026-12-02",
+    "published_utc": "2026-12-01T12:33:29.211452+00:00",
+    "status": "done",
+    "model": "gemini-3.8-flash",
+    "tries": 0,
+    "error": "",
+    "updated_utc": "2026-12-01T21:33:29+00:00"
   }
 }
