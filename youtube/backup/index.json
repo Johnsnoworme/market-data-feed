@@ -778,5 +778,17 @@
     "tries": 0,
     "error": "",
     "updated_utc": "2026-11-30T13:59:19+00:00"
+  },
+  "Ir0dWbfpb3Q": {
+    "ch": "ssh",
+    "title": "“3.25% 인상” 올해만 3번째 금리인상 앞으로 ‘이렇게’ 될겁니다｜성상현의 매크로비욘드(박세익 대표 3부)",
+    "name": "2026-12-01 “3.25% 인상” 올해만 3번째 금리인상 앞으로 ‘이렇게’ 될겁니다｜성",
+    "daily": "2026-12-02",
+    "published_utc": "2026-12-01T10:01:32.643514+00:00",
+    "status": "stub",
+    "model": "",
+    "tries": 1,
+    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
+    "updated_utc": "2026-12-01T10:13:32+00:00"
   }
 }
