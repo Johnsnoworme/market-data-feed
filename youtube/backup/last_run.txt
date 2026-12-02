@@ -1,6 +1,12 @@
-2026-12-01 21:33 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: QA44lGfgc1s 9시간 전 / 9L_pZIdg0B0 1일 전 / j8EaDcK7Hc4 3일 전
+2026-12-02 13:09 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: QA44lGfgc1s 1일 전 / 9L_pZIdg0B0 2일 전 / j8EaDcK7Hc4 4일 전
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: pemZVROoWSk 3시간 전 / Ir0dWbfpb3Q 1일 전 / o4I1ngJP6pE 2일 전
    사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
-   ✅ 요약: 소수몽키 · QA44lGfgc1s · AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: Ir0dWbfpb3Q 11시간 전 / o4I1ngJP6pE 1일 전 / Jth8TxC9PLU 2일 전
-   ✅ 요약: 성상현 (매크로비욘드) · Ir0dWbfpb3Q · “이 3가지만 봐라” 내년 전망 바꾸겠습니다 그냥 반등 아니고 폭등입니다｜성상현의 매크로비욘드(박세익 대표 3부)
+   Gemini 실패 pemZVROoWSk: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash 
+   ⏳ 대기: 성상현 (매크로비욘드) · pemZVROoWSk · 금리 급등에도 오르는 증시 반등의 진짜 이유는 ‘이것’｜성상현의 매크로비욘드 16-2
