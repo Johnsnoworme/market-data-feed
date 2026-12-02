@@ -1,6 +1,6 @@
-2026-12-02 13:09 UTC · Gemini 키 있음
+2026-12-02 17:02 UTC · Gemini 키 있음
 소수몽키: 목록 10개 읽음 · 위 3개: QA44lGfgc1s 1일 전 / 9L_pZIdg0B0 2일 전 / j8EaDcK7Hc4 4일 전
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: pemZVROoWSk 3시간 전 / Ir0dWbfpb3Q 1일 전 / o4I1ngJP6pE 2일 전
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: pemZVROoWSk 7시간 전 / Ir0dWbfpb3Q 1일 전 / o4I1ngJP6pE 2일 전
    사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
    Gemini 실패 pemZVROoWSk: gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -9,4 +9,3 @@
   "error": {
     "code": 404,
     "message": "This model models/gemini-2.5-flash 
-   ⏳ 대기: 성상현 (매크로비욘드) · pemZVROoWSk · 금리 급등에도 오르는 증시 반등의 진짜 이유는 ‘이것’｜성상현의 매크로비욘드 16-2
