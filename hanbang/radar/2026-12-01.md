@@ -69,13 +69,13 @@
 | 4 | [INSM](https://finviz.com/quote.ashx?t=INSM&p=w) | 🧬 AI 바이오·헬스 🐕 중형 | 🧭김종봉 (11월4주) | 🟢 고점 근처 (0%) | +46%p | -17% | 7 | 🟡 적자·고성장 | 4 |
 | 5 | [U](https://finviz.com/quote.ashx?t=U&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (11월1주) · 🦅드러켄밀러 26Q3 늘림 | 🟢 고점 근처 (4%) | +36%p | +0% | 4 | 🟡 적자·고성장 | 3 |
 | 6 | [TLN](https://finviz.com/quote.ashx?t=TLN&p=w) | ⚡ 전력·에너지 병목 🐕 중형 | 🏆Top3 D (10월1주) | 🟢 고점 근처 (10%) | +35%p | -13% | 4 | 🟡 적자·고성장 | 2 |
-| 7 | [OKTA](https://finviz.com/quote.ashx?t=OKTA&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (11월3주) | 🟢 고점 근처 (29%) | +29%p | -11% | 8 | ✅ 숫자 좋음 | 4 |
+| 7 | [OKTA](https://finviz.com/quote.ashx?t=OKTA&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (11월3주) | 🟢 고점 근처 (29%) | +29%p | -11% | 7 | ✅ 숫자 좋음 | 4 |
 | 8 | [FROG](https://finviz.com/quote.ashx?t=FROG&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🧭김종봉 (11월2주) | 🟢 고점 근처 (17%) | +28%p | -3% | 1 | 🟡 적자·고성장 | 2 |
 | 9 | [SNY](https://finviz.com/quote.ashx?t=SNY&p=w) | 🧬 AI 바이오·헬스 🐘 대형 | 🏆Top3 D (11월4주) | 🟢 고점 근처 (4%) | +27%p | -0% | 7 | ✅ 숫자 좋음 | 4 |
 | 10 | [CRL](https://finviz.com/quote.ashx?t=CRL&p=w) | 🧬 AI 바이오·헬스 🐕 중형 | 🏆Top3 D (10월3주) | 🟢 고점 근처 (23%) | +27%p | -8% | 4 | ✅ 숫자 좋음 | 2 |
 | 11 | [TSLA](https://finviz.com/quote.ashx?t=TSLA&p=w) | 🤖 피지컬 AI·EV 🐘 대형 | ⭐워치 1군 | 🟢 고점 근처 (9%) | +24%p | -13% | 4 | ❌ 숫자 약함 | 3 |
 | 12 | [P](https://finviz.com/quote.ashx?t=P&p=w) | 🔌 AI 인프라 (메모리·광·부품) 🐕 중형 | 🏆Top3 D (11월3주) | 🟢 고점 근처 (19%) | +24%p | -29% | 3 | ✅ 숫자 좋음 | 2 |
-| 13 | [REGN](https://finviz.com/quote.ashx?t=REGN&p=w) | 🧬 AI 바이오·헬스 🐘 대형 | 🏆Top3 D (10월5주) | 🟢 고점 근처 (8%) | +24%p | -1% | 5 | ✅ 숫자 좋음 | 3 |
+| 13 | [REGN](https://finviz.com/quote.ashx?t=REGN&p=w) | 🧬 AI 바이오·헬스 🐘 대형 | 🏆Top3 D (10월5주) | 🟢 고점 근처 (8%) | +24%p | -1% | 6 | ✅ 숫자 좋음 | 3 |
 | 14 | [MANH](https://finviz.com/quote.ashx?t=MANH&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (10월2주) | 🟢 고점 근처 (13%) | +22%p | -3% | 8 | ✅ 숫자 좋음 | 4 |
 | 15 | [FWONA](https://finviz.com/quote.ashx?t=FWONA&p=w) | 🌐 AI 플랫폼·인터넷 🐕 중형 | 🏆Top3 D (11월1주) | 🟢 고점 근처 (8%) | +22%p | -1% | 6 | ✅ 숫자 좋음 | 3 |
 
@@ -180,18 +180,19 @@
 | [RRC](https://finviz.com/quote.ashx?t=RRC&p=w) | 🧭김종봉 | 2026-10-30 | 🟢 고점 근처 (24%) | 8/10 | +27%p |
 | [ROP](https://finviz.com/quote.ashx?t=ROP&p=w) | 🧭김종봉 | 2026-10-30 | 🟢 고점 근처 (12%) | 8/10 | +21%p |
 | [NBIX](https://finviz.com/quote.ashx?t=NBIX&p=w) | 🏆D | 2026-11-03 | 🟢 고점 근처 (18%) | 8/10 | +12%p |
-| [OKTA](https://finviz.com/quote.ashx?t=OKTA&p=w) | 🏆D | 2026-11-18 | 🟢 고점 근처 (29%) | 8/10 | +29%p |
 | [CART](https://finviz.com/quote.ashx?t=CART&p=w) | 🏆D | 2026-10-23 | 🟢 고점 근처 (24%) | 7/10 | +19%p |
 | [WCN](https://finviz.com/quote.ashx?t=WCN&p=w) | 🧭김종봉 | 2026-10-23 | 🟢 고점 근처 (30%) | 7/10 | +16%p |
 | [PCOR](https://finviz.com/quote.ashx?t=PCOR&p=w) | 🧭김종봉 | 2026-11-06 | 🟢 고점 근처 (0%) | 7/10 | +37%p |
 | [LNG](https://finviz.com/quote.ashx?t=LNG&p=w) | 🧭김종봉 | 2026-11-13 | 🟢 고점 근처 (2%) | 7/10 | +14%p |
 | [ACM](https://finviz.com/quote.ashx?t=ACM&p=w) | 🧭김종봉 | 2026-11-20 | 🟢 고점 근처 (2%) | 7/10 | +34%p |
+| [OKTA](https://finviz.com/quote.ashx?t=OKTA&p=w) | 🏆D | 2026-11-18 | 🟢 고점 근처 (29%) | 7/10 | +29%p |
 | [INSM](https://finviz.com/quote.ashx?t=INSM&p=w) | 🧭김종봉 | 2026-11-27 | 🟢 고점 근처 (0%) | 7/10 | +46%p |
 | [HDB](https://finviz.com/quote.ashx?t=HDB&p=w) | 🏆D | 2026-11-20 | 🟢 고점 근처 (8%) | 7/10 | +28%p |
 | [KYMR](https://finviz.com/quote.ashx?t=KYMR&p=w) | 🧭김종봉 | 2026-11-27 | 🟢 고점 근처 (6%) | 7/10 | +51%p |
 | [SNY](https://finviz.com/quote.ashx?t=SNY&p=w) | 🏆D | 2026-11-24 | 🟢 고점 근처 (4%) | 7/10 | +27%p |
 | [GKOS](https://finviz.com/quote.ashx?t=GKOS&p=w) | 🧭김종봉 | 2026-11-20 | 🟢 고점 근처 (3%) | 6/10 | +55%p |
 | [ICLR](https://finviz.com/quote.ashx?t=ICLR&p=w) | 🧭김종봉 | 2026-10-30 | 🟢 고점 근처 (13%) | 6/10 | +32%p |
+| [REGN](https://finviz.com/quote.ashx?t=REGN&p=w) | 🏆D | 2026-10-30 | 🟢 고점 근처 (8%) | 6/10 | +24%p |
 | [IDXX](https://finviz.com/quote.ashx?t=IDXX&p=w) | 🏆D | 2026-11-02 | 🟢 고점 근처 (10%) | 6/10 | +35%p |
 | [FWONA](https://finviz.com/quote.ashx?t=FWONA&p=w) | 🏆D | 2026-11-05 | 🟢 고점 근처 (8%) | 6/10 | +22%p |
 | [TTWO](https://finviz.com/quote.ashx?t=TTWO&p=w) | 🏆D | 2026-11-10 | 🟢 고점 근처 (4%) | 6/10 | +16%p |
@@ -202,7 +203,6 @@
 | [MRNA](https://finviz.com/quote.ashx?t=MRNA&p=w) | 🏆D | 2026-10-09 | 🟢 고점 근처 (19%) | 5/10 | +60%p |
 | [CTSH](https://finviz.com/quote.ashx?t=CTSH&p=w) | 🧭김종봉 | 2026-10-16 | 🟢 고점 근처 (29%) | 5/10 | +5%p |
 | [HAS](https://finviz.com/quote.ashx?t=HAS&p=w) | 🧭김종봉 | 2026-10-23 | 🟢 고점 근처 (26%) | 5/10 | +25%p |
-| [REGN](https://finviz.com/quote.ashx?t=REGN&p=w) | 🏆D | 2026-10-30 | 🟢 고점 근처 (8%) | 5/10 | +24%p |
 | [GPN](https://finviz.com/quote.ashx?t=GPN&p=w) | 🏆D | 2026-11-20 | 🟢 고점 근처 (22%) | 5/10 | +9%p |
 | [FERG](https://finviz.com/quote.ashx?t=FERG&p=w) | 🧭김종봉 | 2026-11-13 | 🟢 고점 근처 (14%) | 5/10 | +24%p |
 | [TU](https://finviz.com/quote.ashx?t=TU&p=w) | 🧭김종봉 | 2026-11-20 | 🟢 고점 근처 (22%) | 5/10 | +15%p |
