@@ -1,9 +1,9 @@
 # Market Data
 
-> 마지막 업데이트: 2026-12-03 21:12:12 UTC (데이터 출처: Finviz)
+> 마지막 업데이트: 2026-12-03 21:32:07 UTC (데이터 출처: Finviz)
 
 ## Fear & Greed Index
-46.9 / 100 (Neutral)
+47.2 / 100 (Neutral)
 
 ## Daily Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
@@ -19,7 +19,7 @@
 | :--- | :--- | :--- | :--- |
 | [SMMT](https://finviz.com/quote.ashx?t=SMMT) | Summit Therapeutics Inc | Healthcare | +167.42% |
 | [QNT](https://finviz.com/quote.ashx?t=QNT) | Quantinuum Inc | Technology | +72.82% |
-| [BE](https://finviz.com/quote.ashx?t=BE) | Bloom Energy Corp | Industrials | +48.68% |
+| [BE](https://finviz.com/quote.ashx?t=BE) | Bloom Energy Corp | Industrials | +48.59% |
 
 👉 [Finviz Weekly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf1w)
 
