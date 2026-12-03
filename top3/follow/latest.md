@@ -1,6 +1,6 @@
 # 🔔 풀백 추적 — 2026-12-03 뉴욕 종가 (8주)
 
-> 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 48개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
+> 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 47개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
 ### 🏆 내 Top 3 — 추적 124개 · 풀백 34개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
@@ -45,16 +45,15 @@
 > | [XP](https://finviz.com/quote.ashx?p=w&t=XP) | Daily | 11-27 (0주 전) | 🔔 30~38.2% | 35% | 16.1 | 16.34 ~ 14.45 (15.39) | -5.2% |
 
 > [!note]- 대기 70개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> ARM 29%, UTHR 28%, CART 26%, TTWO 25%, ALAB 23%, HTHT 22%, U 22%, FN 20%, SNDK 19%, RKT 19%, HOOD 18%, APP 18%, HPQ 17%, MRNA 16%, OKTA 16%, UMC 16%, A 15%, MPWR 14%, SITM 14%, CRL 13%, CRWV 12%, HDB 12%, GPN 12%, ASTS 11%, WIT 11%, ICLR 11%, ALNY 11%, CHTR 10%, NET 10%, GKOS 10%, IDXX 10%, MANH 9%, CRWD 8%, DCI 8%, ACM 8%, CDW 8%, QXO 8%, FDXF 7%, FROG 7%, PANW 7%, BE 7%, SNY 7%, SKM 6%, CBRS 6%, ASX 6%, R 6%, COHR 6%, NBIX 6%, ALLE 5%, NBIS 5%, ESLT 5%, ZS 4%, KYMR 4%, SKHY 4%, GEN 4%, ANT 4%, REGN 4%, GMAB 4%, SPOT 4%, QNT 4%, SAIL 4%, IONQ 4%, P 4%, ENLT 3%, FWONA 2%, SMMT 2%, PCOR 1%, INSM 1%, NTSK 1%, ARGX 0%
+> ARM 29%, UTHR 28%, CART 26%, TTWO 25%, ALAB 23%, HTHT 22%, U 22%, FN 20%, RKT 19%, HOOD 18%, APP 18%, HPQ 17%, MRNA 16%, OKTA 16%, UMC 16%, A 15%, MPWR 14%, SITM 14%, CRL 13%, CRWV 12%, HDB 12%, GPN 12%, ASTS 11%, WIT 11%, ICLR 11%, ALNY 11%, CHTR 10%, NET 10%, GKOS 10%, IDXX 10%, MANH 9%, CRWD 8%, DCI 8%, ACM 8%, CDW 8%, QXO 8%, FDXF 7%, FROG 7%, BE 7%, PANW 7%, SNY 7%, SKM 6%, CBRS 6%, ASX 6%, R 6%, COHR 6%, NBIX 6%, ALLE 5%, NBIS 5%, SNDK 5%, ESLT 5%, ZS 4%, KYMR 4%, SKHY 4%, GEN 4%, ANT 4%, REGN 4%, GMAB 4%, SPOT 4%, QNT 4%, SAIL 4%, IONQ 4%, P 4%, ENLT 3%, FWONA 2%, SMMT 2%, PCOR 1%, INSM 1%, NTSK 1%, ARGX 0%
 
 ⚠️ 70% 이탈로 종료: FLUT, PBF, FCNCA, MTB, HALO, CRCL, EQNR, PAYP, WDC, SMCI, VG, INIO, LITE, SOFI, CLS, VRT, NXT, HUBS, STLA, MSTR
 
-### 🧭 김종봉 후보 — 추적 33개 · 풀백 14개
+### 🧭 김종봉 후보 — 추적 32개 · 풀백 13개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [FICO](https://finviz.com/quote.ashx?p=w&t=FICO) | 주간 | 10-23 (5주 전) | 🔔 61.8~70% (마지막 방어선) | 68% | 663.2 | 756.08 ~ 658.92 (707.5) | -18.7% |
 | [TXG](https://finviz.com/quote.ashx?p=w&t=TXG) | 주간 | 10-09 (7주 전) | 🔔 50~61.8% | 52% | 59.69 | 77.83 ~ 44.51 (61.17) | -26.0% |
-| [DINO](https://finviz.com/quote.ashx?p=w&t=DINO) | 주간 | 10-09 (7주 전) | 🔔 50~61.8% | 51% | 91.39 | 106.92 ~ 77.88 (92.4) | -24.3% |
 | [MPC](https://finviz.com/quote.ashx?p=w&t=MPC) | 주간 | 10-09 (7주 전) | 🔔 38.2~50% | 43% | 375.78 | 411.43 ~ 303.2 (357.31) | -17.2% |
 | [VLO](https://finviz.com/quote.ashx?p=w&t=VLO) | 주간 | 10-09 (7주 전) | 🔔 38.2~50% | 43% | 356.86 | 388.04 ~ 292.31 (340.18) | -17.4% |
 | [ESLT](https://finviz.com/quote.ashx?p=w&t=ESLT) | 주간 | 10-16 (6주 전) | 🔔 38.2~50% | 49% | 734.52 | 765.5 ~ 699.32 (732.41) | -2.8% |
@@ -62,11 +61,11 @@
 | [VEEV](https://finviz.com/quote.ashx?p=w&t=VEEV) | 주간 | 10-09 (7주 전) | 🔔 30~38.2% | 33% | 267.48 | 273.31 ~ 203.07 (238.19) | -9.7% |
 | [TRU](https://finviz.com/quote.ashx?p=w&t=TRU) | 주간 | 10-23 (5주 전) | 🔔 30~38.2% | 33% | 76.57 | 77.23 ~ 67.88 (72.56) | -5.9% |
 | [EFX](https://finviz.com/quote.ashx?p=w&t=EFX) | 주간 | 10-23 (5주 전) | 🔔 30~38.2% | 32% | 177.07 | 178.45 ~ 154.53 (166.49) | -2.6% |
+| [WCN](https://finviz.com/quote.ashx?p=w&t=WCN) | 주간 | 10-23 (5주 전) | 🔔 30~38.2% | 38% | 178.03 | 182.03 ~ 161.6 (171.82) | -4.4% |
 
-> [!note]- 나머지 풀백 4개
+> [!note]- 나머지 풀백 3개
 > | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 > | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
-> | [WCN](https://finviz.com/quote.ashx?p=w&t=WCN) | 주간 | 10-23 (5주 전) | 🔔 30~38.2% | 38% | 178.03 | 182.03 ~ 161.6 (171.82) | -4.4% |
 > | [RRC](https://finviz.com/quote.ashx?p=w&t=RRC) | 주간 | 10-30 (4주 전) | 🔔 30~38.2% | 30% | 50.26 | 50.27 ~ 41.42 (45.84) | -8.0% |
 > | [TU](https://finviz.com/quote.ashx?p=w&t=TU) | 주간 | 11-20 (1주 전) | 🔔 30~38.2% | 35% | 10.01 | 10.18 ~ 8.73 (9.46) | -9.6% |
 > | [DKS](https://finviz.com/quote.ashx?p=w&t=DKS) | 주간 | 11-27 (0주 전) | 🔔 30~38.2% | 37% | 147.78 | 151.1 ~ 132.91 (142.0) | -10.1% |
