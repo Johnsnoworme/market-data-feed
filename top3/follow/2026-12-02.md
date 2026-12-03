@@ -29,9 +29,8 @@
 > | [NU](https://finviz.com/quote.ashx?p=w&t=NU) | Daily | 11-13 (2주 전) | 🔔 38.2~50% | 44% | 12.5 | 12.82 ~ 11.9 (12.36) | -5.4% |
 > | [MOH](https://finviz.com/quote.ashx?p=w&t=MOH) | Daily | 11-16 (2주 전) | 🔔 38.2~50% | 48% | 206.95 | 216.86 ~ 194.66 (205.76) | -11.2% |
 > | [ARM](https://finviz.com/quote.ashx?p=w&t=ARM) | Daily | 11-17 (2주 전) | 🔔 38.2~50% | 43% | 173.82 | 179.27 ~ 162.75 (171.01) | -5.2% |
-> | [NVDA](https://finviz.com/quote.ashx?p=w&t=NVDA) | Daily | 11-23 (1주 전) | 🔔 38.2~50% | 42% | 151.72 | 157.4 ~ 138.6 (148.0) | -8.1% |
+> | [NVDA](https://finviz.com/quote.ashx?p=w&t=NVDA) | Daily | 11-23 (1주 전) | 🔔 38.2~50% | 42% | 151.72 | 157.15 ~ 138.38 (147.76) | -7.9% |
 > | [CRDO](https://finviz.com/quote.ashx?p=w&t=CRDO) | Daily | 11-23 (1주 전) | 🔔 38.2~50% | 42% | 113.02 | 117.23 ~ 103.55 (110.39) | -7.7% |
-> | [ITUB](https://finviz.com/quote.ashx?p=w&t=ITUB) | Daily | 11-26 (0주 전) | 🔔 38.2~50% | 38% | 7.35 | 7.46 ~ 6.92 (7.19) | +6.8% |
 > | [CSGP](https://finviz.com/quote.ashx?p=w&t=CSGP) | Daily | 10-08 (7주 전) | 🔔 30~38.2% | 32% | 32.55 | 32.71 ~ 28.81 (30.76) | +9.2% |
 > | [CCI](https://finviz.com/quote.ashx?p=w&t=CCI) | Daily | 10-09 (7주 전) | 🔔 30~38.2% | 35% | 83.68 | 85.05 ~ 73.77 (79.41) | +5.1% |
 > | [HUM](https://finviz.com/quote.ashx?p=w&t=HUM) | Daily | 10-09 (7주 전) | 🔔 30~38.2% | 32% | 432.21 | 434.51 ~ 396.7 (415.61) | +0.3% |
@@ -44,10 +43,11 @@
 > | [ALAB](https://finviz.com/quote.ashx?p=w&t=ALAB) | Daily | 11-23 (1주 전) | 🔔 30~38.2% | 38% | 207.54 | 212.86 ~ 186.73 (199.79) | -6.6% |
 > | [DKS](https://finviz.com/quote.ashx?p=w&t=DKS) | Daily | 11-24 (1주 전) | 🔔 30~38.2% | 38% | 147.88 | 151.36 ~ 133.53 (142.45) | -3.5% |
 > | [LI](https://finviz.com/quote.ashx?p=w&t=LI) | Daily | 11-26 (0주 전) | 🔔 30~38.2% | 38% | 11.77 | 11.95 ~ 11.04 (11.5) | -0.9% |
+> | [ITUB](https://finviz.com/quote.ashx?p=w&t=ITUB) | Daily | 11-26 (0주 전) | 🔔 30~38.2% | 38% | 7.35 | 7.46 ~ 6.92 (7.19) | +6.9% |
 > | [BBD](https://finviz.com/quote.ashx?p=w&t=BBD) | Daily | 11-27 (0주 전) | 🔔 30~38.2% | 37% | 2.64 | 2.69 ~ 2.42 (2.56) | -5.7% |
 
 > [!note]- 대기 70개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> SNDK 40% 📏, FN 30%, TRU 28%, HAS 28%, PDD 27%, SITM 26%, XP 26%, EFX 26%, RRC 25%, ESLT 24%, CART 24%, TU 24%, CRWD 23%, OKTA 22%, MSTR 20%, P 18%, ALNY 18%, DCI 18%, HTHT 16%, ASX 16%, QXO 15%, ENLT 14%, SAIL 14%, SKHY 14%, CDW 13%, FDXF 13%, MRNA 13%, GPN 13%, HPQ 13%, CBRS 12%, CRL 11%, ICLR 11%, FROG 11%, CRWV 11%, A 11%, COHR 9%, GKOS 8%, WIT 8%, CHTR 8%, RKT 8%, NET 8%, ACM 8%, APP 7%, ANT 7%, ARGX 7%, MANH 7%, U 7%, TTWO 7%, ALLE 7%, BE 7%, PANW 7%, IDXX 6%, ASTS 6%, SKM 5%, REGN 5%, QNT 5%, HDB 5%, NBIX 5%, GMAB 3%, HOOD 3%, KYMR 2%, SNY 2%, GEN 1%, FWONA 1%, INSM 1%, SMMT 1%, SPOT 1%, ZS 1%, PCOR 0%, R 0%
+> FN 30%, TRU 28%, SNDK 28%, HAS 28%, PDD 27%, SITM 26%, XP 26%, EFX 26%, RRC 25%, ESLT 24%, CART 24%, TU 24%, CRWD 23%, OKTA 22%, MSTR 20%, P 18%, DCI 18%, ALNY 18%, HTHT 16%, ASX 16%, QXO 15%, ENLT 14%, SKHY 14%, SAIL 14%, CDW 13%, FDXF 13%, MRNA 13%, GPN 13%, HPQ 13%, CBRS 12%, CRL 11%, ICLR 11%, FROG 11%, CRWV 11%, A 11%, COHR 9%, GKOS 8%, WIT 8%, CHTR 8%, RKT 8%, NET 8%, ACM 8%, APP 7%, ANT 7%, ARGX 7%, MANH 7%, U 7%, TTWO 7%, ALLE 7%, BE 7%, PANW 7%, IDXX 6%, SKM 6%, ASTS 6%, REGN 5%, QNT 5%, HDB 5%, NBIX 5%, GMAB 3%, HOOD 3%, KYMR 2%, SNY 2%, GEN 1%, SMMT 1%, FWONA 1%, INSM 1%, SPOT 1%, ZS 1%, PCOR 0%, R 0%
 
 ⚠️ 70% 이탈로 종료: FLUT, PBF, MTB, HALO, CRCL, PAYP, WDC, SMCI, INIO, LITE, SOFI, CLS, VRT, NXT, HUBS, AMD, PCVX
 
