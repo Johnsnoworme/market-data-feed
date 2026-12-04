@@ -829,14 +829,14 @@
   },
   "WuV5yxZNnzg": {
     "ch": "ssh",
-    "title": "곧 인생 걸 기회가 온다 2027년 증시 전망｜성상현의 매크로비욘드(박세익 대표 풀버전)",
-    "name": "2026-12-04 곧 인생 걸 기회가 온다 2027년 증시 전망｜성상현의 매크로비욘드(박세",
+    "title": "금리인상이 불러올 미래 ‘이때’가 마지막 기회다｜성상현의 매크로비욘드(박세익 대표 풀버전)",
+    "name": "2026-12-04 금리인상이 불러올 미래 ‘이때’가 마지막 기회다｜성상현의 매크로비욘드(박",
     "daily": "2026-12-05",
     "published_utc": "2026-12-04T09:54:34.702140+00:00",
-    "status": "stub",
-    "model": "",
+    "status": "done",
+    "model": "gemini-3.8-flash",
     "tries": 1,
-    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
-    "updated_utc": "2026-12-04T10:49:34+00:00"
+    "error": "",
+    "updated_utc": "2026-12-04T22:36:54+00:00"
   }
 }
