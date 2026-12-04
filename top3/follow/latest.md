@@ -44,10 +44,10 @@
 > | [DKS](https://finviz.com/quote.ashx?p=w&t=DKS) | Daily | 11-24 (1주 전) | 🔔 30~38.2% | 38% | 147.78 | 151.36 ~ 133.53 (142.45) | -3.5% |
 > | [XP](https://finviz.com/quote.ashx?p=w&t=XP) | Daily | 11-27 (1주 전) | 🔔 30~38.2% | 35% | 16.1 | 16.34 ~ 14.45 (15.39) | -5.2% |
 
-> [!note]- 대기 72개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> ARM 29%, UTHR 28%, CART 26%, BSBR 25%, TTWO 25%, ALAB 23%, HTHT 22%, U 22%, FN 20%, RKT 19%, HOOD 18%, APP 18%, HPQ 17%, MRNA 16%, OKTA 16%, UMC 16%, A 15%, MPWR 14%, SITM 14%, CRL 13%, S 13%, CRWV 12%, HDB 12%, GPN 12%, ASTS 11%, WIT 11%, ALNY 11%, ICLR 11%, CHTR 10%, NET 10%, GKOS 10%, IDXX 10%, MANH 9%, CRWD 8%, DCI 8%, ACM 8%, CDW 8%, QXO 8%, FDXF 7%, FROG 7%, PANW 7%, BE 7%, SNY 7%, SKM 6%, CBRS 6%, ASX 6%, R 6%, COHR 6%, NBIX 6%, ALLE 5%, NBIS 5%, SNDK 5%, ESLT 5%, ZS 4%, ANT 4%, KYMR 4%, SKHY 4%, GEN 4%, REGN 4%, GMAB 4%, SPOT 4%, QNT 4%, IONQ 4%, SAIL 4%, P 4%, ENLT 3%, FWONA 2%, SMMT 2%, PCOR 1%, INSM 1%, NTSK 1%, ARGX 0%
+> [!note]- 대기 71개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> ARM 29%, UTHR 28%, CART 26%, BSBR 25%, TTWO 25%, ALAB 23%, HTHT 22%, U 22%, FN 20%, RKT 19%, HOOD 18%, APP 18%, HPQ 17%, MRNA 16%, OKTA 16%, UMC 16%, A 15%, MPWR 14%, SITM 14%, CRL 13%, S 13%, CRWV 12%, HDB 12%, GPN 12%, ASTS 11%, WIT 11%, ALNY 11%, ICLR 11%, CHTR 10%, NET 10%, GKOS 10%, IDXX 10%, MANH 9%, CRWD 8%, DCI 8%, ACM 8%, CDW 8%, QXO 8%, FDXF 7%, FROG 7%, PANW 7%, BE 7%, SNY 7%, SKM 6%, CBRS 6%, ASX 6%, R 6%, COHR 6%, NBIX 6%, ALLE 5%, NBIS 5%, ESLT 5%, ZS 4%, ANT 4%, KYMR 4%, SKHY 4%, GEN 4%, REGN 4%, GMAB 4%, SPOT 4%, QNT 4%, IONQ 4%, SAIL 4%, P 4%, ENLT 3%, FWONA 2%, SMMT 2%, PCOR 1%, INSM 1%, NTSK 1%, ARGX 0%
 
-⚠️ 70% 이탈로 종료: FCNCA, MTB, PBF, HALO, CRCL, EQNR, PAYP, WDC, SMCI, VG, INIO, LITE, SOFI, CLS, VRT, NXT, HUBS, STLA, MSTR
+⚠️ 70% 이탈로 종료: FCNCA, MTB, PBF, HALO, CRCL, EQNR, PAYP, WDC, SMCI, VG, INIO, LITE, SOFI, CLS, VRT, NXT, SNDK, HUBS, STLA, MSTR
 
 ### 🧭 김종봉 후보 — 추적 33개 · 풀백 14개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
