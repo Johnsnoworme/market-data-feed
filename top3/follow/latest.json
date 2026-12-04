@@ -994,7 +994,7 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-03",
-      "name": "Quantinuum Inc",
+      "name": "Quantinuum Inc.",
       "sector": "Technology",
       "chg": "+27.64%",
       "close": 56.15,
@@ -1141,6 +1141,32 @@
       },
       "weeks": 6,
       "since": -9.9,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "CART",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-10-23",
+      "name": "Maplebear Inc",
+      "sector": "Consumer Cyclical",
+      "chg": "+9.21%",
+      "close": 56.82,
+      "high": 62.0,
+      "low": 42.03,
+      "retr": 25.9,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 56.01,
+        "50": 52.01,
+        "70": 48.02
+      },
+      "weeks": 6,
+      "since": 0.7,
       "kinds": [
         "D"
       ]
@@ -2034,7 +2060,7 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-03",
-      "name": "IonQ Inc",
+      "name": "IonQ Inc.",
       "sector": "Technology",
       "chg": "+20.32%",
       "close": 34.64,
@@ -2319,24 +2345,24 @@
       "ticker": "SNDK",
       "kind": "D",
       "src": "T",
-      "date": "2026-11-27",
+      "date": "2026-11-11",
       "name": "Sandisk Corp",
       "sector": "Technology",
-      "chg": "+6.81%",
-      "close": 101.12,
-      "high": 102.91,
-      "low": 67.02,
-      "retr": 5.0,
-      "zone": "🟢 고점 근처 (0~30%)",
+      "chg": "+13.69%",
+      "close": 94.39,
+      "high": 126.38,
+      "low": 100.5,
+      "retr": 123.6,
+      "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
-      "order": 1,
+      "order": 8,
       "lv": {
-        "30": 92.14,
-        "50": 84.97,
-        "70": 77.79
+        "30": 118.62,
+        "50": 113.44,
+        "70": 108.26
       },
-      "weeks": 1,
-      "since": 18.5,
+      "weeks": 3,
+      "since": -22.8,
       "kinds": [
         "D"
       ]
@@ -3980,6 +4006,32 @@
       ]
     },
     {
+      "ticker": "NTSK",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-03",
+      "name": "Netskope Inc.",
+      "sector": "Technology",
+      "chg": "+30.76%",
+      "close": 37.03,
+      "high": 37.25,
+      "low": 13.31,
+      "retr": 0.9,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 30.07,
+        "50": 25.28,
+        "70": 20.49
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "S",
       "kind": "D",
       "src": "T",
@@ -4082,33 +4134,7 @@
       "kinds": [
         "D"
       ]
-    },
-    {
-      "ticker": "NTSK",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-03",
-      "name": "Netskope Inc",
-      "sector": "Technology",
-      "chg": "+30.76%",
-      "close": 37.03,
-      "high": 37.25,
-      "low": 13.31,
-      "retr": 0.9,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 30.07,
-        "50": 25.28,
-        "70": 20.49
-      },
-      "weeks": 0,
-      "since": 0.0,
-      "kinds": [
-        "D"
-      ]
     }
   ],
-  "generated_utc": "2026-12-04T11:34:22.303561+00:00"
+  "generated_utc": "2026-12-04T11:41:34.115836+00:00"
 }
