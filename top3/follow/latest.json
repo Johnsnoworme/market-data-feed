@@ -2345,24 +2345,24 @@
       "ticker": "SNDK",
       "kind": "D",
       "src": "T",
-      "date": "2026-11-11",
+      "date": "2026-11-27",
       "name": "Sandisk Corp",
       "sector": "Technology",
-      "chg": "+13.69%",
-      "close": 94.39,
-      "high": 126.38,
-      "low": 100.5,
-      "retr": 123.6,
-      "zone": "⚠️ 70% 이탈 → 종료",
+      "chg": "+6.81%",
+      "close": 101.12,
+      "high": 102.91,
+      "low": 67.02,
+      "retr": 5.0,
+      "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
-      "order": 8,
+      "order": 1,
       "lv": {
-        "30": 118.62,
-        "50": 113.44,
-        "70": 108.26
+        "30": 92.14,
+        "50": 84.97,
+        "70": 77.79
       },
-      "weeks": 3,
-      "since": -22.8,
+      "weeks": 1,
+      "since": 18.5,
       "kinds": [
         "D"
       ]
@@ -4006,6 +4006,84 @@
       ]
     },
     {
+      "ticker": "S",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-03",
+      "name": "SentinelOne Inc",
+      "sector": "Technology",
+      "chg": "+12.54%",
+      "close": 26.58,
+      "high": 27.66,
+      "low": 19.07,
+      "retr": 12.6,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 25.08,
+        "50": 23.36,
+        "70": 21.65
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "BSBR",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-03",
+      "name": "Banco Santander (Brasil) SA ADR",
+      "sector": "Financial",
+      "chg": "+11.24%",
+      "close": 4.88,
+      "high": 5.05,
+      "low": 4.38,
+      "retr": 25.4,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 4.85,
+        "50": 4.72,
+        "70": 4.58
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "BAP",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-03",
+      "name": "Credicorp Ltd",
+      "sector": "Financial",
+      "chg": "+6.99%",
+      "close": 351.24,
+      "high": 369.91,
+      "low": 331.93,
+      "retr": 49.2,
+      "zone": "🔔 38.2~50%",
+      "alert": true,
+      "order": 3,
+      "lv": {
+        "30": 358.52,
+        "50": 350.92,
+        "70": 343.32
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "NTSK",
       "kind": "D",
       "src": "T",
@@ -4032,5 +4110,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-04T05:07:57.417031+00:00"
+  "generated_utc": "2026-12-04T10:44:05.803615+00:00"
 }
