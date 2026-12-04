@@ -56,7 +56,8 @@
 | 32 | [FICO](https://finviz.com/quote.ashx?t=FICO&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🧭김종봉 (10월4주) · 🟢공포 레이더 | 🔔 62~70% 방어선 (68%) | -34%p | -64% | 6 | ✅ 숫자 좋음 | 4 |
 | 33 | [HOOD](https://finviz.com/quote.ashx?t=HOOD&p=w) | 🪙 크립토·토큰화·금융 인프라 🐘 대형 | ⭐워치 1군 · 🏆Top3 D (11월5주) | 🟢 고점 근처 (18%) | -35%p | -47% | 1 | ✅ 숫자 좋음 | 4 |
 | 34 | [NBIS](https://finviz.com/quote.ashx?t=NBIS&p=w) | 🌐 AI 플랫폼·인터넷 🐕 중형 | 🏆Top3 D (11월3주) | 🟢 고점 근처 (5%) | -39%p | -60% | 0 | ✅ 숫자 좋음 | 2 |
-| 35 | [ASTS](https://finviz.com/quote.ashx?t=ASTS&p=w) | 🔌 AI 인프라 (메모리·광·부품) 🐕 중형 | 🏆Top3 D (11월4주) | 🟢 고점 근처 (11%) | -45%p | -77% | 1 | 🟡 적자·고성장 | 2 |
+| 35 | [SNDK](https://finviz.com/quote.ashx?t=SNDK&p=w) | 🔌 AI 인프라 (메모리·광·부품) 🐘 대형 | ⭐워치 2군 | ⚠️ 70% 이탈 (73%) | -42%p | -65% | 1 | ✅ 숫자 좋음 | 2 |
+| 36 | [ASTS](https://finviz.com/quote.ashx?t=ASTS&p=w) | 🔌 AI 인프라 (메모리·광·부품) 🐕 중형 | 🏆Top3 D (11월4주) | 🟢 고점 근처 (11%) | -45%p | -77% | 1 | 🟡 적자·고성장 | 2 |
 
 ## ⏳ 강하지만 아직 자리 아님 (기다림 · 3개월 QQQ 대비 강한 순)
 | # | 티커 | 테마·크기 | 출처 (언제) | 풀백 위치 | 3개월 QQQ 대비 | 고점 대비 | 🧲 | 숫자 | 점수 |
@@ -77,7 +78,7 @@
 | 14 | [MPWR](https://finviz.com/quote.ashx?t=MPWR&p=w) | 🧠 AI 칩·장비 🐘 대형 | 🏆Top3 D (11월2주) | 🟢 고점 근처 (14%) | +27%p | -14% | 3 | ✅ 숫자 좋음 | 2 |
 | 15 | [U](https://finviz.com/quote.ashx?t=U&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (11월1주) · 🦅드러켄밀러 26Q3 늘림 | 🟢 고점 근처 (22%) | +26%p | -6% | 4 | 🟡 적자·고성장 | 3 |
 
-> 🙈 18개월 지도 테마 밖이라 숨김 40개 (워치리스트는 예외)
+> 🙈 18개월 지도 테마 밖이라 숨김 41개 (워치리스트는 예외)
 
 > 🗑️ 숫자 게이트에서 걸러짐 (흑자+성장 아님): ZS(적자 · 매출 +20%), SMMT(적자), KYMR(적자), SAIL(적자 · 매출 +17%), IDXX(흑자 · 매출 +10% · 순이익(분기) +16%), PCOR(적자 · 매출 +19%), ICLR(흑자 · 매출 -3%), ALLE(흑자 · 매출 +10% · 순이익(분기) +17%), A(흑자 · 매출 +10% · 순이익(분기) +4%), TME(흑자 · 매출 +6% · 순이익(분기) +0%), UTHR(흑자 · 매출 +4% · 순이익(분기) -24%), CPNG(적자 · 매출 +8%), ERIC(흑자 · 매출 +6% · 순이익(분기) -48%), FISV(—), PDD(흑자 · 매출 +0% · 순이익(분기) +1%), TU(적자 · 매출 -1%), KLAR(적자 · 매출 +12%), CHTR(흑자 · 매출 +9%), HPQ(흑자 · 매출 +9% · 순이익(분기) -3%), LI(적자 · 매출 +5%), TXG(적자 · 매출 +1%), BSX(흑자 · 매출 +1% · 순이익(분기) -23%), PCVX(적자), CW(흑자 · 매출 +10% · 순이익(분기) +11%), TLK(흑자 · 매출 +3% · 순이익(분기) -16%)
 
@@ -123,13 +124,13 @@
 | [MSFT](https://finviz.com/quote.ashx?t=MSFT&p=w) | 🔔 38~50% (43%) | -16% | -2%p | 3/10 | 🔔 눌림 구간 |
 | [ORCL](https://finviz.com/quote.ashx?t=ORCL&p=w) | ⬇️ 1파 저점 아래 (130%) | -56% | -24%p | 1/10 | 🟢 크게 빠짐 |
 | [PANW](https://finviz.com/quote.ashx?t=PANW&p=w) | 🟢 고점 근처 (7%) | +0% | +45%p | 6/10 | 🔥 지수보다 강함 |
+| [SNDK](https://finviz.com/quote.ashx?t=SNDK&p=w) | ⚠️ 70% 이탈 (73%) | -65% | -42%p | 1/10 | 🟢 크게 빠짐 |
 | [TEM](https://finviz.com/quote.ashx?t=TEM&p=w) | 🔔 50~62% (60%) | -25% | +5%p | 1/10 | 🔔 눌림 구간 |
 | [TSM](https://finviz.com/quote.ashx?t=TSM&p=w) | ⚠️ 70% 이탈 (87%) | -23% | -3%p | 0/10 |  |
 
 ## 🧲 추적 중 (🏆 Top 3 · 🧭 김종봉) — 신호 이후 풀백 위치
 | 티커 | 출처 | 신호일 | 풀백 위치 (신호 기준) | 🧲 | 3개월 QQQ 대비 |
 | :--- | :--- | :--- | :--- | ---: | ---: |
-| [CSGP](https://finviz.com/quote.ashx?t=CSGP&p=w) | 🏆D | 2026-10-08 | 🔔 30~38% (32%) | 8/10 | +9%p |
 | [HUBB](https://finviz.com/quote.ashx?t=HUBB&p=w) | 🏆D | 2026-10-12 | 🔔 50~62% (54%) | 8/10 | +6%p |
 | [CCI](https://finviz.com/quote.ashx?t=CCI&p=w) | 🏆D | 2026-10-09 | 🔔 30~38% (38%) | 7/10 | +15%p |
 | [OVV](https://finviz.com/quote.ashx?t=OVV&p=w) | 🏆D | 2026-10-16 | 🔔 62~70% 방어선 (70%) | 7/10 | +1%p |
@@ -165,6 +166,7 @@
 | [DINO](https://finviz.com/quote.ashx?t=DINO&p=w) | 🧭김종봉 | 2026-10-09 | 🔔 50~62% (51%) | 2/10 | -7%p |
 | [FTAI](https://finviz.com/quote.ashx?t=FTAI&p=w) | 🏆D | 2026-10-29 | 🔔 30~38% (36%) | 2/10 | -1%p |
 | [AMD](https://finviz.com/quote.ashx?t=AMD&p=w) | 🏆D | 2026-11-12 | 🔔 50~62% (54%) | 2/10 | +14%p |
+| [ITUB](https://finviz.com/quote.ashx?t=ITUB&p=w) | 🏆D | 2026-11-26 | 🔔 50~62% (54%) | 2/10 | -7%p |
 | [TEM](https://finviz.com/quote.ashx?t=TEM&p=w) | 🏆D | 2026-11-02 | 🔔 50~62% (60%) | 1/10 | +5%p |
 | [NVDA](https://finviz.com/quote.ashx?t=NVDA&p=w) | 🏆D | 2026-11-23 | 🔔 38~50% (44%) | 1/10 | -28%p |
 | [CRDO](https://finviz.com/quote.ashx?t=CRDO&p=w) | 🏆D | 2026-11-23 | 🔔 38~50% (41%) | 0/10 | -25%p |
