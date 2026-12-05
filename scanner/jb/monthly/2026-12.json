@@ -1,0 +1,67 @@
+{
+  "month": "2026-12",
+  "tickers": {
+    "NTSK": {
+      "name": "Netskope Inc.",
+      "sector": "Technology",
+      "first": "12/04",
+      "weeks": [
+        "12/04"
+      ],
+      "last": "12/04",
+      "score": 34.3,
+      "up": 54.2,
+      "near": true
+    },
+    "PRAX": {
+      "name": "Praxis Precision Medicines Inc.",
+      "sector": "Health Care",
+      "first": "12/04",
+      "weeks": [
+        "12/04"
+      ],
+      "last": "12/04",
+      "score": 23.1,
+      "up": 30.6,
+      "near": true
+    },
+    "KYMR": {
+      "name": "Kymera Therapeutics Inc.",
+      "sector": "Health Care",
+      "first": "12/04",
+      "weeks": [
+        "12/04"
+      ],
+      "last": "12/04",
+      "score": 21.6,
+      "up": 49.5,
+      "near": true
+    },
+    "ARGX": {
+      "name": "argenx SE",
+      "sector": "Health Care",
+      "first": "12/04",
+      "weeks": [
+        "12/04"
+      ],
+      "last": "12/04",
+      "score": 20.8,
+      "up": 28.3,
+      "near": true
+    },
+    "BAH": {
+      "name": "Booz Allen Hamilton Holding Corporation",
+      "sector": "Consumer Discretionary",
+      "first": "12/04",
+      "weeks": [
+        "12/04"
+      ],
+      "last": "12/04",
+      "score": 18.9,
+      "up": 26.5,
+      "near": true
+    }
+  },
+  "version": 3,
+  "last_week": "2026-12-04"
+}

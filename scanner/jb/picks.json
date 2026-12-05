@@ -175,7 +175,7 @@
     "sector": "Consumer Discretionary"
   },
   "KYMR": {
-    "date": "2026-11-27",
+    "date": "2026-12-04",
     "name": "Kymera Therapeutics Inc.",
     "sector": "Health Care"
   },
@@ -193,5 +193,25 @@
     "date": "2026-11-27",
     "name": "BridgeBio Pharma Inc.",
     "sector": "Health Care"
+  },
+  "NTSK": {
+    "date": "2026-12-04",
+    "name": "Netskope Inc.",
+    "sector": "Technology"
+  },
+  "PRAX": {
+    "date": "2026-12-04",
+    "name": "Praxis Precision Medicines Inc.",
+    "sector": "Health Care"
+  },
+  "ARGX": {
+    "date": "2026-12-04",
+    "name": "argenx SE",
+    "sector": "Health Care"
+  },
+  "BAH": {
+    "date": "2026-12-04",
+    "name": "Booz Allen Hamilton Holding Corporation",
+    "sector": "Consumer Discretionary"
   }
 }

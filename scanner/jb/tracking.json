@@ -1478,8 +1478,8 @@
   "KYMR": {
     "name": "Kymera Therapeutics Inc.",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27",
-    "expires": "2027-01-22",
+    "last_seen": "2026-12-04",
+    "expires": "2027-01-29",
     "kind": "🎯",
     "status": "active",
     "last_zone": ""
@@ -1507,6 +1507,42 @@
     "first_seen": "2026-11-27",
     "last_seen": "2026-11-27",
     "expires": "2027-01-22",
+    "kind": "🎯",
+    "status": "active",
+    "last_zone": ""
+  },
+  "NTSK": {
+    "name": "Netskope Inc.",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "expires": "2027-01-29",
+    "kind": "🎯",
+    "status": "active",
+    "last_zone": ""
+  },
+  "PRAX": {
+    "name": "Praxis Precision Medicines Inc.",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "expires": "2027-01-29",
+    "kind": "🎯",
+    "status": "active",
+    "last_zone": ""
+  },
+  "ARGX": {
+    "name": "argenx SE",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "expires": "2027-01-29",
+    "kind": "🎯",
+    "status": "active",
+    "last_zone": ""
+  },
+  "BAH": {
+    "name": "Booz Allen Hamilton Holding Corporation",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "expires": "2027-01-29",
     "kind": "🎯",
     "status": "active",
     "last_zone": ""
