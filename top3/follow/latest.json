@@ -1328,6 +1328,32 @@
       ]
     },
     {
+      "ticker": "INIO",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-10-26",
+      "name": "Innio NV",
+      "sector": "Industrials",
+      "chg": "+9.34%",
+      "close": 14.89,
+      "high": 18.74,
+      "low": 14.58,
+      "retr": 92.5,
+      "zone": "⚠️ 70% 이탈 → 종료",
+      "alert": false,
+      "order": 8,
+      "lv": {
+        "30": 17.49,
+        "50": 16.66,
+        "70": 15.83
+      },
+      "weeks": 5,
+      "since": -10.5,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "LITE",
       "kind": "D",
       "src": "T",
@@ -4240,5 +4266,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-05T04:25:51.620559+00:00"
+  "generated_utc": "2026-12-05T04:43:23.132287+00:00"
 }
