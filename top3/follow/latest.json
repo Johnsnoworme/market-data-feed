@@ -1744,6 +1744,32 @@
       ]
     },
     {
+      "ticker": "XYZ",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-04",
+      "name": "Block Inc",
+      "sector": "Technology",
+      "chg": "+15.30%",
+      "close": 76.94,
+      "high": 89.39,
+      "low": 72.28,
+      "retr": 72.8,
+      "zone": "⚠️ 70% 이탈 → 종료",
+      "alert": false,
+      "order": 8,
+      "lv": {
+        "30": 84.26,
+        "50": 80.84,
+        "70": 77.41
+      },
+      "weeks": 4,
+      "since": -12.2,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "APP",
       "kind": "D",
       "src": "T",
@@ -4032,5 +4058,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-05T09:45:24.186297+00:00"
+  "generated_utc": "2026-12-05T11:06:59.409601+00:00"
 }
