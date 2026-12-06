@@ -2576,6 +2576,32 @@
       ]
     },
     {
+      "ticker": "PANW",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-18",
+      "name": "Palo Alto Networks Inc",
+      "sector": "Technology",
+      "chg": "+9.44%",
+      "close": 466.61,
+      "high": 474.29,
+      "low": 301.28,
+      "retr": 4.4,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 422.39,
+        "50": 387.79,
+        "70": 353.18
+      },
+      "weeks": 2,
+      "since": 37.3,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "CRWD",
       "kind": "D",
       "src": "T",
@@ -3828,7 +3854,7 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-04",
-      "name": "DocuSign Inc.",
+      "name": "DocuSign Inc",
       "sector": "Technology",
       "chg": "+15.07%",
       "close": 88.28,
@@ -3880,7 +3906,7 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-04",
-      "name": "Fortinet Inc.",
+      "name": "Fortinet Inc",
       "sector": "Technology",
       "chg": "+8.31%",
       "close": 178.25,
@@ -4058,5 +4084,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-06T03:29:48.366224+00:00"
+  "generated_utc": "2026-12-06T03:59:45.968375+00:00"
 }
