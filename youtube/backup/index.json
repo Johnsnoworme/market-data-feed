@@ -850,5 +850,29 @@
     "tries": 0,
     "error": "",
     "updated_utc": "2026-12-06T12:13:26+00:00"
+  },
+  "DiU9UPPbcgE": {
+    "ch": "sosumonkey",
+    "title": "AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들",
+    "name": "2026-12-07 AI 때문에 기존 보안 다 무용지물 AI발 보안 대교체 사이클의 수혜주들",
+    "daily": "2026-12-08",
+    "published_utc": "2026-12-07T11:50:37.257412+00:00",
+    "status": "stub",
+    "model": "",
+    "tries": 1,
+    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
+    "updated_utc": "2026-12-07T13:50:37+00:00"
+  },
+  "2qttrsFx--Q": {
+    "ch": "ssh",
+    "title": "2027년 AI 2차 랠리 한국 반도체의 반등 가능성은?｜성상현의 매크로비욘드",
+    "name": "2026-12-07 2027년 AI 2차 랠리 한국 반도체의 반등 가능성은｜성상현의 매크로비",
+    "daily": "2026-12-08",
+    "published_utc": "2026-12-07T10:50:37.257412+00:00",
+    "status": "stub",
+    "model": "",
+    "tries": 1,
+    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
+    "updated_utc": "2026-12-07T13:50:37+00:00"
   }
 }

@@ -1,3 +1,20 @@
-2026-12-07 02:54 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: QT9ED8rawtQ 2일 전 / QA44lGfgc1s 5일 전 / 9L_pZIdg0B0 6일 전
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: pwj5Apl_BzE 16시간 전 / WuV5yxZNnzg 2일 전 / pemZVROoWSk 4일 전
+2026-12-07 13:50 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: DiU9UPPbcgE 2시간 전 / QT9ED8rawtQ 3일 전 / QA44lGfgc1s 6일 전
+   사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
+   Gemini 실패 DiU9UPPbcgE: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash 
+   ⏳ 대기: 소수몽키 · DiU9UPPbcgE · AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: 2qttrsFx--Q 3시간 전 / pwj5Apl_BzE 1일 전 / WuV5yxZNnzg 3일 전
+   Gemini 실패 2qttrsFx--Q: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash 
+   ⏳ 대기: 성상현 (매크로비욘드) · 2qttrsFx--Q · 2027년 AI 2차 랠리 한국 반도체의 반등 가능성은?｜성상현의 매크로비욘드
