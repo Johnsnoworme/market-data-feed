@@ -1881,10 +1881,10 @@
       "name": "SiTime Corp",
       "sector": "Technology",
       "chg": "+17.44%",
-      "close": 424.31,
+      "close": 141.44,
       "high": 448.52,
       "low": 423.39,
-      "retr": 96.3,
+      "retr": 1222.2,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -4084,5 +4084,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-06T09:26:57.966174+00:00"
+  "generated_utc": "2026-12-07T02:43:59.206829+00:00"
 }
