@@ -857,11 +857,11 @@
     "name": "2026-12-07 AI 때문에 기존 보안 다 무용지물 AI발 보안 대교체 사이클의 수혜주들",
     "daily": "2026-12-08",
     "published_utc": "2026-12-07T11:50:37.257412+00:00",
-    "status": "stub",
-    "model": "",
+    "status": "done",
+    "model": "gemini-flash-latest",
     "tries": 2,
-    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
-    "updated_utc": "2026-12-07T13:50:37+00:00"
+    "error": "",
+    "updated_utc": "2026-12-08T07:18:17+00:00"
   },
   "2qttrsFx--Q": {
     "ch": "ssh",
@@ -871,8 +871,8 @@
     "published_utc": "2026-12-07T10:50:37.257412+00:00",
     "status": "stub",
     "model": "",
-    "tries": 2,
-    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
+    "tries": 3,
+    "error": "gemini-3.8-flash: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
     "updated_utc": "2026-12-07T13:50:37+00:00"
   }
 }

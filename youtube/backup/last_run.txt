@@ -1,18 +1,12 @@
-2026-12-08 04:29 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: DiU9UPPbcgE 17시간 전 / QT9ED8rawtQ 3일 전 / QA44lGfgc1s 6일 전
+2026-12-08 07:18 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: DiU9UPPbcgE 20시간 전 / QT9ED8rawtQ 3일 전 / QA44lGfgc1s 6일 전
    사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
-   Gemini 실패 DiU9UPPbcgE: gemini-3.8-flash: HTTP 503 {
+   ✅ 요약: 소수몽키 · DiU9UPPbcgE · AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: 2qttrsFx--Q 21시간 전 / pwj5Apl_BzE 1일 전 / WuV5yxZNnzg 3일 전
+   Gemini 실패 2qttrsFx--Q: gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash 
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: 2qttrsFx--Q 18시간 전 / pwj5Apl_BzE 1일 전 / WuV5yxZNnzg 3일 전
-   Gemini 실패 2qttrsFx--Q: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, | gemini-2.5-flash: HTTP 404 {
   "error": {
     "code": 404,
     "message": "This model models/gemini-2.5-flash 
