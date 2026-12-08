@@ -2527,24 +2527,24 @@
       "ticker": "SAIL",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "name": "Sailpoint Inc",
       "sector": "Technology",
-      "chg": "+5.56%",
+      "chg": "+10.35%",
       "close": 23.57,
-      "high": 27.86,
-      "low": 16.62,
-      "retr": 38.2,
-      "zone": "🔔 30~38.2%",
+      "high": 27.35,
+      "low": 17.95,
+      "retr": 40.2,
+      "zone": "🔔 38.2~50%",
       "alert": true,
-      "order": 2,
+      "order": 3,
       "lv": {
-        "30": 24.49,
-        "50": 22.24,
-        "70": 19.99
+        "30": 24.53,
+        "50": 22.65,
+        "70": 20.77
       },
       "weeks": 0,
-      "since": -10.3,
+      "since": 0.0,
       "kinds": [
         "D"
       ]
@@ -3593,24 +3593,24 @@
       "ticker": "ENLT",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-01",
+      "date": "2026-12-07",
       "name": "Enlight Renewable Energy Ltd",
       "sector": "Utilities",
-      "chg": "+8.10%",
+      "chg": "+5.26%",
       "close": 74.67,
-      "high": 78.7,
+      "high": 76.43,
       "low": 58.76,
-      "retr": 20.2,
+      "retr": 10.0,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
       "lv": {
-        "30": 72.72,
-        "50": 68.73,
-        "70": 64.74
+        "30": 71.13,
+        "50": 67.59,
+        "70": 64.06
       },
-      "weeks": 1,
-      "since": 6.8,
+      "weeks": 0,
+      "since": 0.0,
       "kinds": [
         "D"
       ]
@@ -3954,6 +3954,32 @@
       ]
     },
     {
+      "ticker": "PKX",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-07",
+      "name": "POSCO Holdings Inc ADR",
+      "sector": "Basic Materials",
+      "chg": "+7.96%",
+      "close": 50.15,
+      "high": 50.45,
+      "low": 44.6,
+      "retr": 5.1,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 48.7,
+        "50": 47.52,
+        "70": 46.35
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "RBLX",
       "kind": "D",
       "src": "T",
@@ -4006,5 +4032,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-08T08:33:41.064545+00:00"
+  "generated_utc": "2026-12-08T12:20:46.778985+00:00"
 }
