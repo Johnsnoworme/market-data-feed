@@ -2,7 +2,7 @@
 
 > 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 47개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 123개 · 풀백 42개
+### 🏆 내 Top 3 — 추적 122개 · 풀백 42개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [HALO](https://finviz.com/quote.ashx?p=w&t=HALO) | Daily | 10-14 (7주 전) | 🔔 61.8~70% (마지막 방어선) | 63% | 101.15 | 118.33 ~ 97.42 (107.88) | -13.4% |
@@ -52,8 +52,8 @@
 > | [BSBR](https://finviz.com/quote.ashx?p=w&t=BSBR) | Daily | 12-03 (0주 전) | 🔔 30~38.2% | 36% | 4.81 | 4.85 ~ 4.58 (4.72) | -1.4% |
 > | [IONQ](https://finviz.com/quote.ashx?p=w&t=IONQ) | Daily | 12-04 (0주 전) | 🔔 30~38.2% | 31% | 31.21 | 31.44 ~ 25.06 (28.25) | +0.7% |
 
-> [!note]- 대기 56개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> TU 29%, PDD 28%, NBIX 27%, TRU 26%, CART 26%, QXO 26%, HAS 25%, MDLN 25%, EFX 24%, ZS 24%, CRL 24%, FROG 23%, APP 23%, ANT 23%, U 22%, FTNT 22%, KYMR 21%, GPN 21%, TTWO 21%, ESLT 20%, DOCU 18%, NET 17%, GMAB 17%, HTHT 17%, MOD 17%, ALNY 16%, RKT 15%, R 13%, ICLR 13%, WIT 12%, PANW 12%, SKM 12%, NTSK 11%, GEN 11%, PCOR 10%, RBLX 10%, S 10%, ENLT 10%, ALLE 9%, AKAM 9%, COIN 9%, A 8%, SNY 8%, CDW 8%, IDXX 7%, SPOT 6%, FWONA 5%, PKX 5%, GKOS 5%, ARGX 5%, HDB 5%, SMMT 3%, CHTR 3%, ACM 2%, INSM 1%, REGN 1%
+> [!note]- 대기 55개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> TU 29%, PDD 28%, NBIX 27%, TRU 26%, CART 26%, HAS 25%, MDLN 25%, EFX 24%, ZS 24%, CRL 24%, FROG 23%, APP 23%, ANT 23%, U 22%, FTNT 22%, KYMR 21%, GPN 21%, TTWO 21%, ESLT 20%, DOCU 18%, NET 17%, GMAB 17%, HTHT 17%, MOD 17%, ALNY 16%, RKT 15%, R 13%, ICLR 13%, WIT 12%, PANW 12%, SKM 12%, NTSK 11%, GEN 11%, PCOR 10%, RBLX 10%, S 10%, ENLT 10%, ALLE 9%, AKAM 9%, COIN 9%, A 8%, SNY 8%, CDW 8%, IDXX 7%, SPOT 6%, FWONA 5%, PKX 5%, GKOS 5%, ARGX 5%, HDB 5%, SMMT 3%, CHTR 3%, ACM 2%, INSM 1%, REGN 1%
 
 ⚠️ 70% 이탈로 종료: PBF, CRCL, OVV, EQNR, PAYP, WDC, SMCI, VG, INIO, LITE, SOFI, CLS, VRT, NXT, FN, HUBS, AMD, AVGO, ARM, NVDA, ALAB, CRDO, STLA, MSTR, PCVX
 

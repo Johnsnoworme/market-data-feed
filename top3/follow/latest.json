@@ -1822,32 +1822,6 @@
       ]
     },
     {
-      "ticker": "QXO",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-25",
-      "name": "QXO Inc.",
-      "sector": "Consumer Discretionary",
-      "chg": "+8.62%",
-      "close": 11.91,
-      "high": 12.56,
-      "low": 10.04,
-      "retr": 25.8,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 11.8,
-        "50": 11.3,
-        "70": 10.8
-      },
-      "weeks": 1,
-      "since": -0.5,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "COHR",
       "kind": "D",
       "src": "T",
@@ -4032,5 +4006,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-08T12:20:46.778985+00:00"
+  "generated_utc": "2026-12-08T13:38:48.399053+00:00"
 }
