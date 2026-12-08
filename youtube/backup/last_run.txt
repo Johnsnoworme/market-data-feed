@@ -1,12 +1,19 @@
-2026-12-08 07:18 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: DiU9UPPbcgE 20시간 전 / QT9ED8rawtQ 3일 전 / QA44lGfgc1s 6일 전
+2026-12-08 14:40 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: P_W08C0kiOc 3시간 전 / DiU9UPPbcgE 1일 전 / QT9ED8rawtQ 4일 전
    사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
-   ✅ 요약: 소수몽키 · DiU9UPPbcgE · AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: 2qttrsFx--Q 21시간 전 / pwj5Apl_BzE 1일 전 / WuV5yxZNnzg 3일 전
-   Gemini 실패 2qttrsFx--Q: gemini-3.8-flash: HTTP 429 {
+   Gemini 실패 P_W08C0kiOc: gemini-3.8-flash: HTTP 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, | gemini-2.5-flash: HTTP 404 {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash 
+   ⏳ 대기: 소수몽키 · P_W08C0kiOc · 빌게이츠가 쇼크 시점까지 찍었다? 섬뜩한 경고의 숨은 수혜주들
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: XXjL8d-IkT0 금리 5%에도 끄떡없다. 버틸 성장주의 조건｜성상현의 매크로비욘드 풀버전 / 2qttrsFx--Q 1일 전 / pwj5Apl_BzE 2일 전
+   Gemini 실패 2qttrsFx--Q: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
   "error": {
     "code": 404,
     "message": "This model models/gemini-2.5-flash 
