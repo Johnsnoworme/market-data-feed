@@ -1,6 +1,6 @@
 # Market Data
 
-> 마지막 업데이트: 2026-12-08 07:18:01 UTC (데이터 출처: Finviz)
+> 마지막 업데이트: 2026-12-08 07:40:30 UTC (데이터 출처: Finviz)
 
 ## Fear & Greed Index
 32.0 / 100 (Fear)
@@ -18,8 +18,8 @@
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
 | [SMMT](https://finviz.com/quote.ashx?t=SMMT) | Summit Therapeutics Inc | Healthcare | +39.59% |
+| [QNT](https://finviz.com/quote.ashx?t=QNT) | Quantinuum Inc | Technology | +36.59% |
 | [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +32.06% |
-| [S](https://finviz.com/quote.ashx?t=S) | SentinelOne Inc | Technology | +24.45% |
 
 👉 [Finviz Weekly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf1w)
 
@@ -28,6 +28,6 @@
 | :--- | :--- | :--- | :--- |
 | [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +106.87% |
 | [SMMT](https://finviz.com/quote.ashx?t=SMMT) | Summit Therapeutics Inc | Healthcare | +100.78% |
-| [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +61.33% |
+| [QNT](https://finviz.com/quote.ashx?t=QNT) | Quantinuum Inc | Technology | +69.25% |
 
 👉 [Finviz Monthly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf4w)
