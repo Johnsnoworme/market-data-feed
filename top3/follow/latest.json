@@ -28,32 +28,6 @@
       ]
     },
     {
-      "ticker": "HALO",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-10-14",
-      "name": "Halozyme Therapeutics Inc",
-      "sector": "Healthcare",
-      "chg": "+6.57%",
-      "close": 100.62,
-      "high": 134.0,
-      "low": 81.75,
-      "retr": 63.9,
-      "zone": "🔔 61.8~70% (마지막 방어선)",
-      "alert": true,
-      "order": 5,
-      "lv": {
-        "30": 118.33,
-        "50": 107.88,
-        "70": 97.42
-      },
-      "weeks": 8,
-      "since": -13.9,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "ESLT",
       "kind": "D",
       "src": "T",
@@ -2940,6 +2914,32 @@
       ]
     },
     {
+      "ticker": "STLA",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-24",
+      "name": "Stellantis N.V",
+      "sector": "Consumer Cyclical",
+      "chg": "+4.07%",
+      "close": 3.24,
+      "high": 3.99,
+      "low": 3.34,
+      "retr": 115.4,
+      "zone": "⚠️ 70% 이탈 → 종료",
+      "alert": false,
+      "order": 8,
+      "lv": {
+        "30": 3.79,
+        "50": 3.66,
+        "70": 3.53
+      },
+      "weeks": 2,
+      "since": -5.8,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "SNY",
       "kind": "D",
       "src": "T",
@@ -3954,5 +3954,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-09T07:05:09.121554+00:00"
+  "generated_utc": "2026-12-09T07:43:40.085357+00:00"
 }
