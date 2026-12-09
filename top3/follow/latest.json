@@ -1540,8 +1540,8 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-08",
-      "name": "Applovin Corp",
-      "sector": "Communication Services",
+      "name": "Applovin Corporation",
+      "sector": "Technology",
       "chg": "+11.40%",
       "close": 433.38,
       "high": 436.3,
@@ -1826,8 +1826,8 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-08",
-      "name": "Charter Communications Inc",
-      "sector": "Communication Services",
+      "name": "Charter Communications Inc.",
+      "sector": "Telecommunications",
       "chg": "+11.48%",
       "close": 178.39,
       "high": 184.0,
@@ -3668,6 +3668,32 @@
       ]
     },
     {
+      "ticker": "MOD",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-07",
+      "name": "Modexus Solutions Inc",
+      "sector": "Industrials",
+      "chg": "+32.59%",
+      "close": 204.57,
+      "high": 209.51,
+      "low": 87.84,
+      "retr": 4.1,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 173.01,
+        "50": 148.67,
+        "70": 124.34
+      },
+      "weeks": 0,
+      "since": 8.2,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "FTNT",
       "kind": "D",
       "src": "T",
@@ -3932,8 +3958,8 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-08",
-      "name": "Freedom Holding Corp",
-      "sector": "Financial",
+      "name": "Freedom Holding Corp.",
+      "sector": "Finance",
       "chg": "+20.68%",
       "close": 172.6,
       "high": 175.57,
@@ -3954,5 +3980,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-09T07:54:17.255086+00:00"
+  "generated_utc": "2026-12-09T13:36:43.757854+00:00"
 }
