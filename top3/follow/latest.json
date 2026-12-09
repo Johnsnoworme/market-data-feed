@@ -548,6 +548,32 @@
       ]
     },
     {
+      "ticker": "QNT",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-03",
+      "name": "Quantinuum Inc.",
+      "sector": "Technology",
+      "chg": "+27.64%",
+      "close": 51.96,
+      "high": 62.61,
+      "low": 27.11,
+      "retr": 30.0,
+      "zone": "🔔 30~38.2%",
+      "alert": true,
+      "order": 2,
+      "lv": {
+        "30": 51.96,
+        "50": 44.86,
+        "70": 37.76
+      },
+      "weeks": 0,
+      "since": -7.5,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "SPOT",
       "kind": "D",
       "src": "T",
@@ -3954,5 +3980,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-09T05:58:00.193140+00:00"
+  "generated_utc": "2026-12-09T06:11:58.549547+00:00"
 }
