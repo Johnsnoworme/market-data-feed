@@ -881,10 +881,10 @@
     "name": "2026-12-08 빌게이츠가 쇼크 시점까지 찍었다 섬뜩한 경고의 숨은 수혜주들",
     "daily": "2026-12-09",
     "published_utc": "2026-12-08T11:40:19.099165+00:00",
-    "status": "stub",
-    "model": "",
+    "status": "done",
+    "model": "gemini-3.8-flash",
     "tries": 1,
-    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
-    "updated_utc": "2026-12-08T14:40:19+00:00"
+    "error": "",
+    "updated_utc": "2026-12-09T01:20:26+00:00"
   }
 }
