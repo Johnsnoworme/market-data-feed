@@ -1,33 +1,33 @@
 # Market Data
 
-> 마지막 업데이트: 2026-12-08 12:20:02 UTC (데이터 출처: Finviz)
+> 마지막 업데이트: 2026-12-09 05:57:20 UTC (데이터 출처: Finviz)
 
 ## Fear & Greed Index
-32.0 / 100 (Fear)
+30.6 / 100 (Fear)
 
 ## Daily Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
-| [SAIL](https://finviz.com/quote.ashx?t=SAIL) | Sailpoint Inc | Technology | +10.35% |
-| [PKX](https://finviz.com/quote.ashx?t=PKX) | POSCO Holdings Inc ADR | Basic Materials | +7.96% |
-| [ENLT](https://finviz.com/quote.ashx?t=ENLT) | Enlight Renewable Energy Ltd | Utilities | +5.26% |
+| [FRHC](https://finviz.com/quote.ashx?t=FRHC) | Freedom Holding Corp | Financial | +20.68% |
+| [CHTR](https://finviz.com/quote.ashx?t=CHTR) | Charter Communications Inc | Communication Services | +11.48% |
+| [APP](https://finviz.com/quote.ashx?t=APP) | Applovin Corp | Communication Services | +11.40% |
 
 👉 [Finviz Daily Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=111&f=cap_largeover&o=-change)
 
 ## Weekly Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
-| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +35.68% |
-| [QNT](https://finviz.com/quote.ashx?t=QNT) | Quantinuum Inc | Technology | +29.15% |
-| [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +26.32% |
+| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +40.75% |
+| [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +34.38% |
+| [QNT](https://finviz.com/quote.ashx?t=QNT) | Quantinuum Inc | Technology | +32.52% |
 
 👉 [Finviz Weekly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf1w)
 
 ## Monthly Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
-| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +104.12% |
-| [SMMT](https://finviz.com/quote.ashx?t=SMMT) | Summit Therapeutics Inc | Healthcare | +76.06% |
-| [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +64.22% |
+| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +111.75% |
+| [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +74.69% |
+| [SMMT](https://finviz.com/quote.ashx?t=SMMT) | Summit Therapeutics Inc | Healthcare | +56.40% |
 
 👉 [Finviz Monthly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf4w)
