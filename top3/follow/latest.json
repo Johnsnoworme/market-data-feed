@@ -2940,32 +2940,6 @@
       ]
     },
     {
-      "ticker": "STLA",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-24",
-      "name": "Stellantis N.V",
-      "sector": "Consumer Cyclical",
-      "chg": "+4.07%",
-      "close": 3.24,
-      "high": 3.99,
-      "low": 3.34,
-      "retr": 115.4,
-      "zone": "⚠️ 70% 이탈 → 종료",
-      "alert": false,
-      "order": 8,
-      "lv": {
-        "30": 3.79,
-        "50": 3.66,
-        "70": 3.53
-      },
-      "weeks": 2,
-      "since": -5.8,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "SNY",
       "kind": "D",
       "src": "T",
@@ -3980,5 +3954,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-09T06:44:28.055009+00:00"
+  "generated_utc": "2026-12-09T07:05:09.121554+00:00"
 }
