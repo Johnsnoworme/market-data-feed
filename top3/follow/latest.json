@@ -2914,6 +2914,32 @@
       ]
     },
     {
+      "ticker": "SNY",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-24",
+      "name": "Sanofi ADR",
+      "sector": "Healthcare",
+      "chg": "+3.20%",
+      "close": 53.97,
+      "high": 55.19,
+      "low": 39.07,
+      "retr": 7.6,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 50.35,
+        "50": 47.13,
+        "70": 43.91
+      },
+      "weeks": 2,
+      "since": 4.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "SKM",
       "kind": "D",
       "src": "T",
@@ -3934,7 +3960,7 @@
       "date": "2026-12-09",
       "name": "Rivian Automotive Inc",
       "sector": "Consumer Cyclical",
-      "chg": "+1.48%",
+      "chg": "+1.58%",
       "close": 10.81,
       "high": 12.31,
       "low": 10.28,
@@ -3946,6 +3972,32 @@
         "30": 11.71,
         "50": 11.3,
         "70": 10.89
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "CB",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-09",
+      "name": "Chubb Limited",
+      "sector": "Financial",
+      "chg": "+1.18%",
+      "close": 372.12,
+      "high": 383.46,
+      "low": 325.0,
+      "retr": 19.4,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 365.92,
+        "50": 354.23,
+        "70": 342.54
       },
       "weeks": 0,
       "since": 0.0,
@@ -4006,5 +4058,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-10T09:50:32.135821+00:00"
+  "generated_utc": "2026-12-10T09:59:13.973533+00:00"
 }
