@@ -3460,32 +3460,6 @@
       ]
     },
     {
-      "ticker": "ENLT",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-07",
-      "name": "Enlight Renewable Energy Ltd",
-      "sector": "Utilities",
-      "chg": "+5.26%",
-      "close": 76.7,
-      "high": 77.78,
-      "low": 58.76,
-      "retr": 5.7,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 72.07,
-        "50": 68.27,
-        "70": 64.46
-      },
-      "weeks": 0,
-      "since": 2.7,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "NTSK",
       "kind": "D",
       "src": "T",
@@ -3980,6 +3954,32 @@
       ]
     },
     {
+      "ticker": "RIVN",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-09",
+      "name": "Rivian Automotive Inc",
+      "sector": "Consumer Cyclical",
+      "chg": "+1.30%",
+      "close": 10.81,
+      "high": 12.31,
+      "low": 10.28,
+      "retr": 74.1,
+      "zone": "⚠️ 70% 이탈 → 종료",
+      "alert": false,
+      "order": 8,
+      "lv": {
+        "30": 11.71,
+        "50": 11.3,
+        "70": 10.89
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "GILD",
       "kind": "D",
       "src": "T",
@@ -3998,32 +3998,6 @@
         "30": 165.84,
         "50": 159.2,
         "70": 152.56
-      },
-      "weeks": 0,
-      "since": 0.0,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
-      "ticker": "RIVN",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-09",
-      "name": "Rivian Automotive Inc",
-      "sector": "Consumer Cyclical",
-      "chg": "+1.58%",
-      "close": 10.81,
-      "high": 12.31,
-      "low": 10.28,
-      "retr": 74.1,
-      "zone": "⚠️ 70% 이탈 → 종료",
-      "alert": false,
-      "order": 8,
-      "lv": {
-        "30": 11.71,
-        "50": 11.3,
-        "70": 10.89
       },
       "weeks": 0,
       "since": 0.0,
@@ -4110,5 +4084,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-10T10:23:05.429983+00:00"
+  "generated_utc": "2026-12-10T10:45:56.462655+00:00"
 }

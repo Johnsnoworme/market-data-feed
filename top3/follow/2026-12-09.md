@@ -2,7 +2,7 @@
 
 > 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 38개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 126개 · 풀백 32개
+### 🏆 내 Top 3 — 추적 125개 · 풀백 32개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [AR](https://finviz.com/quote.ashx?p=w&t=AR) | Daily | 10-16 (7주 전) | 🔔 61.8~70% (마지막 방어선) | 65% | 36.49 | 39.86 ~ 36.01 (37.93) | -5.6% |
@@ -42,8 +42,8 @@
 > | [DOCU](https://finviz.com/quote.ashx?p=w&t=DOCU) | Daily | 12-04 (0주 전) | 🔔 30~38.2% | 30% | 84.32 | 84.43 ~ 72.55 (78.49) | -4.5% |
 > | [SAIL](https://finviz.com/quote.ashx?p=w&t=SAIL) | Daily | 12-07 (0주 전) | 🔔 30~38.2% | 36% | 23.94 | 24.53 ~ 20.77 (22.65) | +1.6% |
 
-> [!note]- 대기 70개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> FROG 28%, FTAI 28%, HPQ 28%, GPN 27%, EFX 27%, CART 27%, IONQ 25%, NET 25%, CRL 25%, MOH 24%, ZS 23%, KYMR 22%, QNT 22%, NU 21%, SKHY 21%, DCI 21%, P 20%, COIN 20%, GKOS 20%, CB 19%, NBIX 19%, ANT 18%, SMMT 18%, HTHT 18%, ICLR 18%, R 17%, FTNT 16%, S 15%, BAP 15%, PANW 14%, NTSK 14%, PDD 14%, GMAB 14%, MDLN 14%, A 13%, ALLE 13%, GILD 13%, ALNY 11%, HOOD 10%, RKT 10%, HAS 9%, PCOR 9%, CHWY 9%, SNY 8%, NTES 7%, TTWO 7%, TCOM 7%, IDXX 6%, HDB 6%, ENLT 6%, ARGX 6%, SPOT 5%, REGN 5%, AVGO 4%, ACM 4%, SKM 4%, APP 3%, GEN 3%, QXO 3%, CHTR 3%, AKAM 3%, FWONA 2%, PKX 2%, MOD 1%, INSM 1%, U 1%, ESLT 1%, FRHC 0%, MU 0%, RBLX 0%
+> [!note]- 대기 69개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> FROG 28%, FTAI 28%, HPQ 28%, GPN 27%, EFX 27%, CART 27%, IONQ 25%, NET 25%, CRL 25%, MOH 24%, ZS 23%, KYMR 22%, QNT 22%, NU 21%, SKHY 21%, DCI 21%, P 20%, COIN 20%, GKOS 20%, CB 19%, NBIX 19%, ANT 18%, SMMT 18%, HTHT 18%, ICLR 18%, R 17%, FTNT 16%, S 15%, BAP 15%, PANW 14%, NTSK 14%, PDD 14%, GMAB 14%, MDLN 14%, A 13%, ALLE 13%, GILD 13%, ALNY 11%, HOOD 10%, RKT 10%, HAS 9%, PCOR 9%, CHWY 9%, SNY 8%, NTES 7%, TTWO 7%, TCOM 7%, IDXX 6%, HDB 6%, ARGX 6%, SPOT 5%, REGN 5%, AVGO 4%, ACM 4%, SKM 4%, APP 3%, GEN 3%, QXO 3%, CHTR 3%, AKAM 3%, FWONA 2%, PKX 2%, MOD 1%, INSM 1%, U 1%, ESLT 1%, FRHC 0%, MU 0%, RBLX 0%
 
 ⚠️ 70% 이탈로 종료: CRCL, OVV, EQNR, PAYP, WDC, SMCI, VG, INIO, LITE, SOFI, CLS, VRT, NXT, HUBS, AMD, ARM, NVDA, CRDO, STLA, LI, ITUB, MSTR, PCVX, RIVN
 
