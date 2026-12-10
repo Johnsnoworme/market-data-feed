@@ -9,10 +9,10 @@
       "name": "Telefonaktiebolaget L M Ericsson ADR",
       "sector": "Technology",
       "chg": "+11.80%",
-      "close": 10.2,
+      "close": 10.16,
       "high": 11.21,
       "low": 9.04,
-      "retr": 46.6,
+      "retr": 48.4,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -22,7 +22,7 @@
         "70": 9.69
       },
       "weeks": 8,
-      "since": -4.8,
+      "since": -5.1,
       "kinds": [
         "D"
       ]
@@ -35,10 +35,10 @@
       "name": "TransUnion",
       "sector": "Financial",
       "chg": "+10.73%",
-      "close": 74.22,
+      "close": 74.15,
       "high": 84.25,
       "low": 60.86,
-      "retr": 42.9,
+      "retr": 43.2,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -48,7 +48,7 @@
         "70": 67.88
       },
       "weeks": 8,
-      "since": 0.3,
+      "since": 0.2,
       "kinds": [
         "D"
       ]
@@ -61,10 +61,10 @@
       "name": "Circle Internet Group Inc",
       "sector": "Financial",
       "chg": "+9.33%",
-      "close": 46.72,
+      "close": 46.91,
       "high": 92.17,
       "low": 57.84,
-      "retr": 132.4,
+      "retr": 131.8,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -74,7 +74,7 @@
         "70": 68.14
       },
       "weeks": 8,
-      "since": -46.3,
+      "since": -46.1,
       "kinds": [
         "D"
       ]
@@ -87,10 +87,10 @@
       "name": "Antero Resources Corporation",
       "sector": "Energy",
       "chg": "+6.06%",
-      "close": 35.97,
+      "close": 35.92,
       "high": 42.75,
       "low": 33.12,
-      "retr": 70.4,
+      "retr": 70.9,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -100,7 +100,7 @@
         "70": 36.01
       },
       "weeks": 7,
-      "since": -6.9,
+      "since": -7.1,
       "kinds": [
         "D"
       ]
@@ -113,10 +113,10 @@
       "name": "Ovintiv Inc. (DE)",
       "sector": "Energy",
       "chg": "+4.84%",
-      "close": 60.12,
+      "close": 60.15,
       "high": 73.62,
       "low": 57.46,
-      "retr": 83.6,
+      "retr": 83.4,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -126,7 +126,7 @@
         "70": 62.31
       },
       "weeks": 7,
-      "since": -13.3,
+      "since": -13.2,
       "kinds": [
         "D"
       ]
@@ -139,10 +139,10 @@
       "name": "Equinor ASA",
       "sector": "Energy",
       "chg": "+4.59%",
-      "close": 39.24,
+      "close": 39.35,
       "high": 48.63,
       "low": 37.17,
-      "retr": 82.0,
+      "retr": 81.0,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -152,7 +152,7 @@
         "70": 40.61
       },
       "weeks": 7,
-      "since": -15.7,
+      "since": -15.5,
       "kinds": [
         "D"
       ]
@@ -165,10 +165,10 @@
       "name": "PayPay Corp ADR",
       "sector": "Technology",
       "chg": "+6.99%",
-      "close": 13.27,
+      "close": 13.12,
       "high": 16.36,
       "low": 13.88,
-      "retr": 124.6,
+      "retr": 130.6,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -178,7 +178,7 @@
         "70": 14.62
       },
       "weeks": 7,
-      "since": -15.4,
+      "since": -16.3,
       "kinds": [
         "D"
       ]
@@ -191,10 +191,10 @@
       "name": "Elbit Systems Ltd.",
       "sector": "",
       "chg": "",
-      "close": 759.47,
+      "close": 760.59,
       "high": 815.13,
       "low": 649.68,
-      "retr": 33.6,
+      "retr": 33.0,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -204,7 +204,7 @@
         "70": 699.32
       },
       "weeks": 7,
-      "since": 0.5,
+      "since": 0.7,
       "kinds": [
         "J"
       ]
@@ -217,10 +217,10 @@
       "name": "Infosys Limited",
       "sector": "",
       "chg": "",
-      "close": 13.18,
+      "close": 13.15,
       "high": 13.77,
       "low": 10.12,
-      "retr": 16.3,
+      "retr": 16.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -230,7 +230,7 @@
         "70": 11.22
       },
       "weeks": 7,
-      "since": 7.6,
+      "since": 7.5,
       "kinds": [
         "J"
       ]
@@ -243,10 +243,10 @@
       "name": "Cognizant",
       "sector": "",
       "chg": "",
-      "close": 63.25,
+      "close": 62.99,
       "high": 73.54,
       "low": 36.67,
-      "retr": 27.9,
+      "retr": 28.6,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -256,7 +256,7 @@
         "70": 47.73
       },
       "weeks": 7,
-      "since": -3.7,
+      "since": -4.1,
       "kinds": [
         "J"
       ]
@@ -269,10 +269,10 @@
       "name": "JFrog Ltd",
       "sector": "Technology",
       "chg": "+35.33%",
-      "close": 109.16,
+      "close": 109.79,
       "high": 122.67,
       "low": 73.97,
-      "retr": 27.7,
+      "retr": 26.5,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -282,7 +282,7 @@
         "70": 88.58
       },
       "weeks": 4,
-      "since": 8.1,
+      "since": 8.7,
       "kinds": [
         "D"
       ]
@@ -295,10 +295,10 @@
       "name": "Summit Therapeutics Inc",
       "sector": "Healthcare",
       "chg": "+17.93%",
-      "close": 25.03,
+      "close": 25.21,
       "high": 29.15,
       "low": 9.89,
-      "retr": 21.4,
+      "retr": 20.5,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -308,7 +308,7 @@
         "70": 15.67
       },
       "weeks": 1,
-      "since": -9.6,
+      "since": -9.0,
       "kinds": [
         "D"
       ]
@@ -321,10 +321,10 @@
       "name": "Western Digital Corporation",
       "sector": "Technology",
       "chg": "+6.09%",
-      "close": 310.31,
+      "close": 306.7,
       "high": 402.02,
       "low": 331.63,
-      "retr": 130.3,
+      "retr": 135.4,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -334,7 +334,7 @@
         "70": 352.75
       },
       "weeks": 7,
-      "since": -11.8,
+      "since": -12.9,
       "kinds": [
         "D"
       ]
@@ -347,10 +347,10 @@
       "name": "Telkom Indonesia (Persero) Tbk PT ADR",
       "sector": "Communication Services",
       "chg": "+11.39%",
-      "close": 11.15,
+      "close": 11.12,
       "high": 12.38,
       "low": 10.15,
-      "retr": 54.9,
+      "retr": 56.5,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -360,7 +360,7 @@
         "70": 10.82
       },
       "weeks": 7,
-      "since": -4.2,
+      "since": -4.5,
       "kinds": [
         "D"
       ]
@@ -373,10 +373,10 @@
       "name": "Equifax Inc",
       "sector": "Industrials",
       "chg": "+11.33%",
-      "close": 174.3,
+      "close": 175.31,
       "high": 196.4,
       "low": 136.59,
-      "retr": 36.9,
+      "retr": 35.3,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -386,7 +386,7 @@
         "70": 154.53
       },
       "weeks": 7,
-      "since": -1.0,
+      "since": -0.4,
       "kinds": [
         "D"
       ]
@@ -399,10 +399,10 @@
       "name": "Hasbro Inc",
       "sector": "Consumer Cyclical",
       "chg": "+11.20%",
-      "close": 119.0,
+      "close": 117.97,
       "high": 123.88,
       "low": 84.87,
-      "retr": 12.5,
+      "retr": 15.2,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -412,7 +412,7 @@
         "70": 96.57
       },
       "weeks": 7,
-      "since": 9.3,
+      "since": 8.4,
       "kinds": [
         "D"
       ]
@@ -425,10 +425,10 @@
       "name": "Super Micro Computer Inc",
       "sector": "Technology",
       "chg": "+9.55%",
-      "close": 23.35,
+      "close": 22.89,
       "high": 37.45,
       "low": 25.68,
-      "retr": 119.8,
+      "retr": 123.7,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -438,7 +438,7 @@
         "70": 29.21
       },
       "weeks": 7,
-      "since": -34.4,
+      "since": -35.6,
       "kinds": [
         "D"
       ]
@@ -451,10 +451,10 @@
       "name": "Charles River Laboratories International Inc",
       "sector": "Healthcare",
       "chg": "+9.33%",
-      "close": 328.45,
+      "close": 330.45,
       "high": 379.63,
       "low": 228.01,
-      "retr": 33.8,
+      "retr": 32.4,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -464,7 +464,7 @@
         "70": 273.5
       },
       "weeks": 7,
-      "since": -4.8,
+      "since": -4.2,
       "kinds": [
         "D"
       ]
@@ -477,10 +477,10 @@
       "name": "Quantinuum Inc.",
       "sector": "Technology",
       "chg": "+27.64%",
-      "close": 54.57,
+      "close": 55.26,
       "high": 62.61,
       "low": 27.11,
-      "retr": 22.6,
+      "retr": 20.7,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -490,7 +490,7 @@
         "70": 37.76
       },
       "weeks": 1,
-      "since": -2.8,
+      "since": -1.6,
       "kinds": [
         "D"
       ]
@@ -503,10 +503,10 @@
       "name": "Spotify Technology SA",
       "sector": "Communication Services",
       "chg": "+11.10%",
-      "close": 633.02,
+      "close": 631.67,
       "high": 657.49,
       "low": 470.25,
-      "retr": 13.1,
+      "retr": 13.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -516,7 +516,7 @@
         "70": 526.42
       },
       "weeks": 7,
-      "since": 8.5,
+      "since": 8.2,
       "kinds": [
         "D"
       ]
@@ -529,10 +529,10 @@
       "name": "Allegion plc",
       "sector": "Industrials",
       "chg": "+11.02%",
-      "close": 184.26,
+      "close": 183.08,
       "high": 195.51,
       "low": 142.0,
-      "retr": 21.0,
+      "retr": 23.2,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -542,7 +542,7 @@
         "70": 158.05
       },
       "weeks": 7,
-      "since": 4.4,
+      "since": 3.7,
       "kinds": [
         "D"
       ]
@@ -555,10 +555,10 @@
       "name": "Ryder System Inc",
       "sector": "Industrials",
       "chg": "+10.49%",
-      "close": 287.43,
+      "close": 284.15,
       "high": 307.04,
       "low": 222.48,
-      "retr": 23.2,
+      "retr": 27.1,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -568,7 +568,7 @@
         "70": 247.85
       },
       "weeks": 7,
-      "since": 8.6,
+      "since": 7.4,
       "kinds": [
         "D"
       ]
@@ -581,10 +581,10 @@
       "name": "Genmab ADR",
       "sector": "Healthcare",
       "chg": "+28.25%",
-      "close": 57.17,
+      "close": 56.96,
       "high": 61.13,
       "low": 32.21,
-      "retr": 13.7,
+      "retr": 14.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -594,7 +594,7 @@
         "70": 40.89
       },
       "weeks": 6,
-      "since": -0.2,
+      "since": -0.6,
       "kinds": [
         "D"
       ]
@@ -607,10 +607,10 @@
       "name": "Venture Global Inc",
       "sector": "Energy",
       "chg": "+9.29%",
-      "close": 11.26,
+      "close": 11.35,
       "high": 15.12,
       "low": 11.76,
-      "retr": 115.0,
+      "retr": 112.4,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -620,7 +620,7 @@
         "70": 12.77
       },
       "weeks": 6,
-      "since": -19.6,
+      "since": -19.0,
       "kinds": [
         "D"
       ]
@@ -633,10 +633,10 @@
       "name": "Maplebear Inc",
       "sector": "Consumer Cyclical",
       "chg": "+9.21%",
-      "close": 56.27,
+      "close": 56.05,
       "high": 62.0,
       "low": 42.03,
-      "retr": 28.7,
+      "retr": 29.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -646,7 +646,7 @@
         "70": 48.02
       },
       "weeks": 6,
-      "since": -0.3,
+      "since": -0.7,
       "kinds": [
         "D"
       ]
@@ -659,10 +659,10 @@
       "name": "Fair Isaac",
       "sector": "",
       "chg": "",
-      "close": 621.89,
+      "close": 614.69,
       "high": 828.95,
       "low": 586.05,
-      "retr": 85.2,
+      "retr": 88.2,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -672,7 +672,7 @@
         "70": 658.92
       },
       "weeks": 6,
-      "since": -23.7,
+      "since": -24.6,
       "kinds": [
         "J"
       ]
@@ -685,10 +685,10 @@
       "name": "TransUnion",
       "sector": "",
       "chg": "",
-      "close": 74.22,
+      "close": 74.15,
       "high": 84.25,
       "low": 60.86,
-      "retr": 42.9,
+      "retr": 43.2,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -711,10 +711,10 @@
       "name": "Hasbro",
       "sector": "",
       "chg": "",
-      "close": 119.0,
+      "close": 117.97,
       "high": 123.88,
       "low": 74.19,
-      "retr": 9.8,
+      "retr": 11.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -724,7 +724,7 @@
         "70": 89.1
       },
       "weeks": 6,
-      "since": 1.9,
+      "since": 1.0,
       "kinds": [
         "J"
       ]
@@ -737,10 +737,10 @@
       "name": "Equifax",
       "sector": "",
       "chg": "",
-      "close": 174.3,
+      "close": 175.31,
       "high": 196.4,
       "low": 136.59,
-      "retr": 36.9,
+      "retr": 35.3,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -750,7 +750,7 @@
         "70": 154.53
       },
       "weeks": 6,
-      "since": -4.1,
+      "since": -3.6,
       "kinds": [
         "J"
       ]
@@ -763,10 +763,10 @@
       "name": "Waste Connections Inc.",
       "sector": "",
       "chg": "",
-      "close": 178.57,
+      "close": 178.34,
       "high": 197.35,
       "low": 146.28,
-      "retr": 36.8,
+      "retr": 37.2,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -776,7 +776,7 @@
         "70": 161.6
       },
       "weeks": 6,
-      "since": -4.1,
+      "since": -4.2,
       "kinds": [
         "J"
       ]
@@ -815,10 +815,10 @@
       "name": "Innio NV",
       "sector": "Industrials",
       "chg": "+9.34%",
-      "close": 13.61,
+      "close": 13.43,
       "high": 18.74,
       "low": 14.58,
-      "retr": 123.3,
+      "retr": 127.6,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -828,7 +828,7 @@
         "70": 15.83
       },
       "weeks": 6,
-      "since": -18.2,
+      "since": -19.2,
       "kinds": [
         "D"
       ]
@@ -841,10 +841,10 @@
       "name": "Lumentum Holdings Inc",
       "sector": "Technology",
       "chg": "+8.19%",
-      "close": 579.28,
+      "close": 569.58,
       "high": 978.4,
       "low": 671.0,
-      "retr": 129.8,
+      "retr": 133.0,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -854,7 +854,7 @@
         "70": 763.22
       },
       "weeks": 6,
-      "since": -29.2,
+      "since": -30.4,
       "kinds": [
         "D"
       ]
@@ -867,10 +867,10 @@
       "name": "SoFi Technologies Inc",
       "sector": "Financial",
       "chg": "+13.42%",
-      "close": 12.91,
+      "close": 12.81,
       "high": 17.74,
       "low": 13.86,
-      "retr": 124.4,
+      "retr": 127.0,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -880,7 +880,7 @@
         "70": 15.02
       },
       "weeks": 6,
-      "since": -21.2,
+      "since": -21.9,
       "kinds": [
         "D"
       ]
@@ -893,10 +893,10 @@
       "name": "Celestica Inc",
       "sector": "Technology",
       "chg": "+12.12%",
-      "close": 210.41,
+      "close": 203.96,
       "high": 308.21,
       "low": 246.24,
-      "retr": 157.8,
+      "retr": 168.2,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -906,7 +906,7 @@
         "70": 264.83
       },
       "weeks": 6,
-      "since": -23.9,
+      "since": -26.2,
       "kinds": [
         "D"
       ]
@@ -919,10 +919,10 @@
       "name": "Nebius Group NV",
       "sector": "Technology",
       "chg": "+8.45%",
-      "close": 93.65,
+      "close": 93.35,
       "high": 116.93,
       "low": 75.6,
-      "retr": 56.3,
+      "retr": 57.1,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -932,7 +932,7 @@
         "70": 88.0
       },
       "weeks": 3,
-      "since": -11.7,
+      "since": -12.0,
       "kinds": [
         "D"
       ]
@@ -945,10 +945,10 @@
       "name": "Icon Plc",
       "sector": "Healthcare",
       "chg": "+17.04%",
-      "close": 200.81,
+      "close": 200.7,
       "high": 219.04,
       "low": 150.86,
-      "retr": 26.7,
+      "retr": 26.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -958,7 +958,7 @@
         "70": 171.31
       },
       "weeks": 6,
-      "since": -6.2,
+      "since": -6.3,
       "kinds": [
         "D"
       ]
@@ -971,10 +971,10 @@
       "name": "Vertiv Holdings Co",
       "sector": "Industrials",
       "chg": "+16.48%",
-      "close": 177.86,
+      "close": 174.87,
       "high": 254.59,
       "low": 187.14,
-      "retr": 113.8,
+      "retr": 118.2,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -984,7 +984,7 @@
         "70": 207.38
       },
       "weeks": 6,
-      "since": -26.7,
+      "since": -28.0,
       "kinds": [
         "D"
       ]
@@ -997,10 +997,10 @@
       "name": "Glaukos Corp",
       "sector": "Healthcare",
       "chg": "+5.08%",
-      "close": 263.79,
+      "close": 259.39,
       "high": 270.61,
       "low": 146.38,
-      "retr": 5.5,
+      "retr": 9.0,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1010,7 +1010,7 @@
         "70": 183.65
       },
       "weeks": 0,
-      "since": 5.1,
+      "since": 3.4,
       "kinds": [
         "D"
       ]
@@ -1023,10 +1023,10 @@
       "name": "FTAI Aviation Ltd",
       "sector": "Industrials",
       "chg": "+17.27%",
-      "close": 181.9,
+      "close": 179.82,
       "high": 206.08,
       "low": 146.11,
-      "retr": 40.3,
+      "retr": 43.8,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -1036,7 +1036,7 @@
         "70": 164.1
       },
       "weeks": 6,
-      "since": -7.0,
+      "since": -8.0,
       "kinds": [
         "D"
       ]
@@ -1049,10 +1049,10 @@
       "name": "Gen Digital Inc",
       "sector": "Technology",
       "chg": "+15.81%",
-      "close": 32.35,
+      "close": 32.24,
       "high": 33.07,
       "low": 20.26,
-      "retr": 5.6,
+      "retr": 6.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1062,7 +1062,7 @@
         "70": 24.1
       },
       "weeks": 6,
-      "since": 15.2,
+      "since": 14.8,
       "kinds": [
         "D"
       ]
@@ -1075,10 +1075,10 @@
       "name": "FedEx Freight Holding Company Inc",
       "sector": "Industrials",
       "chg": "+14.91%",
-      "close": 117.81,
+      "close": 118.69,
       "high": 135.43,
       "low": 103.48,
-      "retr": 55.1,
+      "retr": 52.4,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -1088,7 +1088,7 @@
         "70": 113.07
       },
       "weeks": 5,
-      "since": -6.5,
+      "since": -5.8,
       "kinds": [
         "D"
       ]
@@ -1101,10 +1101,10 @@
       "name": "Regeneron Pharmaceuticals Inc",
       "sector": "Healthcare",
       "chg": "+13.33%",
-      "close": 1043.27,
+      "close": 1042.59,
       "high": 1068.0,
       "low": 721.28,
-      "retr": 7.1,
+      "retr": 7.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1127,10 +1127,10 @@
       "name": "Global Payments Inc",
       "sector": "Technology",
       "chg": "+9.95%",
-      "close": 86.84,
+      "close": 86.95,
       "high": 97.89,
       "low": 77.92,
-      "retr": 55.3,
+      "retr": 54.8,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -1140,7 +1140,7 @@
         "70": 83.91
       },
       "weeks": 2,
-      "since": -5.4,
+      "since": -5.3,
       "kinds": [
         "D"
       ]
@@ -1179,10 +1179,10 @@
       "name": "ICON plc",
       "sector": "",
       "chg": "",
-      "close": 200.81,
+      "close": 200.7,
       "high": 219.04,
       "low": 108.8,
-      "retr": 16.5,
+      "retr": 16.6,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1205,10 +1205,10 @@
       "name": "Roper Technologies",
       "sector": "",
       "chg": "",
-      "close": 475.9,
+      "close": 475.07,
       "high": 507.24,
       "low": 304.43,
-      "retr": 15.5,
+      "retr": 15.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1218,7 +1218,7 @@
         "70": 365.27
       },
       "weeks": 5,
-      "since": 2.0,
+      "since": 1.8,
       "kinds": [
         "J"
       ]
@@ -1231,7 +1231,7 @@
       "name": "Idexx Laboratories Inc",
       "sector": "Healthcare",
       "chg": "+21.85%",
-      "close": 704.52,
+      "close": 704.43,
       "high": 734.13,
       "low": 500.61,
       "retr": 12.7,
@@ -1257,10 +1257,10 @@
       "name": "Nextpower Inc",
       "sector": "Technology",
       "chg": "+14.87%",
-      "close": 70.69,
+      "close": 69.58,
       "high": 115.0,
       "low": 75.4,
-      "retr": 111.9,
+      "retr": 114.7,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -1270,7 +1270,7 @@
         "70": 87.28
       },
       "weeks": 5,
-      "since": -22.4,
+      "since": -23.6,
       "kinds": [
         "D"
       ]
@@ -1283,10 +1283,10 @@
       "name": "Tempus AI Inc",
       "sector": "Healthcare",
       "chg": "+8.67%",
-      "close": 58.08,
+      "close": 56.74,
       "high": 85.75,
       "low": 49.35,
-      "retr": 76.0,
+      "retr": 79.7,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -1296,7 +1296,7 @@
         "70": 60.27
       },
       "weeks": 5,
-      "since": -26.0,
+      "since": -27.7,
       "kinds": [
         "D"
       ]
@@ -1309,10 +1309,10 @@
       "name": "Fabrinet",
       "sector": "Technology",
       "chg": "+15.45%",
-      "close": 334.61,
+      "close": 333.93,
       "high": 379.43,
       "low": 286.07,
-      "retr": 48.0,
+      "retr": 48.7,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -1322,7 +1322,7 @@
         "70": 314.08
       },
       "weeks": 5,
-      "since": -7.9,
+      "since": -8.1,
       "kinds": [
         "D"
       ]
@@ -1335,10 +1335,10 @@
       "name": "Neurocrine Biosciences Inc",
       "sector": "Healthcare",
       "chg": "+13.42%",
-      "close": 166.04,
+      "close": 165.8,
       "high": 177.62,
       "low": 132.25,
-      "retr": 25.5,
+      "retr": 26.1,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1348,7 +1348,7 @@
         "70": 145.86
       },
       "weeks": 5,
-      "since": 0.7,
+      "since": 0.6,
       "kinds": [
         "D"
       ]
@@ -1361,10 +1361,10 @@
       "name": "Fiserv Inc",
       "sector": "Technology",
       "chg": "+12.46%",
-      "close": 49.53,
+      "close": 49.42,
       "high": 65.27,
       "low": 43.87,
-      "retr": 73.6,
+      "retr": 74.1,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -1374,7 +1374,7 @@
         "70": 50.29
       },
       "weeks": 5,
-      "since": -15.2,
+      "since": -15.4,
       "kinds": [
         "D"
       ]
@@ -1387,10 +1387,10 @@
       "name": "Procore Technologies Inc",
       "sector": "Technology",
       "chg": "+19.68%",
-      "close": 77.72,
+      "close": 78.4,
       "high": 82.95,
       "low": 47.27,
-      "retr": 14.6,
+      "retr": 12.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1400,7 +1400,7 @@
         "70": 57.97
       },
       "weeks": 5,
-      "since": 2.8,
+      "since": 3.7,
       "kinds": [
         "D"
       ]
@@ -1413,10 +1413,10 @@
       "name": "Medline Inc",
       "sector": "Healthcare",
       "chg": "+18.36%",
-      "close": 40.24,
+      "close": 40.12,
       "high": 42.5,
       "low": 31.37,
-      "retr": 20.3,
+      "retr": 21.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1426,7 +1426,7 @@
         "70": 34.71
       },
       "weeks": 5,
-      "since": -0.3,
+      "since": -0.6,
       "kinds": [
         "D"
       ]
@@ -1439,10 +1439,10 @@
       "name": "Block Inc",
       "sector": "Technology",
       "chg": "+15.30%",
-      "close": 73.77,
+      "close": 74.06,
       "high": 89.39,
       "low": 72.28,
-      "retr": 91.3,
+      "retr": 89.6,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -1452,7 +1452,7 @@
         "70": 77.41
       },
       "weeks": 5,
-      "since": -15.8,
+      "since": -15.5,
       "kinds": [
         "D"
       ]
@@ -1465,10 +1465,10 @@
       "name": "Applovin Corporation",
       "sector": "Technology",
       "chg": "+11.40%",
-      "close": 444.95,
+      "close": 438.12,
       "high": 454.8,
       "low": 225.19,
-      "retr": 4.3,
+      "retr": 7.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1478,7 +1478,7 @@
         "70": 294.07
       },
       "weeks": 0,
-      "since": 2.7,
+      "since": 1.1,
       "kinds": [
         "D"
       ]
@@ -1491,10 +1491,10 @@
       "name": "Unity Software Inc",
       "sector": "Technology",
       "chg": "+14.93%",
-      "close": 53.93,
+      "close": 52.71,
       "high": 56.2,
       "low": 37.1,
-      "retr": 11.9,
+      "retr": 18.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1504,7 +1504,7 @@
         "70": 42.83
       },
       "weeks": 5,
-      "since": 10.5,
+      "since": 8.0,
       "kinds": [
         "D"
       ]
@@ -1517,10 +1517,10 @@
       "name": "Liberty Media Corp",
       "sector": "Communication Services",
       "chg": "+9.55%",
-      "close": 109.14,
+      "close": 108.75,
       "high": 110.17,
       "low": 80.74,
-      "retr": 3.5,
+      "retr": 4.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1530,7 +1530,7 @@
         "70": 89.57
       },
       "weeks": 5,
-      "since": 9.4,
+      "since": 9.1,
       "kinds": [
         "D"
       ]
@@ -1543,10 +1543,10 @@
       "name": "IonQ Inc",
       "sector": "Technology",
       "chg": "+6.33%",
-      "close": 31.27,
+      "close": 31.24,
       "high": 36.22,
       "low": 20.28,
-      "retr": 31.1,
+      "retr": 31.2,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -1556,7 +1556,7 @@
         "70": 25.06
       },
       "weeks": 0,
-      "since": 0.9,
+      "since": 0.8,
       "kinds": [
         "D"
       ]
@@ -1569,20 +1569,20 @@
       "name": "SiTime Corp",
       "sector": "Technology",
       "chg": "+17.44%",
-      "close": 140.42,
+      "close": 137.74,
       "high": 164.98,
       "low": 111.67,
-      "retr": 46.1,
-      "zone": "🔔 38.2~50%",
+      "retr": 51.1,
+      "zone": "🔔 50~61.8%",
       "alert": true,
-      "order": 3,
+      "order": 4,
       "lv": {
         "30": 148.98,
         "50": 138.32,
         "70": 127.66
       },
       "weeks": 4,
-      "since": 1.0,
+      "since": -0.9,
       "kinds": [
         "D"
       ]
@@ -1595,10 +1595,10 @@
       "name": "AppLovin",
       "sector": "",
       "chg": "",
-      "close": 444.95,
+      "close": 438.12,
       "high": 454.8,
       "low": 225.19,
-      "retr": 4.3,
+      "retr": 7.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1608,7 +1608,7 @@
         "70": 294.07
       },
       "weeks": 4,
-      "since": 13.7,
+      "since": 12.0,
       "kinds": [
         "J"
       ]
@@ -1621,10 +1621,10 @@
       "name": "Fiserv",
       "sector": "",
       "chg": "",
-      "close": 49.53,
+      "close": 49.42,
       "high": 65.27,
       "low": 43.87,
-      "retr": 73.6,
+      "retr": 74.1,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -1634,7 +1634,7 @@
         "70": 50.29
       },
       "weeks": 4,
-      "since": -21.2,
+      "since": -21.4,
       "kinds": [
         "J"
       ]
@@ -1647,10 +1647,10 @@
       "name": "Procore Technologies Inc.",
       "sector": "",
       "chg": "",
-      "close": 77.72,
+      "close": 78.4,
       "high": 82.95,
       "low": 38.03,
-      "retr": 11.6,
+      "retr": 10.1,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1660,7 +1660,7 @@
         "70": 51.51
       },
       "weeks": 4,
-      "since": 3.2,
+      "since": 4.1,
       "kinds": [
         "J"
       ]
@@ -1673,20 +1673,20 @@
       "name": "QXO Inc.",
       "sector": "Consumer Discretionary",
       "chg": "+8.62%",
-      "close": 11.87,
+      "close": 11.68,
       "high": 12.56,
       "low": 10.04,
-      "retr": 27.4,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
+      "retr": 35.1,
+      "zone": "🔔 30~38.2%",
+      "alert": true,
+      "order": 2,
       "lv": {
         "30": 11.8,
         "50": 11.3,
         "70": 10.8
       },
       "weeks": 2,
-      "since": -0.8,
+      "since": -2.5,
       "kinds": [
         "D"
       ]
@@ -1699,20 +1699,20 @@
       "name": "Coherent Corp",
       "sector": "Technology",
       "chg": "+5.52%",
-      "close": 244.46,
+      "close": 241.14,
       "high": 276.75,
       "low": 160.23,
-      "retr": 27.7,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
+      "retr": 30.6,
+      "zone": "🔔 30~38.2%",
+      "alert": true,
+      "order": 2,
       "lv": {
         "30": 241.79,
         "50": 218.49,
         "70": 195.19
       },
       "weeks": 3,
-      "since": 15.9,
+      "since": 14.4,
       "kinds": [
         "D"
       ]
@@ -1725,10 +1725,10 @@
       "name": "Monolithic Power System Inc",
       "sector": "Technology",
       "chg": "+16.60%",
-      "close": 1306.05,
+      "close": 1309.05,
       "high": 1513.49,
       "low": 1125.0,
-      "retr": 53.4,
+      "retr": 52.6,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -1738,7 +1738,7 @@
         "70": 1241.55
       },
       "weeks": 4,
-      "since": -5.9,
+      "since": -5.7,
       "kinds": [
         "D"
       ]
@@ -1751,10 +1751,10 @@
       "name": "Charter Communications Inc.",
       "sector": "Telecommunications",
       "chg": "+11.48%",
-      "close": 180.64,
+      "close": 176.49,
       "high": 184.39,
       "low": 101.11,
-      "retr": 4.5,
+      "retr": 9.5,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1764,7 +1764,7 @@
         "70": 126.09
       },
       "weeks": 0,
-      "since": 1.3,
+      "since": -1.1,
       "kinds": [
         "D"
       ]
@@ -1777,10 +1777,10 @@
       "name": "Take-Two Interactive Software Inc",
       "sector": "Communication Services",
       "chg": "+8.31%",
-      "close": 228.71,
+      "close": 226.75,
       "high": 244.81,
       "low": 183.86,
-      "retr": 26.4,
+      "retr": 29.6,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1790,7 +1790,7 @@
         "70": 202.14
       },
       "weeks": 4,
-      "since": 1.8,
+      "since": 0.9,
       "kinds": [
         "D"
       ]
@@ -1803,10 +1803,10 @@
       "name": "CoreWeave Inc",
       "sector": "Technology",
       "chg": "+7.18%",
-      "close": 45.19,
+      "close": 45.38,
       "high": 56.93,
       "low": 37.4,
-      "retr": 60.1,
+      "retr": 59.1,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -1816,7 +1816,7 @@
         "70": 43.26
       },
       "weeks": 3,
-      "since": -9.4,
+      "since": -9.0,
       "kinds": [
         "D"
       ]
@@ -1829,10 +1829,10 @@
       "name": "Sandisk Corp",
       "sector": "Technology",
       "chg": "+6.81%",
-      "close": 89.97,
+      "close": 88.46,
       "high": 106.48,
       "low": 67.02,
-      "retr": 41.8,
+      "retr": 45.7,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -1842,7 +1842,7 @@
         "70": 78.86
       },
       "weeks": 1,
-      "since": 5.4,
+      "since": 3.6,
       "kinds": [
         "D"
       ]
@@ -1855,10 +1855,10 @@
       "name": "HubSpot Inc",
       "sector": "Technology",
       "chg": "+6.39%",
-      "close": 173.5,
+      "close": 176.75,
       "high": 233.88,
       "low": 188.25,
-      "retr": 132.3,
+      "retr": 125.2,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -1868,7 +1868,7 @@
         "70": 201.94
       },
       "weeks": 4,
-      "since": -19.6,
+      "since": -18.1,
       "kinds": [
         "D"
       ]
@@ -1881,10 +1881,10 @@
       "name": "Advanced Micro Devices Inc",
       "sector": "Technology",
       "chg": "+5.86%",
-      "close": 420.8,
+      "close": 417.9,
       "high": 594.0,
       "low": 402.1,
-      "retr": 90.3,
+      "retr": 91.8,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -1894,7 +1894,7 @@
         "70": 459.67
       },
       "weeks": 4,
-      "since": -28.1,
+      "since": -28.6,
       "kinds": [
         "D"
       ]
@@ -1907,10 +1907,10 @@
       "name": "Broadcom Inc",
       "sector": "Technology",
       "chg": "+3.97%",
-      "close": 328.48,
+      "close": 326.03,
       "high": 345.7,
       "low": 278.0,
-      "retr": 25.4,
+      "retr": 29.1,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1920,7 +1920,7 @@
         "70": 298.31
       },
       "weeks": 0,
-      "since": 3.8,
+      "since": 3.1,
       "kinds": [
         "D"
       ]
@@ -1933,10 +1933,10 @@
       "name": "Nu Holdings Ltd",
       "sector": "Financial",
       "chg": "+11.75%",
-      "close": 12.5,
+      "close": 12.46,
       "high": 13.52,
       "low": 11.21,
-      "retr": 44.0,
+      "retr": 45.8,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -1946,7 +1946,7 @@
         "70": 11.9
       },
       "weeks": 3,
-      "since": -5.4,
+      "since": -5.7,
       "kinds": [
         "D"
       ]
@@ -1959,10 +1959,10 @@
       "name": "Cerebras Systems Inc",
       "sector": "Technology",
       "chg": "+17.29%",
-      "close": 105.26,
+      "close": 104.78,
       "high": 131.3,
       "low": 77.84,
-      "retr": 48.7,
+      "retr": 49.6,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -1972,7 +1972,7 @@
         "70": 93.88
       },
       "weeks": 1,
-      "since": -9.9,
+      "since": -10.3,
       "kinds": [
         "D"
       ]
@@ -1985,10 +1985,10 @@
       "name": "Alnylam Pharmaceuticals Inc",
       "sector": "Healthcare",
       "chg": "+5.36%",
-      "close": 175.73,
+      "close": 174.75,
       "high": 184.03,
       "low": 143.4,
-      "retr": 20.4,
+      "retr": 22.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -1998,7 +1998,7 @@
         "70": 155.59
       },
       "weeks": 3,
-      "since": 6.5,
+      "since": 5.9,
       "kinds": [
         "D"
       ]
@@ -2011,10 +2011,10 @@
       "name": "Charter Communications",
       "sector": "",
       "chg": "",
-      "close": 180.64,
+      "close": 176.49,
       "high": 184.39,
       "low": 101.11,
-      "retr": 4.5,
+      "retr": 9.5,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2024,7 +2024,7 @@
         "70": 126.09
       },
       "weeks": 3,
-      "since": 30.5,
+      "since": 27.5,
       "kinds": [
         "J"
       ]
@@ -2037,10 +2037,10 @@
       "name": "JFrog Ltd.",
       "sector": "",
       "chg": "",
-      "close": 109.16,
+      "close": 109.79,
       "high": 122.67,
       "low": 72.14,
-      "retr": 26.7,
+      "retr": 25.5,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2050,7 +2050,7 @@
         "70": 87.3
       },
       "weeks": 3,
-      "since": -3.9,
+      "since": -3.4,
       "kinds": [
         "J"
       ]
@@ -2063,10 +2063,10 @@
       "name": "Cheniere Energy Inc.",
       "sector": "",
       "chg": "",
-      "close": 321.41,
+      "close": 322.05,
       "high": 329.94,
       "low": 222.71,
-      "retr": 8.0,
+      "retr": 7.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2076,7 +2076,7 @@
         "70": 254.88
       },
       "weeks": 3,
-      "since": 4.1,
+      "since": 4.3,
       "kinds": [
         "J"
       ]
@@ -2089,10 +2089,10 @@
       "name": "Solstice Advanced Materials Inc.",
       "sector": "",
       "chg": "",
-      "close": 70.02,
+      "close": 69.72,
       "high": 73.36,
       "low": 53.73,
-      "retr": 17.0,
+      "retr": 18.5,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2102,7 +2102,7 @@
         "70": 59.62
       },
       "weeks": 3,
-      "since": 6.0,
+      "since": 5.6,
       "kinds": [
         "J"
       ]
@@ -2115,10 +2115,10 @@
       "name": "Ferguson Enterprises",
       "sector": "",
       "chg": "",
-      "close": 253.76,
+      "close": 250.92,
       "high": 266.21,
       "low": 211.37,
-      "retr": 22.7,
+      "retr": 27.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2128,7 +2128,7 @@
         "70": 227.82
       },
       "weeks": 3,
-      "since": -0.7,
+      "since": -1.8,
       "kinds": [
         "J"
       ]
@@ -2141,10 +2141,10 @@
       "name": "Telus Corporation",
       "sector": "Telecommunications",
       "chg": "+13.35%",
-      "close": 9.97,
+      "close": 9.99,
       "high": 11.27,
       "low": 7.64,
-      "retr": 36.0,
+      "retr": 35.2,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -2154,7 +2154,7 @@
         "70": 8.73
       },
       "weeks": 3,
-      "since": -7.6,
+      "since": -7.3,
       "kinds": [
         "D"
       ]
@@ -2167,20 +2167,20 @@
       "name": "Molina Healthcare Inc",
       "sector": "Health Care",
       "chg": "+11.27%",
-      "close": 212.43,
+      "close": 211.05,
       "high": 233.52,
       "low": 178.0,
-      "retr": 38.0,
-      "zone": "🔔 30~38.2%",
+      "retr": 40.5,
+      "zone": "🔔 38.2~50%",
       "alert": true,
-      "order": 2,
+      "order": 3,
       "lv": {
         "30": 216.86,
         "50": 205.76,
         "70": 194.66
       },
       "weeks": 3,
-      "since": -8.9,
+      "since": -9.5,
       "kinds": [
         "D"
       ]
@@ -2193,10 +2193,10 @@
       "name": "H World Group Limited",
       "sector": "Consumer Discretionary",
       "chg": "+8.91%",
-      "close": 53.76,
+      "close": 53.91,
       "high": 55.78,
       "low": 41.29,
-      "retr": 13.9,
+      "retr": 12.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2206,7 +2206,7 @@
         "70": 45.64
       },
       "weeks": 3,
-      "since": -2.0,
+      "since": -1.8,
       "kinds": [
         "D"
       ]
@@ -2219,10 +2219,10 @@
       "name": "AECOM",
       "sector": "Industrials",
       "chg": "+11.08%",
-      "close": 84.08,
+      "close": 83.79,
       "high": 86.94,
       "low": 56.1,
-      "retr": 9.3,
+      "retr": 10.2,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2232,7 +2232,7 @@
         "70": 65.35
       },
       "weeks": 3,
-      "since": 4.4,
+      "since": 4.0,
       "kinds": [
         "D"
       ]
@@ -2245,20 +2245,20 @@
       "name": "Elbit Systems Ltd",
       "sector": "Industrials",
       "chg": "+5.85%",
-      "close": 759.47,
-      "high": 761.67,
+      "close": 760.59,
+      "high": 763.31,
       "low": 642.92,
-      "retr": 1.9,
+      "retr": 2.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
       "lv": {
-        "30": 726.04,
-        "50": 702.29,
-        "70": 678.54
+        "30": 727.19,
+        "50": 703.11,
+        "70": 679.04
       },
       "weeks": 3,
-      "since": 5.4,
+      "since": 5.6,
       "kinds": [
         "D"
       ]
@@ -2271,10 +2271,10 @@
       "name": "Arm Holdings Plc ADR",
       "sector": "Technology",
       "chg": "+4.76%",
-      "close": 157.72,
+      "close": 156.04,
       "high": 191.65,
       "low": 150.37,
-      "retr": 82.2,
+      "retr": 86.3,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -2284,7 +2284,7 @@
         "70": 162.75
       },
       "weeks": 3,
-      "since": -14.0,
+      "since": -14.9,
       "kinds": [
         "D"
       ]
@@ -2297,10 +2297,10 @@
       "name": "Palo Alto Networks Inc",
       "sector": "Technology",
       "chg": "+9.44%",
-      "close": 449.46,
+      "close": 450.76,
       "high": 481.24,
       "low": 301.28,
-      "retr": 17.7,
+      "retr": 16.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2310,7 +2310,7 @@
         "70": 355.27
       },
       "weeks": 3,
-      "since": 32.2,
+      "since": 32.6,
       "kinds": [
         "D"
       ]
@@ -2323,10 +2323,10 @@
       "name": "Crowdstrike Holdings Inc",
       "sector": "Technology",
       "chg": "+6.53%",
-      "close": 241.03,
+      "close": 239.11,
       "high": 278.37,
       "low": 194.7,
-      "retr": 44.6,
+      "retr": 46.9,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -2336,7 +2336,7 @@
         "70": 219.8
       },
       "weeks": 3,
-      "since": 1.7,
+      "since": 0.9,
       "kinds": [
         "D"
       ]
@@ -2349,10 +2349,10 @@
       "name": "Everpure Inc",
       "sector": "Technology",
       "chg": "+5.22%",
-      "close": 112.76,
+      "close": 111.56,
       "high": 120.58,
       "low": 84.96,
-      "retr": 22.0,
+      "retr": 25.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2362,7 +2362,7 @@
         "70": 95.65
       },
       "weeks": 3,
-      "since": 11.9,
+      "since": 10.7,
       "kinds": [
         "D"
       ]
@@ -2375,10 +2375,10 @@
       "name": "Okta Inc",
       "sector": "Technology",
       "chg": "+12.07%",
-      "close": 200.72,
+      "close": 200.26,
       "high": 244.99,
       "low": 164.18,
-      "retr": 54.8,
+      "retr": 55.4,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -2388,7 +2388,7 @@
         "70": 188.42
       },
       "weeks": 3,
-      "since": 2.6,
+      "since": 2.4,
       "kinds": [
         "D"
       ]
@@ -2401,10 +2401,10 @@
       "name": "Sailpoint Inc",
       "sector": "Technology",
       "chg": "+10.35%",
-      "close": 23.89,
+      "close": 24.07,
       "high": 27.35,
       "low": 17.95,
-      "retr": 36.9,
+      "retr": 34.9,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -2414,7 +2414,7 @@
         "70": 20.77
       },
       "weeks": 0,
-      "since": 1.3,
+      "since": 2.1,
       "kinds": [
         "D"
       ]
@@ -2427,10 +2427,10 @@
       "name": "Insmed Incorporated",
       "sector": "Health Care",
       "chg": "+14.13%",
-      "close": 170.59,
+      "close": 170.68,
       "high": 171.31,
       "low": 92.63,
-      "retr": 0.9,
+      "retr": 0.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2453,10 +2453,10 @@
       "name": "PDD Holdings Inc.",
       "sector": "Consumer Discretionary",
       "chg": "+11.04%",
-      "close": 88.18,
+      "close": 87.97,
       "high": 91.39,
       "low": 74.72,
-      "retr": 19.3,
+      "retr": 20.5,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2466,7 +2466,7 @@
         "70": 79.72
       },
       "weeks": 3,
-      "since": 2.5,
+      "since": 2.3,
       "kinds": [
         "D"
       ]
@@ -2479,10 +2479,10 @@
       "name": "Anthropic PBC",
       "sector": "Technology",
       "chg": "+15.86%",
-      "close": 119.8,
+      "close": 121.06,
       "high": 128.27,
       "low": 73.85,
-      "retr": 15.6,
+      "retr": 13.2,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2492,7 +2492,7 @@
         "70": 90.18
       },
       "weeks": 1,
-      "since": 12.5,
+      "since": 13.7,
       "kinds": [
         "D"
       ]
@@ -2505,10 +2505,10 @@
       "name": "United Micro Electronics ADR",
       "sector": "Technology",
       "chg": "+13.04%",
-      "close": 13.2,
+      "close": 13.19,
       "high": 14.93,
       "low": 11.97,
-      "retr": 58.3,
+      "retr": 58.8,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -2518,7 +2518,7 @@
         "70": 12.86
       },
       "weeks": 2,
-      "since": 9.7,
+      "since": 9.6,
       "kinds": [
         "D"
       ]
@@ -2531,10 +2531,10 @@
       "name": "Zscaler Inc",
       "sector": "Technology",
       "chg": "+12.91%",
-      "close": 269.58,
+      "close": 267.31,
       "high": 309.58,
       "low": 159.2,
-      "retr": 26.6,
+      "retr": 28.1,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2544,7 +2544,7 @@
         "70": 204.31
       },
       "weeks": 2,
-      "since": 38.4,
+      "since": 37.2,
       "kinds": [
         "D"
       ]
@@ -2557,10 +2557,10 @@
       "name": "ASE Technology Holding CoLtd ADR",
       "sector": "Technology",
       "chg": "+6.25%",
-      "close": 31.98,
+      "close": 31.71,
       "high": 36.31,
       "low": 26.06,
-      "retr": 42.2,
+      "retr": 44.9,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -2570,7 +2570,7 @@
         "70": 29.14
       },
       "weeks": 1,
-      "since": 2.0,
+      "since": 1.2,
       "kinds": [
         "D"
       ]
@@ -2583,10 +2583,10 @@
       "name": "HDFC Bank Ltd ADR",
       "sector": "Financial",
       "chg": "+4.50%",
-      "close": 27.85,
+      "close": 27.77,
       "high": 28.84,
       "low": 21.36,
-      "retr": 13.2,
+      "retr": 14.2,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2596,7 +2596,7 @@
         "70": 23.6
       },
       "weeks": 2,
-      "since": 1.6,
+      "since": 1.3,
       "kinds": [
         "D"
       ]
@@ -2609,10 +2609,10 @@
       "name": "Rocket Companies Inc",
       "sector": "Financial",
       "chg": "+4.25%",
-      "close": 15.1,
+      "close": 15.01,
       "high": 16.03,
       "low": 10.18,
-      "retr": 15.8,
+      "retr": 17.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2622,7 +2622,7 @@
         "70": 11.94
       },
       "weeks": 2,
-      "since": 9.9,
+      "since": 9.2,
       "kinds": [
         "D"
       ]
@@ -2635,10 +2635,10 @@
       "name": "Genmab A/S",
       "sector": "",
       "chg": "",
-      "close": 57.17,
+      "close": 56.96,
       "high": 61.13,
       "low": 24.08,
-      "retr": 10.7,
+      "retr": 11.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2648,7 +2648,7 @@
         "70": 35.2
       },
       "weeks": 2,
-      "since": 13.0,
+      "since": 12.6,
       "kinds": [
         "J"
       ]
@@ -2661,10 +2661,10 @@
       "name": "Glaukos Corporation",
       "sector": "",
       "chg": "",
-      "close": 263.79,
+      "close": 259.39,
       "high": 276.33,
       "low": 119.66,
-      "retr": 8.0,
+      "retr": 10.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2674,7 +2674,7 @@
         "70": 166.66
       },
       "weeks": 2,
-      "since": 11.2,
+      "since": 9.3,
       "kinds": [
         "J"
       ]
@@ -2687,10 +2687,10 @@
       "name": "Telus Corporation",
       "sector": "",
       "chg": "",
-      "close": 9.97,
+      "close": 9.99,
       "high": 11.27,
       "low": 7.64,
-      "retr": 36.0,
+      "retr": 35.2,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -2700,7 +2700,7 @@
         "70": 8.73
       },
       "weeks": 2,
-      "since": -10.0,
+      "since": -9.7,
       "kinds": [
         "J"
       ]
@@ -2713,10 +2713,10 @@
       "name": "AECOM",
       "sector": "",
       "chg": "",
-      "close": 84.08,
+      "close": 83.79,
       "high": 86.94,
       "low": 56.1,
-      "retr": 9.3,
+      "retr": 10.2,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2726,7 +2726,7 @@
         "70": 65.35
       },
       "weeks": 2,
-      "since": 6.9,
+      "since": 6.5,
       "kinds": [
         "J"
       ]
@@ -2739,10 +2739,10 @@
       "name": "Agilent Technologies Inc",
       "sector": "Healthcare",
       "chg": "+6.79%",
-      "close": 177.02,
+      "close": 177.49,
       "high": 188.99,
       "low": 141.04,
-      "retr": 25.0,
+      "retr": 24.0,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2752,7 +2752,7 @@
         "70": 155.42
       },
       "weeks": 2,
-      "since": 0.6,
+      "since": 0.8,
       "kinds": [
         "D"
       ]
@@ -2765,10 +2765,10 @@
       "name": "United Therapeutics Corp",
       "sector": "Healthcare",
       "chg": "+5.66%",
-      "close": 550.45,
+      "close": 544.42,
       "high": 601.49,
       "low": 468.97,
-      "retr": 38.5,
+      "retr": 43.1,
       "zone": "🔔 38.2~50%",
       "alert": true,
       "order": 3,
@@ -2778,7 +2778,7 @@
         "70": 508.73
       },
       "weeks": 2,
-      "since": -1.6,
+      "since": -2.7,
       "kinds": [
         "D"
       ]
@@ -2791,10 +2791,10 @@
       "name": "NVIDIA Corp",
       "sector": "Technology",
       "chg": "+31.48%",
-      "close": 127.8,
+      "close": 126.83,
       "high": 171.23,
       "low": 124.3,
-      "retr": 92.5,
+      "retr": 94.6,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -2804,7 +2804,7 @@
         "70": 138.38
       },
       "weeks": 2,
-      "since": -22.4,
+      "since": -23.0,
       "kinds": [
         "D"
       ]
@@ -2817,10 +2817,10 @@
       "name": "Kymera Therapeutics Inc.",
       "sector": "Health Care",
       "chg": "+15.66%",
-      "close": 160.87,
+      "close": 162.24,
       "high": 182.26,
       "low": 101.75,
-      "retr": 26.6,
+      "retr": 24.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2830,7 +2830,7 @@
         "70": 125.9
       },
       "weeks": 2,
-      "since": -7.5,
+      "since": -6.7,
       "kinds": [
         "D"
       ]
@@ -2843,10 +2843,10 @@
       "name": "Astera Labs Inc",
       "sector": "Technology",
       "chg": "+23.16%",
-      "close": 185.46,
+      "close": 183.4,
       "high": 232.45,
       "low": 167.14,
-      "retr": 71.9,
+      "retr": 75.1,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -2856,7 +2856,7 @@
         "70": 186.73
       },
       "weeks": 2,
-      "since": -16.5,
+      "since": -17.4,
       "kinds": [
         "D"
       ]
@@ -2869,10 +2869,10 @@
       "name": "Credo Technology Group Holding Ltd",
       "sector": "Technology",
       "chg": "+22.63%",
-      "close": 89.41,
+      "close": 89.14,
       "high": 127.5,
       "low": 93.28,
-      "retr": 111.3,
+      "retr": 112.1,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -2882,7 +2882,7 @@
         "70": 103.55
       },
       "weeks": 2,
-      "since": -27.0,
+      "since": -27.2,
       "kinds": [
         "D"
       ]
@@ -2895,10 +2895,10 @@
       "name": "Stellantis N.V",
       "sector": "Consumer Cyclical",
       "chg": "+4.07%",
-      "close": 3.22,
+      "close": 3.23,
       "high": 3.99,
       "low": 3.34,
-      "retr": 117.7,
+      "retr": 116.9,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -2908,7 +2908,7 @@
         "70": 3.53
       },
       "weeks": 2,
-      "since": -6.3,
+      "since": -6.1,
       "kinds": [
         "D"
       ]
@@ -2921,10 +2921,10 @@
       "name": "Sanofi ADR",
       "sector": "Healthcare",
       "chg": "+3.20%",
-      "close": 52.62,
+      "close": 52.56,
       "high": 55.19,
       "low": 39.07,
-      "retr": 15.9,
+      "retr": 16.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2934,7 +2934,7 @@
         "70": 43.91
       },
       "weeks": 2,
-      "since": 1.4,
+      "since": 1.3,
       "kinds": [
         "D"
       ]
@@ -2947,10 +2947,10 @@
       "name": "SK Telecom Co Ltd ADR",
       "sector": "Communication Services",
       "chg": "+3.00%",
-      "close": 30.75,
+      "close": 30.64,
       "high": 31.45,
       "low": 25.45,
-      "retr": 11.7,
+      "retr": 13.5,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -2960,7 +2960,7 @@
         "70": 27.25
       },
       "weeks": 2,
-      "since": 18.3,
+      "since": 17.9,
       "kinds": [
         "D"
       ]
@@ -2973,10 +2973,10 @@
       "name": "Dick's Sporting Goods Inc",
       "sector": "Consumer Discretionary",
       "chg": "+14.59%",
-      "close": 132.33,
+      "close": 131.97,
       "high": 164.74,
       "low": 120.15,
-      "retr": 72.7,
+      "retr": 73.5,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -2986,7 +2986,7 @@
         "70": 133.53
       },
       "weeks": 2,
-      "since": -13.6,
+      "since": -13.8,
       "kinds": [
         "D"
       ]
@@ -2999,20 +2999,20 @@
       "name": "HP Inc.",
       "sector": "Technology",
       "chg": "+11.49%",
-      "close": 30.03,
+      "close": 29.65,
       "high": 32.79,
       "low": 26.69,
-      "retr": 45.3,
-      "zone": "🔔 38.2~50%",
+      "retr": 51.5,
+      "zone": "🔔 50~61.8%",
       "alert": true,
-      "order": 3,
+      "order": 4,
       "lv": {
         "30": 30.96,
         "50": 29.74,
         "70": 28.52
       },
       "weeks": 2,
-      "since": -2.6,
+      "since": -3.9,
       "kinds": [
         "D"
       ]
@@ -3025,10 +3025,10 @@
       "name": "Li Auto Inc.",
       "sector": "Industrials",
       "chg": "+11.03%",
-      "close": 10.68,
+      "close": 10.67,
       "high": 12.64,
       "low": 10.35,
-      "retr": 86.0,
+      "retr": 86.2,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -3038,7 +3038,7 @@
         "70": 11.04
       },
       "weeks": 2,
-      "since": -10.1,
+      "since": -10.2,
       "kinds": [
         "D"
       ]
@@ -3051,20 +3051,20 @@
       "name": "AST SpaceMobile Inc.",
       "sector": "Consumer Discretionary",
       "chg": "+10.25%",
-      "close": 25.65,
+      "close": 25.0,
       "high": 31.35,
       "low": 22.5,
-      "retr": 64.5,
-      "zone": "🔔 61.8~70% (마지막 방어선)",
-      "alert": true,
-      "order": 5,
+      "retr": 71.8,
+      "zone": "⚠️ 70% 이탈 → 종료",
+      "alert": false,
+      "order": 8,
       "lv": {
         "30": 28.7,
         "50": 26.93,
         "70": 25.16
       },
       "weeks": 2,
-      "since": -1.4,
+      "since": -3.9,
       "kinds": [
         "D"
       ]
@@ -3103,10 +3103,10 @@
       "name": "Itau Unibanco Holding SA ADR",
       "sector": "Financial",
       "chg": "+10.47%",
-      "close": 6.66,
+      "close": 6.68,
       "high": 7.87,
       "low": 6.51,
-      "retr": 89.1,
+      "retr": 87.7,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -3116,7 +3116,7 @@
         "70": 6.92
       },
       "weeks": 2,
-      "since": -3.2,
+      "since": -2.9,
       "kinds": [
         "D"
       ]
@@ -3129,10 +3129,10 @@
       "name": "SK Hynix Inc ADR",
       "sector": "Technology",
       "chg": "+6.35%",
-      "close": 129.21,
+      "close": 128.37,
       "high": 142.18,
       "low": 101.91,
-      "retr": 32.2,
+      "retr": 34.3,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -3142,7 +3142,7 @@
         "70": 113.99
       },
       "weeks": 1,
-      "since": 8.1,
+      "since": 7.4,
       "kinds": [
         "D"
       ]
@@ -3155,10 +3155,10 @@
       "name": "XP Inc",
       "sector": "Financial",
       "chg": "+18.07%",
-      "close": 14.67,
+      "close": 14.73,
       "high": 17.21,
       "low": 12.64,
-      "retr": 55.6,
+      "retr": 54.2,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -3168,7 +3168,7 @@
         "70": 14.01
       },
       "weeks": 1,
-      "since": -10.9,
+      "since": -10.5,
       "kinds": [
         "D"
       ]
@@ -3181,10 +3181,10 @@
       "name": "Insmed Incorporated",
       "sector": "",
       "chg": "",
-      "close": 170.59,
+      "close": 170.68,
       "high": 171.31,
       "low": 90.39,
-      "retr": 0.9,
+      "retr": 0.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3207,10 +3207,10 @@
       "name": "Dick's Sporting Goods Inc",
       "sector": "",
       "chg": "",
-      "close": 132.33,
+      "close": 131.97,
       "high": 164.74,
       "low": 119.27,
-      "retr": 71.3,
+      "retr": 72.1,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -3220,7 +3220,7 @@
         "70": 132.91
       },
       "weeks": 1,
-      "since": -19.5,
+      "since": -19.7,
       "kinds": [
         "J"
       ]
@@ -3233,20 +3233,20 @@
       "name": "Roblox Corporation",
       "sector": "",
       "chg": "",
-      "close": 71.0,
-      "high": 71.82,
+      "close": 69.78,
+      "high": 71.84,
       "low": 33.88,
-      "retr": 2.2,
+      "retr": 5.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
       "lv": {
-        "30": 60.44,
-        "50": 52.85,
-        "70": 45.26
+        "30": 60.45,
+        "50": 52.86,
+        "70": 45.27
       },
       "weeks": 1,
-      "since": 23.7,
+      "since": 21.6,
       "kinds": [
         "J"
       ]
@@ -3259,10 +3259,10 @@
       "name": "BridgeBio Pharma Inc.",
       "sector": "",
       "chg": "",
-      "close": 88.79,
+      "close": 89.25,
       "high": 92.25,
       "low": 62.86,
-      "retr": 11.8,
+      "retr": 10.2,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3272,7 +3272,7 @@
         "70": 71.68
       },
       "weeks": 1,
-      "since": -2.6,
+      "since": -2.1,
       "kinds": [
         "J"
       ]
@@ -3285,10 +3285,10 @@
       "name": "Strategy Inc",
       "sector": "Technology",
       "chg": "+9.43%",
-      "close": 65.2,
+      "close": 64.71,
       "high": 87.41,
       "low": 63.53,
-      "retr": 93.0,
+      "retr": 95.1,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -3298,7 +3298,7 @@
         "70": 70.69
       },
       "weeks": 1,
-      "since": -18.0,
+      "since": -18.7,
       "kinds": [
         "D"
       ]
@@ -3311,10 +3311,10 @@
       "name": "Bloom Energy Corp",
       "sector": "Industrials",
       "chg": "+18.09%",
-      "close": 185.51,
+      "close": 183.0,
       "high": 234.15,
       "low": 136.88,
-      "retr": 50.0,
+      "retr": 52.6,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -3324,7 +3324,7 @@
         "70": 166.06
       },
       "weeks": 1,
-      "since": -18.4,
+      "since": -19.5,
       "kinds": [
         "D"
       ]
@@ -3337,10 +3337,10 @@
       "name": "Vaxcyte Inc",
       "sector": "Healthcare",
       "chg": "+26.12%",
-      "close": 48.22,
+      "close": 48.12,
       "high": 65.15,
       "low": 47.09,
-      "retr": 93.7,
+      "retr": 94.3,
       "zone": "⚠️ 70% 이탈 → 종료",
       "alert": false,
       "order": 8,
@@ -3350,7 +3350,7 @@
         "70": 52.51
       },
       "weeks": 1,
-      "since": -25.9,
+      "since": -26.0,
       "kinds": [
         "D"
       ]
@@ -3363,10 +3363,10 @@
       "name": "Cloudflare Inc.",
       "sector": "Technology",
       "chg": "+11.78%",
-      "close": 346.17,
+      "close": 345.57,
       "high": 389.0,
       "low": 233.62,
-      "retr": 27.6,
+      "retr": 28.0,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3376,7 +3376,7 @@
         "70": 280.23
       },
       "weeks": 1,
-      "since": 4.3,
+      "since": 4.2,
       "kinds": [
         "D"
       ]
@@ -3389,10 +3389,10 @@
       "name": "Robinhood Markets Inc",
       "sector": "Financial",
       "chg": "+6.33%",
-      "close": 71.09,
+      "close": 70.62,
       "high": 75.87,
       "low": 61.26,
-      "retr": 32.7,
+      "retr": 35.9,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -3402,7 +3402,7 @@
         "70": 65.64
       },
       "weeks": 1,
-      "since": 2.6,
+      "since": 1.9,
       "kinds": [
         "D"
       ]
@@ -3415,10 +3415,10 @@
       "name": "Argen X SE ADR",
       "sector": "Healthcare",
       "chg": "+16.10%",
-      "close": 1161.75,
+      "close": 1166.54,
       "high": 1215.28,
       "low": 787.73,
-      "retr": 12.5,
+      "retr": 11.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3428,7 +3428,7 @@
         "70": 915.99
       },
       "weeks": 1,
-      "since": 1.4,
+      "since": 1.8,
       "kinds": [
         "D"
       ]
@@ -3441,10 +3441,10 @@
       "name": "Donaldson Co Inc",
       "sector": "Industrials",
       "chg": "+8.30%",
-      "close": 88.25,
+      "close": 88.04,
       "high": 92.84,
       "low": 80.23,
-      "retr": 36.4,
+      "retr": 38.1,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -3454,7 +3454,7 @@
         "70": 84.01
       },
       "weeks": 1,
-      "since": 3.6,
+      "since": 3.3,
       "kinds": [
         "D"
       ]
@@ -3467,10 +3467,10 @@
       "name": "Enlight Renewable Energy Ltd",
       "sector": "Utilities",
       "chg": "+5.26%",
-      "close": 74.42,
+      "close": 74.38,
       "high": 77.78,
       "low": 58.76,
-      "retr": 17.6,
+      "retr": 17.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3480,7 +3480,7 @@
         "70": 64.46
       },
       "weeks": 0,
-      "since": -0.3,
+      "since": -0.4,
       "kinds": [
         "D"
       ]
@@ -3493,10 +3493,10 @@
       "name": "Netskope Inc.",
       "sector": "Technology",
       "chg": "+30.76%",
-      "close": 35.14,
+      "close": 35.63,
       "high": 37.7,
       "low": 13.31,
-      "retr": 10.5,
+      "retr": 8.5,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3506,7 +3506,7 @@
         "70": 20.63
       },
       "weeks": 1,
-      "since": -5.1,
+      "since": -3.8,
       "kinds": [
         "D"
       ]
@@ -3519,10 +3519,10 @@
       "name": "SentinelOne Inc.",
       "sector": "Technology",
       "chg": "+19.98%",
-      "close": 32.39,
+      "close": 32.36,
       "high": 34.19,
       "low": 20.5,
-      "retr": 13.1,
+      "retr": 13.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3532,7 +3532,7 @@
         "70": 24.61
       },
       "weeks": 0,
-      "since": 1.6,
+      "since": 1.5,
       "kinds": [
         "D"
       ]
@@ -3545,20 +3545,20 @@
       "name": "Banco Santander (Brasil) SA ADR",
       "sector": "Financial",
       "chg": "+11.24%",
-      "close": 4.73,
+      "close": 4.71,
       "high": 5.05,
       "low": 4.38,
-      "retr": 47.8,
-      "zone": "🔔 38.2~50%",
+      "retr": 50.7,
+      "zone": "🔔 50~61.8%",
       "alert": true,
-      "order": 3,
+      "order": 4,
       "lv": {
         "30": 4.85,
         "50": 4.72,
         "70": 4.58
       },
       "weeks": 1,
-      "since": -3.1,
+      "since": -3.5,
       "kinds": [
         "D"
       ]
@@ -3571,10 +3571,10 @@
       "name": "DocuSign Inc.",
       "sector": "Technology",
       "chg": "+15.07%",
-      "close": 82.71,
+      "close": 83.1,
       "high": 93.34,
       "low": 63.63,
-      "retr": 35.8,
+      "retr": 34.5,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -3584,7 +3584,7 @@
         "70": 72.55
       },
       "weeks": 0,
-      "since": -6.3,
+      "since": -5.9,
       "kinds": [
         "D"
       ]
@@ -3597,10 +3597,10 @@
       "name": "Credicorp Ltd",
       "sector": "Financial",
       "chg": "+6.99%",
-      "close": 355.67,
+      "close": 356.95,
       "high": 369.91,
       "low": 331.93,
-      "retr": 37.5,
+      "retr": 34.1,
       "zone": "🔔 30~38.2%",
       "alert": true,
       "order": 2,
@@ -3610,7 +3610,7 @@
         "70": 343.32
       },
       "weeks": 1,
-      "since": 1.3,
+      "since": 1.6,
       "kinds": [
         "D"
       ]
@@ -3623,10 +3623,10 @@
       "name": "Modexus Solutions Inc",
       "sector": "Industrials",
       "chg": "+22.70%",
-      "close": 252.48,
+      "close": 252.19,
       "high": 253.25,
       "low": 87.84,
-      "retr": 0.5,
+      "retr": 0.6,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3636,7 +3636,7 @@
         "70": 137.46
       },
       "weeks": 0,
-      "since": 0.6,
+      "since": 0.5,
       "kinds": [
         "D"
       ]
@@ -3649,10 +3649,10 @@
       "name": "Fortinet Inc.",
       "sector": "Technology",
       "chg": "+8.31%",
-      "close": 174.18,
+      "close": 174.29,
       "high": 186.37,
       "low": 118.62,
-      "retr": 18.0,
+      "retr": 17.8,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3662,7 +3662,7 @@
         "70": 138.95
       },
       "weeks": 0,
-      "since": -2.3,
+      "since": -2.2,
       "kinds": [
         "D"
       ]
@@ -3675,10 +3675,10 @@
       "name": "Akamai Technologies Inc.",
       "sector": "Consumer Discretionary",
       "chg": "+7.28%",
-      "close": 110.86,
+      "close": 110.36,
       "high": 114.84,
       "low": 77.37,
-      "retr": 10.6,
+      "retr": 12.0,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3688,7 +3688,7 @@
         "70": 88.61
       },
       "weeks": 0,
-      "since": 1.9,
+      "since": 1.4,
       "kinds": [
         "D"
       ]
@@ -3701,10 +3701,10 @@
       "name": "Kymera Therapeutics Inc.",
       "sector": "",
       "chg": "",
-      "close": 160.87,
+      "close": 162.24,
       "high": 182.26,
       "low": 73.05,
-      "retr": 19.6,
+      "retr": 18.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3714,7 +3714,7 @@
         "70": 105.81
       },
       "weeks": 0,
-      "since": -6.7,
+      "since": -5.9,
       "kinds": [
         "J"
       ]
@@ -3727,10 +3727,10 @@
       "name": "Netskope Inc.",
       "sector": "",
       "chg": "",
-      "close": 35.14,
+      "close": 35.63,
       "high": 37.7,
       "low": 8.35,
-      "retr": 8.7,
+      "retr": 7.1,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3740,7 +3740,7 @@
         "70": 17.16
       },
       "weeks": 0,
-      "since": -4.8,
+      "since": -3.5,
       "kinds": [
         "J"
       ]
@@ -3753,10 +3753,10 @@
       "name": "Praxis Precision Medicines Inc.",
       "sector": "",
       "chg": "",
-      "close": 368.37,
+      "close": 368.8,
       "high": 408.74,
       "low": 236.79,
-      "retr": 23.5,
+      "retr": 23.2,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3766,7 +3766,7 @@
         "70": 288.38
       },
       "weeks": 0,
-      "since": -6.1,
+      "since": -6.0,
       "kinds": [
         "J"
       ]
@@ -3779,10 +3779,10 @@
       "name": "argenx SE",
       "sector": "",
       "chg": "",
-      "close": 1161.75,
+      "close": 1166.54,
       "high": 1215.28,
       "low": 787.73,
-      "retr": 12.5,
+      "retr": 11.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3792,7 +3792,7 @@
         "70": 915.99
       },
       "weeks": 0,
-      "since": -2.2,
+      "since": -1.8,
       "kinds": [
         "J"
       ]
@@ -3805,10 +3805,10 @@
       "name": "Booz Allen Hamilton Holding Corporation",
       "sector": "",
       "chg": "",
-      "close": 109.68,
+      "close": 109.54,
       "high": 112.59,
       "low": 58.65,
-      "retr": 5.4,
+      "retr": 5.7,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3818,7 +3818,7 @@
         "70": 74.83
       },
       "weeks": 0,
-      "since": 7.0,
+      "since": 6.9,
       "kinds": [
         "J"
       ]
@@ -3831,10 +3831,10 @@
       "name": "POSCO Holdings Inc ADR",
       "sector": "Basic Materials",
       "chg": "+7.96%",
-      "close": 52.85,
+      "close": 52.63,
       "high": 54.48,
       "low": 44.6,
-      "retr": 16.5,
+      "retr": 18.7,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3844,7 +3844,7 @@
         "70": 47.56
       },
       "weeks": 0,
-      "since": 5.4,
+      "since": 5.0,
       "kinds": [
         "D"
       ]
@@ -3857,20 +3857,20 @@
       "name": "Roblox Corp",
       "sector": "Communication Services",
       "chg": "+7.97%",
-      "close": 71.0,
-      "high": 71.82,
+      "close": 69.78,
+      "high": 71.84,
       "low": 40.75,
-      "retr": 2.6,
+      "retr": 6.6,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
       "lv": {
-        "30": 62.5,
-        "50": 56.28,
-        "70": 50.07
+        "30": 62.51,
+        "50": 56.29,
+        "70": 50.08
       },
       "weeks": 0,
-      "since": 10.1,
+      "since": 8.2,
       "kinds": [
         "D"
       ]
@@ -3883,10 +3883,10 @@
       "name": "Coinbase Global Inc",
       "sector": "Financial",
       "chg": "+7.92%",
-      "close": 100.78,
+      "close": 100.1,
       "high": 111.72,
       "low": 90.32,
-      "retr": 51.1,
+      "retr": 54.3,
       "zone": "🔔 50~61.8%",
       "alert": true,
       "order": 4,
@@ -3896,7 +3896,7 @@
         "70": 96.74
       },
       "weeks": 0,
-      "since": 2.3,
+      "since": 1.6,
       "kinds": [
         "D"
       ]
@@ -3909,10 +3909,10 @@
       "name": "Freedom Holding Corp.",
       "sector": "Finance",
       "chg": "+20.68%",
-      "close": 167.98,
+      "close": 174.82,
       "high": 179.51,
       "low": 115.58,
-      "retr": 18.0,
+      "retr": 7.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3922,7 +3922,7 @@
         "70": 134.76
       },
       "weeks": 0,
-      "since": -2.7,
+      "since": 1.3,
       "kinds": [
         "D"
       ]
@@ -3935,10 +3935,10 @@
       "name": "Skydance Corp",
       "sector": "Communication Services",
       "chg": "+7.91%",
-      "close": 6.96,
+      "close": 6.87,
       "high": 7.0,
       "low": 6.17,
-      "retr": 4.8,
+      "retr": 15.7,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3948,7 +3948,7 @@
         "70": 6.42
       },
       "weeks": 0,
-      "since": 7.9,
+      "since": 6.5,
       "kinds": [
         "D"
       ]
@@ -3961,10 +3961,10 @@
       "name": "Trip.com Group Ltd ADR",
       "sector": "Consumer Cyclical",
       "chg": "+2.54%",
-      "close": 43.06,
+      "close": 43.1,
       "high": 43.74,
       "low": 37.58,
-      "retr": 11.0,
+      "retr": 10.3,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -3974,7 +3974,7 @@
         "70": 39.43
       },
       "weeks": 0,
-      "since": 2.2,
+      "since": 2.3,
       "kinds": [
         "D"
       ]
@@ -3987,10 +3987,10 @@
       "name": "NetEase Inc ADR",
       "sector": "Communication Services",
       "chg": "+2.14%",
-      "close": 107.4,
+      "close": 107.45,
       "high": 108.46,
       "low": 98.28,
-      "retr": 10.4,
+      "retr": 9.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -4000,7 +4000,7 @@
         "70": 101.33
       },
       "weeks": 0,
-      "since": 1.4,
+      "since": 1.5,
       "kinds": [
         "D"
       ]
@@ -4013,20 +4013,20 @@
       "name": "Rivian Automotive Inc",
       "sector": "Consumer Cyclical",
       "chg": "+1.30%",
-      "close": 10.95,
+      "close": 11.06,
       "high": 12.31,
       "low": 10.28,
-      "retr": 67.0,
-      "zone": "🔔 61.8~70% (마지막 방어선)",
+      "retr": 61.5,
+      "zone": "🔔 50~61.8%",
       "alert": true,
-      "order": 5,
+      "order": 4,
       "lv": {
         "30": 11.71,
         "50": 11.3,
         "70": 10.89
       },
       "weeks": 0,
-      "since": 1.3,
+      "since": 2.4,
       "kinds": [
         "D"
       ]
@@ -4039,10 +4039,10 @@
       "name": "Gilead Sciences Inc",
       "sector": "Healthcare",
       "chg": "+1.65%",
-      "close": 169.84,
+      "close": 169.87,
       "high": 175.8,
       "low": 142.6,
-      "retr": 18.0,
+      "retr": 17.9,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -4065,10 +4065,10 @@
       "name": "Chubb Limited",
       "sector": "Financial",
       "chg": "+1.18%",
-      "close": 369.08,
+      "close": 368.01,
       "high": 383.46,
       "low": 325.0,
-      "retr": 24.6,
+      "retr": 26.4,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -4078,7 +4078,7 @@
         "70": 342.54
       },
       "weeks": 0,
-      "since": -0.8,
+      "since": -1.1,
       "kinds": [
         "D"
       ]
@@ -4091,10 +4091,10 @@
       "name": "Chewy Inc",
       "sector": "Consumer Cyclical",
       "chg": "+28.25%",
-      "close": 26.05,
+      "close": 25.89,
       "high": 27.25,
       "low": 17.58,
-      "retr": 12.4,
+      "retr": 14.1,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -4104,7 +4104,7 @@
         "70": 20.48
       },
       "weeks": 0,
-      "since": -1.3,
+      "since": -1.9,
       "kinds": [
         "D"
       ]
@@ -4117,10 +4117,10 @@
       "name": "Micron Technology Inc",
       "sector": "Technology",
       "chg": "+11.11%",
-      "close": 744.94,
+      "close": 738.72,
       "high": 776.73,
       "low": 548.13,
-      "retr": 13.9,
+      "retr": 16.6,
       "zone": "🟢 고점 근처 (0~30%)",
       "alert": false,
       "order": 1,
@@ -4130,11 +4130,11 @@
         "70": 616.71
       },
       "weeks": 0,
-      "since": 0.8,
+      "since": -0.0,
       "kinds": [
         "D"
       ]
     }
   ],
-  "generated_utc": "2026-12-10T15:57:55.609206+00:00"
+  "generated_utc": "2026-12-10T17:13:50.368107+00:00"
 }
