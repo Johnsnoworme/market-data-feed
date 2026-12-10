@@ -3954,6 +3954,58 @@
       ]
     },
     {
+      "ticker": "NTES",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-09",
+      "name": "NetEase Inc ADR",
+      "sector": "Communication Services",
+      "chg": "+2.14%",
+      "close": 105.9,
+      "high": 106.49,
+      "low": 98.28,
+      "retr": 7.2,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 104.03,
+        "50": 102.38,
+        "70": 100.74
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "GILD",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-09",
+      "name": "Gilead Sciences Inc",
+      "sector": "Healthcare",
+      "chg": "+1.65%",
+      "close": 171.57,
+      "high": 175.8,
+      "low": 142.6,
+      "retr": 12.7,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 165.84,
+        "50": 159.2,
+        "70": 152.56
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "RIVN",
       "kind": "D",
       "src": "T",
@@ -4058,5 +4110,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-10T09:59:13.973533+00:00"
+  "generated_utc": "2026-12-10T10:23:05.429983+00:00"
 }
