@@ -1,3 +1,12 @@
-2026-12-11 07:40 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: P_W08C0kiOc 2일 전 / DiU9UPPbcgE 3일 전 / QT9ED8rawtQ 6일 전
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: Vny7YUZ1LCc 21시간 전 / XwSXw7Hu07o 1일 전 / XXjL8d-IkT0 AI 버블 붕괴 아니다? 지금 하락의 진짜 의미｜성상현의 매크로비욘드 풀버전
+2026-12-11 11:11 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: P_W08C0kiOc 2일 전 / DiU9UPPbcgE 4일 전 / QT9ED8rawtQ 7일 전
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: NcqbYQAGb5g 1시간 전 / Vny7YUZ1LCc 1일 전 / XwSXw7Hu07o 2일 전
+   사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
+   Gemini 실패 NcqbYQAGb5g: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash 
+   ⏳ 대기: 성상현 (매크로비욘드) · NcqbYQAGb5g · 2027년 금리 정점 돈 버는 순서가 바뀐다｜성상현의 매크로비욘드
