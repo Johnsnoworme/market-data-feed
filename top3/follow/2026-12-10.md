@@ -1,8 +1,8 @@
 # 🔔 풀백 추적 — 2026-12-10 뉴욕 종가 (8주)
 
-> 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 56개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
+> 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 55개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 128개 · 풀백 47개
+### 🏆 내 Top 3 — 추적 128개 · 풀백 46개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [AR](https://finviz.com/quote.ashx?p=w&t=AR) | Daily | 10-16 (8주 전) | 🔔 61.8~70% (마지막 방어선) | 70% | 36.06 | 39.86 ~ 36.01 (37.93) | -6.7% |
@@ -16,7 +16,7 @@
 | [SITM](https://finviz.com/quote.ashx?p=w&t=SITM) | Daily | 11-06 (5주 전) | 🔔 50~61.8% | 54% | 135.91 | 148.98 ~ 127.66 (138.32) | -2.2% |
 | [MPWR](https://finviz.com/quote.ashx?p=w&t=MPWR) | Daily | 11-09 (4주 전) | 🔔 50~61.8% | 58% | 1289.46 | 1396.94 ~ 1241.55 (1319.24) | -7.1% |
 
-> [!note]- 나머지 풀백 37개
+> [!note]- 나머지 풀백 36개
 > | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 > | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 > | [NU](https://finviz.com/quote.ashx?p=w&t=NU) | Daily | 11-13 (4주 전) | 🔔 50~61.8% | 56% | 12.23 | 12.82 ~ 11.9 (12.36) | -7.5% |
@@ -39,7 +39,6 @@
 > | [HOOD](https://finviz.com/quote.ashx?p=w&t=HOOD) | Daily | 11-30 (1주 전) | 🔔 38.2~50% | 46% | 69.2 | 71.49 ~ 65.64 (68.57) | -0.2% |
 > | [IONQ](https://finviz.com/quote.ashx?p=w&t=IONQ) | Daily | 12-04 (1주 전) | 🔔 38.2~50% | 39% | 30.02 | 31.44 ~ 25.06 (28.25) | -3.1% |
 > | [SAIL](https://finviz.com/quote.ashx?p=w&t=SAIL) | Daily | 12-07 (0주 전) | 🔔 38.2~50% | 42% | 23.38 | 24.53 ~ 20.77 (22.65) | -0.8% |
-> | [EFX](https://finviz.com/quote.ashx?p=w&t=EFX) | Daily | 10-20 (7주 전) | 🔔 30~38.2% | 37% | 174.22 | 178.45 ~ 154.53 (166.49) | -1.0% |
 > | [CRL](https://finviz.com/quote.ashx?p=w&t=CRL) | Daily | 10-21 (7주 전) | 🔔 30~38.2% | 34% | 327.65 | 334.14 ~ 273.5 (303.82) | -5.0% |
 > | [R](https://finviz.com/quote.ashx?p=w&t=R) | Daily | 10-22 (7주 전) | 🔔 30~38.2% | 37% | 275.74 | 281.67 ~ 247.85 (264.76) | +4.2% |
 > | [RRC](https://finviz.com/quote.ashx?p=w&t=RRC) | Daily | 10-26 (6주 전) | 🔔 30~38.2% | 34% | 50.05 | 50.86 ~ 42.8 (46.83) | -6.6% |
@@ -57,8 +56,8 @@
 > | [AVGO](https://finviz.com/quote.ashx?p=w&t=AVGO) | Daily | 12-09 (0주 전) | 🔔 30~38.2% | 34% | 322.66 | 325.39 ~ 298.31 (311.85) | +2.0% |
 > | [GFI](https://finviz.com/quote.ashx?p=w&t=GFI) | Daily | 12-10 (0주 전) | 🔔 30~38.2% | 33% | 37.31 | 37.55 ~ 33.91 (35.73) | +0.0% |
 
-> [!note]- 대기 52개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> CB 29%, MU 29%, ICLR 29%, KYMR 29%, CART 28%, NBIX 27%, PKX 26%, VOD 26%, ALNY 26%, A 26%, ENLT 25%, MDLN 24%, PDD 24%, ALLE 24%, PANW 23%, SMMT 23%, ANT 22%, FTNT 22%, RKT 20%, RYAAY 20%, U 20%, GILD 19%, SKM 19%, SNY 18%, AKAM 18%, TCOM 18%, HAS 17%, GMAB 17%, PCOR 17%, S 17%, ACM 16%, ARGX 16%, MICC 16%, FWONA 16%, SKYD 16%, CHWY 15%, HTHT 15%, NTES 15%, HDB 15%, NTSK 13%, GKOS 13%, CHTR 12%, SPOT 12%, IDXX 11%, FRHC 11%, GEN 10%, REGN 9%, APP 7%, RBLX 7%, ESLT 2%, INSM 1%, MOD 0%
+> [!note]- 대기 53개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> CB 29%, MU 29%, ICLR 29%, KYMR 29%, CART 28%, NBIX 27%, PKX 26%, VOD 26%, ALNY 26%, A 26%, ENLT 25%, MDLN 24%, EFX 24%, PDD 24%, ALLE 24%, PANW 23%, SMMT 23%, ANT 22%, FTNT 22%, RKT 20%, RYAAY 20%, U 20%, GILD 19%, SKM 19%, SNY 18%, AKAM 18%, TCOM 18%, HAS 17%, GMAB 17%, PCOR 17%, S 17%, ACM 16%, ARGX 16%, MICC 16%, FWONA 16%, SKYD 16%, CHWY 15%, HTHT 15%, NTES 15%, HDB 15%, NTSK 13%, GKOS 13%, CHTR 12%, SPOT 12%, IDXX 11%, FRHC 11%, GEN 10%, REGN 9%, APP 7%, RBLX 7%, ESLT 2%, INSM 1%, MOD 0%
 
 ⚠️ 70% 이탈로 종료: OVV, EQNR, PAYP, WDC, SMCI, VG, INIO, LITE, SOFI, CLS, VRT, NXT, TEM, FISV, XYZ, HUBS, AMD, ARM, NVDA, ALAB, CRDO, STLA, DKS, LI, ASTS, BBD, ITUB, MSTR, PCVX
 

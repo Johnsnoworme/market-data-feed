@@ -291,24 +291,24 @@
       "ticker": "EFX",
       "kind": "D",
       "src": "T",
-      "date": "2026-10-20",
+      "date": "2026-12-10",
       "name": "Equifax Inc",
       "sector": "Industrials",
-      "chg": "+11.33%",
+      "chg": "+5.24%",
       "close": 174.22,
-      "high": 196.4,
+      "high": 185.91,
       "low": 136.59,
-      "retr": 37.1,
-      "zone": "🔔 30~38.2%",
-      "alert": true,
-      "order": 2,
+      "retr": 23.7,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
       "lv": {
-        "30": 178.45,
-        "50": 166.49,
-        "70": 154.53
+        "30": 171.11,
+        "50": 161.25,
+        "70": 151.39
       },
-      "weeks": 7,
-      "since": -1.0,
+      "weeks": 0,
+      "since": 0.0,
       "kinds": [
         "D"
       ]
@@ -4064,7 +4064,7 @@
       "date": "2026-12-10",
       "name": "Ryanair Holdings Plc ADR",
       "sector": "Industrials",
-      "chg": "+6.04%",
+      "chg": "+6.81%",
       "close": 55.67,
       "high": 56.81,
       "low": 51.02,
@@ -4090,7 +4090,7 @@
       "date": "2026-12-10",
       "name": "Magnum Ice Cream Company NV",
       "sector": "Consumer Defensive",
-      "chg": "+5.61%",
+      "chg": "+5.34%",
       "close": 19.66,
       "high": 20.2,
       "low": 16.86,
@@ -4162,5 +4162,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-11T11:46:49.248456+00:00"
+  "generated_utc": "2026-12-11T12:04:51.779229+00:00"
 }
