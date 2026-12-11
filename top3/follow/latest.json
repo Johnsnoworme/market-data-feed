@@ -4064,7 +4064,7 @@
       "date": "2026-12-10",
       "name": "Magnum Ice Cream Company NV",
       "sector": "Consumer Defensive",
-      "chg": "+8.29%",
+      "chg": "+6.60%",
       "close": 19.66,
       "high": 20.2,
       "low": 16.86,
@@ -4090,7 +4090,7 @@
       "date": "2026-12-10",
       "name": "Ryanair Holdings Plc ADR",
       "sector": "Industrials",
-      "chg": "+6.34%",
+      "chg": "+5.53%",
       "close": 55.67,
       "high": 56.81,
       "low": 51.02,
@@ -4102,6 +4102,32 @@
         "30": 55.07,
         "50": 53.92,
         "70": 52.76
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "VOD",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-10",
+      "name": "Vodafone Group plc ADR",
+      "sector": "Communication Services",
+      "chg": "+4.35%",
+      "close": 14.25,
+      "high": 14.62,
+      "low": 13.21,
+      "retr": 26.2,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 14.2,
+        "50": 13.91,
+        "70": 13.63
       },
       "weeks": 0,
       "since": 0.0,
@@ -4136,5 +4162,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-11T11:11:36.449595+00:00"
+  "generated_utc": "2026-12-11T11:34:21.457683+00:00"
 }
