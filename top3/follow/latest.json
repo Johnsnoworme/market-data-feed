@@ -4058,13 +4058,39 @@
       ]
     },
     {
+      "ticker": "RYAAY",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-10",
+      "name": "Ryanair Holdings Plc ADR",
+      "sector": "Industrials",
+      "chg": "+6.04%",
+      "close": 55.67,
+      "high": 56.81,
+      "low": 51.02,
+      "retr": 19.7,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 55.07,
+        "50": 53.92,
+        "70": 52.76
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "MICC",
       "kind": "D",
       "src": "T",
       "date": "2026-12-10",
       "name": "Magnum Ice Cream Company NV",
       "sector": "Consumer Defensive",
-      "chg": "+6.60%",
+      "chg": "+5.61%",
       "close": 19.66,
       "high": 20.2,
       "low": 16.86,
@@ -4084,24 +4110,24 @@
       ]
     },
     {
-      "ticker": "RYAAY",
+      "ticker": "GFI",
       "kind": "D",
       "src": "T",
       "date": "2026-12-10",
-      "name": "Ryanair Holdings Plc ADR",
-      "sector": "Industrials",
-      "chg": "+5.53%",
-      "close": 55.67,
-      "high": 56.81,
-      "low": 51.02,
-      "retr": 19.7,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
+      "name": "Gold Fields Ltd ADR",
+      "sector": "Basic Materials",
+      "chg": "+4.40%",
+      "close": 37.31,
+      "high": 40.27,
+      "low": 31.19,
+      "retr": 32.6,
+      "zone": "🔔 30~38.2%",
+      "alert": true,
+      "order": 2,
       "lv": {
-        "30": 55.07,
-        "50": 53.92,
-        "70": 52.76
+        "30": 37.55,
+        "50": 35.73,
+        "70": 33.91
       },
       "weeks": 0,
       "since": 0.0,
@@ -4134,33 +4160,7 @@
       "kinds": [
         "D"
       ]
-    },
-    {
-      "ticker": "GFI",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-10",
-      "name": "Gold Fields Ltd ADR",
-      "sector": "Basic Materials",
-      "chg": "+4.31%",
-      "close": 37.31,
-      "high": 40.27,
-      "low": 31.19,
-      "retr": 32.6,
-      "zone": "🔔 30~38.2%",
-      "alert": true,
-      "order": 2,
-      "lv": {
-        "30": 37.55,
-        "50": 35.73,
-        "70": 33.91
-      },
-      "weeks": 0,
-      "since": 0.0,
-      "kinds": [
-        "D"
-      ]
     }
   ],
-  "generated_utc": "2026-12-11T11:34:21.457683+00:00"
+  "generated_utc": "2026-12-11T11:46:49.248456+00:00"
 }
