@@ -913,14 +913,14 @@
   },
   "NcqbYQAGb5g": {
     "ch": "ssh",
-    "title": "2027년 금리 정점 돈 버는 순서가 바뀐다｜성상현의 매크로비욘드",
-    "name": "2026-12-11 2027년 금리 정점 돈 버는 순서가 바뀐다｜성상현의 매크로비욘드",
+    "title": "2027년 금융억압의 시대 우리의 투자는?｜성상현의 매크로비욘드",
+    "name": "2026-12-11 2027년 금융억압의 시대 우리의 투자는｜성상현의 매크로비욘드",
     "daily": "2026-12-12",
     "published_utc": "2026-12-11T10:11:08.780276+00:00",
-    "status": "stub",
-    "model": "",
+    "status": "done",
+    "model": "gemini-3.8-flash",
     "tries": 1,
-    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
-    "updated_utc": "2026-12-11T11:11:08+00:00"
+    "error": "",
+    "updated_utc": "2026-12-11T19:51:11+00:00"
   }
 }
