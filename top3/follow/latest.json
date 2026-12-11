@@ -3827,10 +3827,10 @@
       "ticker": "FRHC",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "name": "Freedom Holding Corp.",
       "sector": "Finance",
-      "chg": "+20.68%",
+      "chg": "+5.57%",
       "close": 189.17,
       "high": 198.0,
       "low": 115.58,
@@ -3844,7 +3844,7 @@
         "70": 140.31
       },
       "weeks": 0,
-      "since": 9.6,
+      "since": 0.0,
       "kinds": [
         "D"
       ]
@@ -3853,10 +3853,10 @@
       "ticker": "SKYD",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-09",
-      "name": "Skydance Corp",
-      "sector": "Communication Services",
-      "chg": "+7.91%",
+      "date": "2026-12-10",
+      "name": "Skydance Corporation",
+      "sector": "Industrials",
+      "chg": "+7.44%",
       "close": 6.93,
       "high": 7.07,
       "low": 6.17,
@@ -3870,7 +3870,7 @@
         "70": 6.44
       },
       "weeks": 0,
-      "since": 7.4,
+      "since": 0.0,
       "kinds": [
         "D"
       ]
@@ -4058,6 +4058,32 @@
       ]
     },
     {
+      "ticker": "SMDS",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-10",
+      "name": "DS Smith plc",
+      "sector": "Consumer Discretionary",
+      "chg": "+4.92%",
+      "close": 10.23,
+      "high": 10.66,
+      "low": 8.01,
+      "retr": 16.2,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 9.86,
+        "50": 9.34,
+        "70": 8.81
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "RYAAY",
       "kind": "D",
       "src": "T",
@@ -4162,5 +4188,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-11T12:04:51.779229+00:00"
+  "generated_utc": "2026-12-11T12:19:58.151288+00:00"
 }

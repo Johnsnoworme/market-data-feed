@@ -2,7 +2,7 @@
 
 > 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 55개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 128개 · 풀백 46개
+### 🏆 내 Top 3 — 추적 129개 · 풀백 46개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [AR](https://finviz.com/quote.ashx?p=w&t=AR) | Daily | 10-16 (8주 전) | 🔔 61.8~70% (마지막 방어선) | 70% | 36.06 | 39.86 ~ 36.01 (37.93) | -6.7% |
@@ -56,8 +56,8 @@
 > | [AVGO](https://finviz.com/quote.ashx?p=w&t=AVGO) | Daily | 12-09 (0주 전) | 🔔 30~38.2% | 34% | 322.66 | 325.39 ~ 298.31 (311.85) | +2.0% |
 > | [GFI](https://finviz.com/quote.ashx?p=w&t=GFI) | Daily | 12-10 (0주 전) | 🔔 30~38.2% | 33% | 37.31 | 37.55 ~ 33.91 (35.73) | +0.0% |
 
-> [!note]- 대기 53개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> CB 29%, MU 29%, ICLR 29%, KYMR 29%, CART 28%, NBIX 27%, PKX 26%, VOD 26%, ALNY 26%, A 26%, ENLT 25%, MDLN 24%, EFX 24%, PDD 24%, ALLE 24%, PANW 23%, SMMT 23%, ANT 22%, FTNT 22%, RKT 20%, RYAAY 20%, U 20%, GILD 19%, SKM 19%, SNY 18%, AKAM 18%, TCOM 18%, HAS 17%, GMAB 17%, PCOR 17%, S 17%, ACM 16%, ARGX 16%, MICC 16%, FWONA 16%, SKYD 16%, CHWY 15%, HTHT 15%, NTES 15%, HDB 15%, NTSK 13%, GKOS 13%, CHTR 12%, SPOT 12%, IDXX 11%, FRHC 11%, GEN 10%, REGN 9%, APP 7%, RBLX 7%, ESLT 2%, INSM 1%, MOD 0%
+> [!note]- 대기 54개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> CB 29%, MU 29%, ICLR 29%, KYMR 29%, CART 28%, NBIX 27%, PKX 26%, VOD 26%, ALNY 26%, A 26%, ENLT 25%, MDLN 24%, EFX 24%, PDD 24%, ALLE 24%, PANW 23%, SMMT 23%, ANT 22%, FTNT 22%, RKT 20%, RYAAY 20%, U 20%, GILD 19%, SKM 19%, SNY 18%, AKAM 18%, TCOM 18%, HAS 17%, GMAB 17%, PCOR 17%, S 17%, ACM 16%, ARGX 16%, MICC 16%, SMDS 16%, FWONA 16%, SKYD 16%, CHWY 15%, HTHT 15%, NTES 15%, HDB 15%, NTSK 13%, GKOS 13%, CHTR 12%, SPOT 12%, IDXX 11%, FRHC 11%, GEN 10%, REGN 9%, APP 7%, RBLX 7%, ESLT 2%, INSM 1%, MOD 0%
 
 ⚠️ 70% 이탈로 종료: OVV, EQNR, PAYP, WDC, SMCI, VG, INIO, LITE, SOFI, CLS, VRT, NXT, TEM, FISV, XYZ, HUBS, AMD, ARM, NVDA, ALAB, CRDO, STLA, DKS, LI, ASTS, BBD, ITUB, MSTR, PCVX
 
