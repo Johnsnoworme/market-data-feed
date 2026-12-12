@@ -120,7 +120,7 @@
     "sector": "Technology"
   },
   "APP": {
-    "date": "2026-11-06",
+    "date": "2026-12-11",
     "name": "AppLovin",
     "sector": "Communication Services"
   },
@@ -135,7 +135,7 @@
     "sector": "Technology"
   },
   "CHTR": {
-    "date": "2026-11-13",
+    "date": "2026-12-11",
     "name": "Charter Communications",
     "sector": "Communication Services"
   },
@@ -195,12 +195,12 @@
     "sector": "Health Care"
   },
   "NTSK": {
-    "date": "2026-12-04",
+    "date": "2026-12-11",
     "name": "Netskope Inc.",
     "sector": "Technology"
   },
   "PRAX": {
-    "date": "2026-12-04",
+    "date": "2026-12-11",
     "name": "Praxis Precision Medicines Inc.",
     "sector": "Health Care"
   },
@@ -210,7 +210,7 @@
     "sector": "Health Care"
   },
   "BAH": {
-    "date": "2026-12-04",
+    "date": "2026-12-11",
     "name": "Booz Allen Hamilton Holding Corporation",
     "sector": "Consumer Discretionary"
   }

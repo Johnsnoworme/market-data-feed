@@ -6,11 +6,12 @@
       "sector": "Technology",
       "first": "12/04",
       "weeks": [
-        "12/04"
+        "12/04",
+        "12/11"
       ],
-      "last": "12/04",
+      "last": "12/11",
       "score": 34.3,
-      "up": 54.2,
+      "up": 40.0,
       "near": true
     },
     "PRAX": {
@@ -18,11 +19,12 @@
       "sector": "Health Care",
       "first": "12/04",
       "weeks": [
-        "12/04"
+        "12/04",
+        "12/11"
       ],
-      "last": "12/04",
-      "score": 23.1,
-      "up": 30.6,
+      "last": "12/11",
+      "score": 22.9,
+      "up": 28.2,
       "near": true
     },
     "KYMR": {
@@ -54,14 +56,39 @@
       "sector": "Consumer Discretionary",
       "first": "12/04",
       "weeks": [
-        "12/04"
+        "12/04",
+        "12/11"
       ],
-      "last": "12/04",
-      "score": 18.9,
-      "up": 26.5,
+      "last": "12/11",
+      "score": 27.4,
+      "up": 32.7,
+      "near": true
+    },
+    "CHTR": {
+      "name": "Charter Communications",
+      "sector": "Communication Services",
+      "first": "12/11",
+      "weeks": [
+        "12/11"
+      ],
+      "last": "12/11",
+      "score": 31.3,
+      "up": 36.5,
+      "near": true
+    },
+    "APP": {
+      "name": "AppLovin",
+      "sector": "Communication Services",
+      "first": "12/11",
+      "weeks": [
+        "12/11"
+      ],
+      "last": "12/11",
+      "score": 23.5,
+      "up": 28.8,
       "near": true
     }
   },
   "version": 3,
-  "last_week": "2026-12-04"
+  "last_week": "2026-12-11"
 }
