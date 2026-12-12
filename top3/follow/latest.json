@@ -1328,32 +1328,6 @@
       ]
     },
     {
-      "ticker": "APP",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-11-06",
-      "name": "AppLovin",
-      "sector": "",
-      "chg": "",
-      "close": 448.53,
-      "high": 455.9,
-      "low": 225.19,
-      "retr": 3.2,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 386.69,
-        "50": 340.54,
-        "70": 294.4
-      },
-      "weeks": 5,
-      "since": 14.6,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
       "ticker": "FISV",
       "kind": "J",
       "src": "J",
@@ -1744,32 +1718,6 @@
       ]
     },
     {
-      "ticker": "CHTR",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-11-13",
-      "name": "Charter Communications",
-      "sector": "",
-      "chg": "",
-      "close": 175.76,
-      "high": 184.39,
-      "low": 101.11,
-      "retr": 10.4,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 159.41,
-        "50": 142.75,
-        "70": 126.09
-      },
-      "weeks": 4,
-      "since": 27.0,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
       "ticker": "FROG",
       "kind": "J",
       "src": "J",
@@ -2155,6 +2103,32 @@
       },
       "weeks": 0,
       "since": 4.4,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "INSM",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-24",
+      "name": "Insmed Incorporated",
+      "sector": "Health Care",
+      "chg": "+14.13%",
+      "close": 170.09,
+      "high": 171.31,
+      "low": 92.63,
+      "retr": 1.6,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 147.71,
+        "50": 131.97,
+        "70": 116.23
+      },
+      "weeks": 2,
+      "since": -0.0,
       "kinds": [
         "D"
       ]
@@ -2758,32 +2732,6 @@
       ]
     },
     {
-      "ticker": "ASTS",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-26",
-      "name": "AST SpaceMobile Inc.",
-      "sector": "Consumer Discretionary",
-      "chg": "+10.25%",
-      "close": 23.91,
-      "high": 31.35,
-      "low": 22.5,
-      "retr": 84.1,
-      "zone": "⚠️ 70% 이탈 → 종료",
-      "alert": false,
-      "order": 8,
-      "lv": {
-        "30": 28.7,
-        "50": 26.93,
-        "70": 25.16
-      },
-      "weeks": 2,
-      "since": -8.1,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "BBD",
       "kind": "D",
       "src": "T",
@@ -2885,6 +2833,32 @@
       "since": -9.8,
       "kinds": [
         "D"
+      ]
+    },
+    {
+      "ticker": "INSM",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-11-27",
+      "name": "Insmed Incorporated",
+      "sector": "",
+      "chg": "",
+      "close": 170.09,
+      "high": 171.31,
+      "low": 90.39,
+      "retr": 1.5,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 147.03,
+        "50": 130.85,
+        "70": 114.67
+      },
+      "weeks": 2,
+      "since": -0.2,
+      "kinds": [
+        "J"
       ]
     },
     {
@@ -3408,58 +3382,6 @@
       ]
     },
     {
-      "ticker": "NTSK",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-04",
-      "name": "Netskope Inc.",
-      "sector": "",
-      "chg": "",
-      "close": 33.51,
-      "high": 37.7,
-      "low": 8.35,
-      "retr": 14.3,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 28.9,
-        "50": 23.03,
-        "70": 17.16
-      },
-      "weeks": 1,
-      "since": -9.2,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "PRAX",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-04",
-      "name": "Praxis Precision Medicines Inc.",
-      "sector": "",
-      "chg": "",
-      "close": 385.18,
-      "high": 408.74,
-      "low": 236.79,
-      "retr": 13.7,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 357.16,
-        "50": 322.77,
-        "70": 288.38
-      },
-      "weeks": 1,
-      "since": -1.8,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
       "ticker": "ARGX",
       "kind": "J",
       "src": "J",
@@ -3481,32 +3403,6 @@
       },
       "weeks": 1,
       "since": -3.7,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "BAH",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-04",
-      "name": "Booz Allen Hamilton Holding Corporation",
-      "sector": "",
-      "chg": "",
-      "close": 107.48,
-      "high": 112.59,
-      "low": 58.65,
-      "retr": 9.5,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 96.41,
-        "50": 85.62,
-        "70": 74.83
-      },
-      "weeks": 1,
-      "since": 4.9,
       "kinds": [
         "J"
       ]
@@ -4056,7 +3952,137 @@
       "kinds": [
         "D"
       ]
+    },
+    {
+      "ticker": "APP",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-11",
+      "name": "AppLovin",
+      "sector": "",
+      "chg": "",
+      "close": 448.53,
+      "high": 455.9,
+      "low": 225.19,
+      "retr": 3.2,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 386.69,
+        "50": 340.54,
+        "70": 294.4
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
+      "ticker": "CHTR",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-11",
+      "name": "Charter Communications",
+      "sector": "",
+      "chg": "",
+      "close": 175.76,
+      "high": 184.39,
+      "low": 101.11,
+      "retr": 10.4,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 159.41,
+        "50": 142.75,
+        "70": 126.09
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
+      "ticker": "NTSK",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-11",
+      "name": "Netskope Inc.",
+      "sector": "",
+      "chg": "",
+      "close": 33.51,
+      "high": 37.3,
+      "low": 8.64,
+      "retr": 13.2,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 28.7,
+        "50": 22.97,
+        "70": 17.24
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
+      "ticker": "PRAX",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-11",
+      "name": "Praxis Precision Medicines Inc.",
+      "sector": "",
+      "chg": "",
+      "close": 385.18,
+      "high": 399.92,
+      "low": 236.79,
+      "retr": 9.0,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 350.98,
+        "50": 318.36,
+        "70": 285.73
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
+      "ticker": "BAH",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-11",
+      "name": "Booz Allen Hamilton Holding Corporation",
+      "sector": "",
+      "chg": "",
+      "close": 107.48,
+      "high": 112.59,
+      "low": 58.65,
+      "retr": 9.5,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 96.41,
+        "50": 85.62,
+        "70": 74.83
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
     }
   ],
-  "generated_utc": "2026-12-12T11:32:02.480653+00:00"
+  "generated_utc": "2026-12-12T11:51:50.685476+00:00"
 }
