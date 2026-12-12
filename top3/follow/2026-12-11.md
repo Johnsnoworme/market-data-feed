@@ -2,7 +2,7 @@
 
 > 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 51개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 128개 · 풀백 43개
+### 🏆 내 Top 3 — 추적 129개 · 풀백 43개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [ALAB](https://finviz.com/quote.ashx?p=w&t=ALAB) | Daily | 11-23 (2주 전) | 🔔 61.8~70% (마지막 방어선) | 70% | 187.07 | 212.86 ~ 186.73 (199.79) | -15.8% |
@@ -56,7 +56,7 @@
 > [!note]- 대기 60개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
 > SAIL 29%, GILD 29%, PKX 28%, CART 27%, SMMT 27%, A 27%, NBIX 24%, QXO 24%, PANW 23%, GFI 23%, S 23%, PCOR 21%, TTWO 21%, MDLN 21%, EFX 20%, FTNT 20%, GMAB 19%, U 18%, ACM 18%, COHR 18%, ENLT 18%, ALLE 18%, NTSK 17%, ARGX 17%, FRHC 17%, RIVN 16%, SKM 15%, AKAM 15%, SNY 15%, SKYD 14%, GEN 14%, RYAAY 13%, HTHT 13%, HAS 13%, SPOT 13%, MICC 12%, FWONA 12%, ANT 12%, GKOS 12%, CHTR 10%, IDXX 10%, MU 9%, RKT 8%, PDD 8%, TCOM 8%, VOD 8%, REGN 8%, RBLX 8%, CHWY 6%, HDB 4%, LSCC 4%, SHOP 4%, LTM 4%, APP 3%, AVGO 3%, UAL 3%, NTES 3%, INSM 2%, MOD 1%, ESLT 0%
 
-⚠️ 70% 이탈로 종료: WDC, SMCI, VG, INIO, LITE, SOFI, CLS, NBIS, VRT, NXT, TEM, FISV, XYZ, CRWV, HUBS, AMD, ARM, NVDA, CRDO, STLA, HPQ, BBD, ITUB, MSTR, PCVX
+⚠️ 70% 이탈로 종료: WDC, SMCI, VG, INIO, LITE, SOFI, CLS, NBIS, VRT, NXT, TEM, FISV, XYZ, CRWV, HUBS, AMD, ARM, NVDA, CRDO, STLA, HPQ, ASTS, BBD, ITUB, MSTR, PCVX
 
 ### 🧭 김종봉 후보 — 추적 29개 · 풀백 8개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |

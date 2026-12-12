@@ -2732,6 +2732,32 @@
       ]
     },
     {
+      "ticker": "ASTS",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-26",
+      "name": "AST SpaceMobile Inc.",
+      "sector": "Consumer Discretionary",
+      "chg": "+10.25%",
+      "close": 23.91,
+      "high": 31.35,
+      "low": 22.5,
+      "retr": 84.1,
+      "zone": "⚠️ 70% 이탈 → 종료",
+      "alert": false,
+      "order": 8,
+      "lv": {
+        "30": 28.7,
+        "50": 26.93,
+        "70": 25.16
+      },
+      "weeks": 2,
+      "since": -8.1,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "BBD",
       "kind": "D",
       "src": "T",
@@ -4084,5 +4110,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-12T11:51:50.685476+00:00"
+  "generated_utc": "2026-12-12T11:58:13.296691+00:00"
 }
