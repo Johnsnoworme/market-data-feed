@@ -58,7 +58,7 @@
 
 ⚠️ 70% 이탈로 종료: WDC, SMCI, VG, INIO, LITE, SOFI, CLS, NBIS, VRT, NXT, TEM, FISV, XYZ, CRWV, HUBS, AMD, ARM, NVDA, CRDO, STLA, HPQ, ASTS, BBD, ITUB, MSTR, PCVX
 
-### 🧭 김종봉 후보 — 추적 29개 · 풀백 8개
+### 🧭 김종봉 후보 — 추적 28개 · 풀백 8개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [DKS](https://finviz.com/quote.ashx?p=w&t=DKS) | 주간 | 11-27 (2주 전) | 🔔 61.8~70% (마지막 방어선) | 66% | 133.66 | 149.65 ~ 131.63 (140.64) | -17.9% |
@@ -70,8 +70,8 @@
 | [FERG](https://finviz.com/quote.ashx?p=w&t=FERG) | 주간 | 11-13 (4주 전) | 🔔 30~38.2% | 33% | 248.33 | 249.76 ~ 227.82 (238.79) | -2.8% |
 | [TU](https://finviz.com/quote.ashx?p=w&t=TU) | 주간 | 11-20 (3주 전) | 🔔 30~38.2% | 37% | 9.81 | 10.05 ~ 8.61 (9.33) | -10.2% |
 
-> [!note]- 대기 19개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> KYMR 27%, ROP 20%, LNG 19%, ICLR 19%, ACM 18%, SOLS 18%, PCOR 17%, ARGX 17%, GMAB 14%, NTSK 13%, GKOS 13%, CHTR 10%, HAS 10%, BAH 10%, PRAX 9%, BBIO 8%, RBLX 6%, APP 3%, INSM 2%
+> [!note]- 대기 18개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> KYMR 27%, ROP 20%, LNG 19%, ICLR 19%, ACM 18%, SOLS 18%, PCOR 17%, ARGX 17%, GMAB 14%, NTSK 13%, GKOS 13%, CHTR 10%, HAS 10%, PRAX 9%, BBIO 8%, RBLX 6%, APP 3%, INSM 2%
 
 ⚠️ 70% 이탈로 종료: FICO, FISV
 

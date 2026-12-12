@@ -4082,33 +4082,7 @@
       "kinds": [
         "J"
       ]
-    },
-    {
-      "ticker": "BAH",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-11",
-      "name": "Booz Allen Hamilton Holding Corporation",
-      "sector": "",
-      "chg": "",
-      "close": 107.48,
-      "high": 112.59,
-      "low": 58.65,
-      "retr": 9.5,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 96.41,
-        "50": 85.62,
-        "70": 74.83
-      },
-      "weeks": 0,
-      "since": 0.0,
-      "kinds": [
-        "J"
-      ]
     }
   ],
-  "generated_utc": "2026-12-12T16:03:12.840916+00:00"
+  "generated_utc": "2026-12-12T17:16:28.980136+00:00"
 }
