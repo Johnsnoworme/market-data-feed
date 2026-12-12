@@ -2160,32 +2160,6 @@
       ]
     },
     {
-      "ticker": "INSM",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-24",
-      "name": "Insmed Incorporated",
-      "sector": "Health Care",
-      "chg": "+14.13%",
-      "close": 170.09,
-      "high": 171.31,
-      "low": 92.63,
-      "retr": 1.6,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 147.71,
-        "50": 131.97,
-        "70": 116.23
-      },
-      "weeks": 2,
-      "since": -0.0,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "PDD",
       "kind": "D",
       "src": "T",
@@ -2911,32 +2885,6 @@
       "since": -9.8,
       "kinds": [
         "D"
-      ]
-    },
-    {
-      "ticker": "INSM",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-11-27",
-      "name": "Insmed Incorporated",
-      "sector": "",
-      "chg": "",
-      "close": 170.09,
-      "high": 171.31,
-      "low": 90.39,
-      "retr": 1.5,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 147.03,
-        "50": 130.85,
-        "70": 114.67
-      },
-      "weeks": 2,
-      "since": -0.2,
-      "kinds": [
-        "J"
       ]
     },
     {
@@ -4110,5 +4058,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-12T11:17:19.959677+00:00"
+  "generated_utc": "2026-12-12T11:32:02.480653+00:00"
 }
