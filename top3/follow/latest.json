@@ -1484,32 +1484,6 @@
       ]
     },
     {
-      "ticker": "TTWO",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-10",
-      "name": "Take-Two Interactive Software Inc",
-      "sector": "Communication Services",
-      "chg": "+8.31%",
-      "close": 231.96,
-      "high": 244.81,
-      "low": 183.86,
-      "retr": 21.1,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 226.52,
-        "50": 214.33,
-        "70": 202.14
-      },
-      "weeks": 4,
-      "since": 3.3,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "CRWV",
       "kind": "D",
       "src": "T",
@@ -4110,5 +4084,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-13T10:16:03.754975+00:00"
+  "generated_utc": "2026-12-13T15:00:11.456688+00:00"
 }
