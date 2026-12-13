@@ -3148,32 +3148,6 @@
       ]
     },
     {
-      "ticker": "ENLT",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-07",
-      "name": "Enlight Renewable Energy Ltd",
-      "sector": "Utilities",
-      "chg": "+5.26%",
-      "close": 74.4,
-      "high": 77.78,
-      "low": 58.76,
-      "retr": 17.7,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 72.07,
-        "50": 68.27,
-        "70": 64.46
-      },
-      "weeks": 0,
-      "since": -0.4,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "NTSK",
       "kind": "D",
       "src": "T",
@@ -4110,5 +4084,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-13T09:46:16.972098+00:00"
+  "generated_utc": "2026-12-13T10:00:52.904226+00:00"
 }
