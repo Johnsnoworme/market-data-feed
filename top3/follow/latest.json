@@ -3750,8 +3750,8 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-11",
-      "name": "United Airlines Holdings Inc.",
-      "sector": "Consumer Discretionary",
+      "name": "United Airlines Holdings Inc",
+      "sector": "Industrials",
       "chg": "+10.81%",
       "close": 113.19,
       "high": 113.78,
@@ -3776,8 +3776,8 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-11",
-      "name": "LATAM Airlines Group S.A.",
-      "sector": "Consumer Discretionary",
+      "name": "LATAM Airlines Group SA ADR",
+      "sector": "Industrials",
       "chg": "+9.80%",
       "close": 53.57,
       "high": 54.04,
@@ -3958,7 +3958,7 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-11",
-      "name": "Shopify Inc.",
+      "name": "Shopify Inc",
       "sector": "Technology",
       "chg": "+10.31%",
       "close": 161.28,
@@ -4110,5 +4110,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-13T09:40:54.567329+00:00"
+  "generated_utc": "2026-12-13T09:46:16.972098+00:00"
 }
