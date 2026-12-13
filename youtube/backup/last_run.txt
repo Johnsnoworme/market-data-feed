@@ -1,3 +1,5 @@
-2026-12-12 18:33 UTC · Gemini 키 있음
+2026-12-13 06:00 UTC · Gemini 키 있음
 소수몽키: 목록 10개 읽음 · 위 3개: P_W08C0kiOc 4일 전 / DiU9UPPbcgE 5일 전 / QT9ED8rawtQ 8일 전
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: ri9o7yTCKl0 15시간 전 / NcqbYQAGb5g 1일 전 / Vny7YUZ1LCc 2일 전
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: HYZXEoIxw0g 3시간 전 / ri9o7yTCKl0 1일 전 / NcqbYQAGb5g 1일 전
+   사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
+   ✅ 요약: 성상현 (매크로비욘드) · HYZXEoIxw0g · AI에 가려진 미국의 민낯 2027년 금리 방향은?｜성상현의 매크로비욘드
