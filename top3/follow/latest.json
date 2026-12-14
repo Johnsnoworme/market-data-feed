@@ -600,32 +600,6 @@
       ]
     },
     {
-      "ticker": "SOFI",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-10-27",
-      "name": "SoFi Technologies Inc",
-      "sector": "Financial",
-      "chg": "+13.42%",
-      "close": 12.74,
-      "high": 17.74,
-      "low": 13.86,
-      "retr": 128.9,
-      "zone": "⚠️ 70% 이탈 → 종료",
-      "alert": false,
-      "order": 8,
-      "lv": {
-        "30": 16.58,
-        "50": 15.8,
-        "70": 15.02
-      },
-      "weeks": 6,
-      "since": -22.3,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "CLS",
       "kind": "D",
       "src": "T",
@@ -3466,7 +3440,7 @@
       "date": "2026-12-11",
       "name": "Roblox Corp",
       "sector": "Communication Services",
-      "chg": "+5.52%",
+      "chg": "+5.62%",
       "close": 71.58,
       "high": 74.17,
       "low": 40.75,
@@ -4162,5 +4136,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-14T09:59:24.648976+00:00"
+  "generated_utc": "2026-12-14T10:11:45.333090+00:00"
 }
