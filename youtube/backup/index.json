@@ -946,5 +946,17 @@
     "tries": 0,
     "error": "",
     "updated_utc": "2026-12-13T06:00:09+00:00"
+  },
+  "j20BI5jMd7I": {
+    "ch": "sosumonkey",
+    "title": "엔비디아 자금줄 뚝 끊긴다?  AI 약한고리 문제 결국 터질까",
+    "name": "2026-12-15 엔비디아 자금줄 뚝 끊긴다  AI 약한고리 문제 결국 터질까",
+    "daily": "2026-12-15",
+    "published_utc": "2026-12-14T13:40:14.769049+00:00",
+    "status": "done",
+    "model": "gemini-flash-latest",
+    "tries": 0,
+    "error": "",
+    "updated_utc": "2026-12-14T19:40:14+00:00"
   }
 }
