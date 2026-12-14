@@ -1,76 +1,76 @@
-# 🔔 풀백 추적 — 2026-12-11 뉴욕 종가 (8주)
+# 🔔 풀백 추적 — 2026-12-14 뉴욕 종가 (8주)
 
 > 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 50개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 131개 · 풀백 42개
+### 🏆 내 Top 3 — 추적 132개 · 풀백 43개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
-| [ALAB](https://finviz.com/quote.ashx?p=w&t=ALAB) | Daily | 11-23 (3주 전) | 🔔 61.8~70% (마지막 방어선) | 70% | 187.07 | 212.86 ~ 186.73 (199.79) | -15.8% |
-| [DKS](https://finviz.com/quote.ashx?p=w&t=DKS) | Daily | 11-24 (2주 전) | 🔔 61.8~70% (마지막 방어선) | 67% | 133.66 | 149.91 ~ 132.24 (141.08) | -11.9% |
+| [DKS](https://finviz.com/quote.ashx?p=w&t=DKS) | Daily | 11-24 (2주 전) | 🔔 61.8~70% (마지막 방어선) | 68% | 132.9 | 149.91 ~ 132.24 (141.08) | -12.4% |
 | [BSBR](https://finviz.com/quote.ashx?p=w&t=BSBR) | Daily | 12-03 (1주 전) | 🔔 61.8~70% (마지막 방어선) | 66% | 4.61 | 4.85 ~ 4.58 (4.72) | -5.5% |
-| [COIN](https://finviz.com/quote.ashx?p=w&t=COIN) | Daily | 12-07 (1주 전) | 🔔 61.8~70% (마지막 방어선) | 66% | 97.53 | 105.3 ~ 96.74 (101.02) | -1.0% |
-| [CRWD](https://finviz.com/quote.ashx?p=w&t=CRWD) | Daily | 11-18 (3주 전) | 🔔 50~61.8% | 56% | 231.4 | 253.27 ~ 219.8 (236.53) | -2.4% |
-| [OKTA](https://finviz.com/quote.ashx?p=w&t=OKTA) | Daily | 11-18 (3주 전) | 🔔 50~61.8% | 61% | 195.5 | 220.75 ~ 188.42 (204.58) | -0.1% |
-| [GPN](https://finviz.com/quote.ashx?p=w&t=GPN) | Daily | 11-20 (3주 전) | 🔔 50~61.8% | 54% | 86.78 | 91.65 ~ 83.68 (87.67) | -5.2% |
-| [UMC](https://finviz.com/quote.ashx?p=w&t=UMC) | Daily | 11-20 (3주 전) | 🔔 50~61.8% | 60% | 13.14 | 14.04 ~ 12.86 (13.45) | +9.1% |
-| [LI](https://finviz.com/quote.ashx?p=w&t=LI) | Daily | 11-26 (2주 전) | 🔔 50~61.8% | 50% | 11.49 | 11.95 ~ 11.04 (11.5) | -3.3% |
-| [SNDK](https://finviz.com/quote.ashx?p=w&t=SNDK) | Daily | 11-27 (2주 전) | 🔔 50~61.8% | 53% | 85.59 | 94.64 ~ 78.86 (86.75) | +0.3% |
+| [COIN](https://finviz.com/quote.ashx?p=w&t=COIN) | Daily | 12-07 (1주 전) | 🔔 61.8~70% (마지막 방어선) | 68% | 97.07 | 105.3 ~ 96.74 (101.02) | -1.5% |
+| [PSX](https://finviz.com/quote.ashx?p=w&t=PSX) | Daily | 12-11 (0주 전) | 🔔 61.8~70% (마지막 방어선) | 67% | 238.79 | 247.53 ~ 237.99 (242.76) | +1.0% |
+| [FN](https://finviz.com/quote.ashx?p=w&t=FN) | Daily | 11-03 (5주 전) | 🔔 50~61.8% | 56% | 327.39 | 351.42 ~ 314.08 (332.75) | -9.9% |
+| [CRWD](https://finviz.com/quote.ashx?p=w&t=CRWD) | Daily | 11-18 (3주 전) | 🔔 50~61.8% | 52% | 234.86 | 253.27 ~ 219.8 (236.53) | -0.9% |
+| [OKTA](https://finviz.com/quote.ashx?p=w&t=OKTA) | Daily | 11-18 (3주 전) | 🔔 50~61.8% | 56% | 199.85 | 220.75 ~ 188.42 (204.58) | +2.2% |
+| [ALAB](https://finviz.com/quote.ashx?p=w&t=ALAB) | Daily | 11-23 (3주 전) | 🔔 50~61.8% | 56% | 195.95 | 212.86 ~ 186.73 (199.79) | -11.8% |
+| [ASX](https://finviz.com/quote.ashx?p=w&t=ASX) | Daily | 11-27 (2주 전) | 🔔 50~61.8% | 52% | 31.01 | 33.24 ~ 29.14 (31.19) | -1.1% |
+| [XP](https://finviz.com/quote.ashx?p=w&t=XP) | Daily | 11-27 (2주 전) | 🔔 50~61.8% | 53% | 14.77 | 15.84 ~ 14.01 (14.93) | -10.3% |
 
-> [!note]- 나머지 풀백 32개
+> [!note]- 나머지 풀백 33개
 > | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 > | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
-> | [XP](https://finviz.com/quote.ashx?p=w&t=XP) | Daily | 11-27 (2주 전) | 🔔 50~61.8% | 52% | 14.85 | 15.84 ~ 14.01 (14.93) | -9.8% |
-> | [NET](https://finviz.com/quote.ashx?p=w&t=NET) | Daily | 11-30 (2주 전) | 🔔 50~61.8% | 51% | 309.43 | 342.39 ~ 280.23 (311.31) | -6.7% |
-> | [HOOD](https://finviz.com/quote.ashx?p=w&t=HOOD) | Daily | 11-30 (2주 전) | 🔔 50~61.8% | 60% | 67.13 | 71.49 ~ 65.64 (68.57) | -3.1% |
-> | [BE](https://finviz.com/quote.ashx?p=w&t=BE) | Daily | 12-01 (1주 전) | 🔔 50~61.8% | 60% | 175.94 | 204.97 ~ 166.06 (185.51) | -22.6% |
-> | [FTAI](https://finviz.com/quote.ashx?p=w&t=FTAI) | Daily | 10-29 (6주 전) | 🔔 38.2~50% | 44% | 179.43 | 188.09 ~ 164.1 (176.1) | -8.2% |
-> | [FDXF](https://finviz.com/quote.ashx?p=w&t=FDXF) | Daily | 10-30 (6주 전) | 🔔 38.2~50% | 44% | 121.21 | 125.84 ~ 113.07 (119.45) | -3.8% |
-> | [FN](https://finviz.com/quote.ashx?p=w&t=FN) | Daily | 11-03 (5주 전) | 🔔 38.2~50% | 50% | 332.9 | 351.42 ~ 314.08 (332.75) | -8.4% |
-> | [FROG](https://finviz.com/quote.ashx?p=w&t=FROG) | Daily | 11-06 (5주 전) | 🔔 38.2~50% | 39% | 103.68 | 108.06 ~ 88.58 (98.32) | +2.7% |
-> | [MPWR](https://finviz.com/quote.ashx?p=w&t=MPWR) | Daily | 11-09 (5주 전) | 🔔 38.2~50% | 39% | 1361.21 | 1396.94 ~ 1241.55 (1319.24) | -1.9% |
-> | [NU](https://finviz.com/quote.ashx?p=w&t=NU) | Daily | 11-13 (4주 전) | 🔔 38.2~50% | 39% | 12.62 | 12.82 ~ 11.9 (12.36) | -4.5% |
-> | [MOH](https://finviz.com/quote.ashx?p=w&t=MOH) | Daily | 11-16 (4주 전) | 🔔 38.2~50% | 43% | 209.83 | 216.86 ~ 194.66 (205.76) | -10.0% |
-> | [P](https://finviz.com/quote.ashx?p=w&t=P) | Daily | 11-18 (3주 전) | 🔔 38.2~50% | 43% | 105.23 | 109.89 ~ 95.65 (102.77) | +4.5% |
-> | [UTHR](https://finviz.com/quote.ashx?p=w&t=UTHR) | Daily | 11-23 (3주 전) | 🔔 38.2~50% | 46% | 539.97 | 561.73 ~ 508.73 (535.23) | -3.5% |
-> | [ASX](https://finviz.com/quote.ashx?p=w&t=ASX) | Daily | 11-27 (2주 전) | 🔔 38.2~50% | 50% | 31.2 | 33.24 ~ 29.14 (31.19) | -0.4% |
-> | [CBRS](https://finviz.com/quote.ashx?p=w&t=CBRS) | Daily | 12-01 (1주 전) | 🔔 38.2~50% | 49% | 105.31 | 115.26 ~ 93.88 (104.57) | -9.8% |
-> | [DCI](https://finviz.com/quote.ashx?p=w&t=DCI) | Daily | 12-01 (1주 전) | 🔔 38.2~50% | 40% | 87.74 | 89.05 ~ 84.01 (86.53) | +3.0% |
-> | [IONQ](https://finviz.com/quote.ashx?p=w&t=IONQ) | Daily | 12-04 (1주 전) | 🔔 38.2~50% | 45% | 29.0 | 31.44 ~ 25.06 (28.25) | -6.4% |
-> | [DOCU](https://finviz.com/quote.ashx?p=w&t=DOCU) | Daily | 12-04 (1주 전) | 🔔 38.2~50% | 38% | 81.94 | 84.43 ~ 72.55 (78.49) | -7.2% |
-> | [CB](https://finviz.com/quote.ashx?p=w&t=CB) | Daily | 12-09 (0주 전) | 🔔 38.2~50% | 45% | 356.23 | 364.9 ~ 341.58 (353.24) | -4.0% |
-> | [KOF](https://finviz.com/quote.ashx?p=w&t=KOF) | Daily | 12-11 (0주 전) | 🔔 38.2~50% | 42% | 111.69 | 113.66 ~ 107.25 (110.46) | +0.0% |
-> | [CRL](https://finviz.com/quote.ashx?p=w&t=CRL) | Daily | 10-21 (7주 전) | 🔔 30~38.2% | 35% | 326.71 | 334.14 ~ 273.5 (303.82) | -5.3% |
-> | [R](https://finviz.com/quote.ashx?p=w&t=R) | Daily | 10-22 (7주 전) | 🔔 30~38.2% | 34% | 278.35 | 281.67 ~ 247.85 (264.76) | +5.2% |
-> | [ICLR](https://finviz.com/quote.ashx?p=w&t=ICLR) | Daily | 10-28 (6주 전) | 🔔 30~38.2% | 30% | 198.55 | 198.59 ~ 171.31 (184.95) | -7.3% |
-> | [SITM](https://finviz.com/quote.ashx?p=w&t=SITM) | Daily | 11-06 (5주 전) | 🔔 30~38.2% | 32% | 147.71 | 148.98 ~ 127.66 (138.32) | +6.3% |
-> | [ALNY](https://finviz.com/quote.ashx?p=w&t=ALNY) | Daily | 11-13 (4주 전) | 🔔 30~38.2% | 32% | 170.96 | 171.84 ~ 155.59 (163.71) | +3.6% |
-> | [TU](https://finviz.com/quote.ashx?p=w&t=TU) | Daily | 11-19 (3주 전) | 🔔 30~38.2% | 37% | 9.81 | 10.05 ~ 8.61 (9.33) | -7.8% |
-> | [ZS](https://finviz.com/quote.ashx?p=w&t=ZS) | Daily | 11-20 (3주 전) | 🔔 30~38.2% | 34% | 257.98 | 264.47 ~ 204.31 (234.39) | +32.4% |
-> | [KYMR](https://finviz.com/quote.ashx?p=w&t=KYMR) | Daily | 11-24 (2주 전) | 🔔 30~38.2% | 36% | 153.05 | 158.11 ~ 125.9 (142.0) | -12.0% |
-> | [SKHY](https://finviz.com/quote.ashx?p=w&t=SKHY) | Daily | 11-27 (2주 전) | 🔔 30~38.2% | 33% | 128.85 | 130.1 ~ 113.99 (122.04) | +7.8% |
-> | [QNT](https://finviz.com/quote.ashx?p=w&t=QNT) | Daily | 12-03 (1주 전) | 🔔 30~38.2% | 34% | 50.62 | 51.96 ~ 37.76 (44.86) | -9.8% |
-> | [BAP](https://finviz.com/quote.ashx?p=w&t=BAP) | Daily | 12-03 (1주 전) | 🔔 30~38.2% | 31% | 358.18 | 358.52 ~ 343.32 (350.92) | +2.0% |
-> | [SMDS](https://finviz.com/quote.ashx?p=w&t=SMDS) | Daily | 12-10 (0주 전) | 🔔 30~38.2% | 34% | 9.75 | 9.86 ~ 8.81 (9.34) | -4.7% |
+> | [HOOD](https://finviz.com/quote.ashx?p=w&t=HOOD) | Daily | 11-30 (2주 전) | 🔔 50~61.8% | 55% | 67.85 | 71.49 ~ 65.64 (68.57) | -2.1% |
+> | [BE](https://finviz.com/quote.ashx?p=w&t=BE) | Daily | 12-01 (1주 전) | 🔔 50~61.8% | 57% | 179.12 | 204.97 ~ 166.06 (185.51) | -21.2% |
+> | [FDXF](https://finviz.com/quote.ashx?p=w&t=FDXF) | Daily | 10-30 (6주 전) | 🔔 38.2~50% | 47% | 120.43 | 125.84 ~ 113.07 (119.45) | -4.5% |
+> | [MPWR](https://finviz.com/quote.ashx?p=w&t=MPWR) | Daily | 11-09 (5주 전) | 🔔 38.2~50% | 41% | 1353.8 | 1396.94 ~ 1241.55 (1319.24) | -2.5% |
+> | [NU](https://finviz.com/quote.ashx?p=w&t=NU) | Daily | 11-13 (4주 전) | 🔔 38.2~50% | 40% | 12.6 | 12.82 ~ 11.9 (12.36) | -4.7% |
+> | [MOH](https://finviz.com/quote.ashx?p=w&t=MOH) | Daily | 11-16 (4주 전) | 🔔 38.2~50% | 45% | 208.65 | 216.86 ~ 194.66 (205.76) | -10.5% |
+> | [TU](https://finviz.com/quote.ashx?p=w&t=TU) | Daily | 11-19 (3주 전) | 🔔 38.2~50% | 40% | 9.67 | 10.05 ~ 8.61 (9.33) | -9.1% |
+> | [GPN](https://finviz.com/quote.ashx?p=w&t=GPN) | Daily | 11-20 (3주 전) | 🔔 38.2~50% | 50% | 87.7 | 91.65 ~ 83.68 (87.67) | -4.2% |
+> | [LI](https://finviz.com/quote.ashx?p=w&t=LI) | Daily | 11-26 (2주 전) | 🔔 38.2~50% | 40% | 11.72 | 11.95 ~ 11.04 (11.5) | -1.3% |
+> | [NET](https://finviz.com/quote.ashx?p=w&t=NET) | Daily | 11-30 (2주 전) | 🔔 38.2~50% | 40% | 326.61 | 342.39 ~ 280.23 (311.31) | -1.5% |
+> | [CBRS](https://finviz.com/quote.ashx?p=w&t=CBRS) | Daily | 12-01 (1주 전) | 🔔 38.2~50% | 49% | 105.29 | 115.26 ~ 93.88 (104.57) | -9.8% |
+> | [DCI](https://finviz.com/quote.ashx?p=w&t=DCI) | Daily | 12-01 (1주 전) | 🔔 38.2~50% | 41% | 87.66 | 89.05 ~ 84.01 (86.53) | +2.9% |
+> | [BAP](https://finviz.com/quote.ashx?p=w&t=BAP) | Daily | 12-03 (1주 전) | 🔔 38.2~50% | 40% | 354.63 | 358.52 ~ 343.32 (350.92) | +1.0% |
+> | [IONQ](https://finviz.com/quote.ashx?p=w&t=IONQ) | Daily | 12-04 (1주 전) | 🔔 38.2~50% | 40% | 29.89 | 31.44 ~ 25.06 (28.25) | -3.5% |
+> | [GILD](https://finviz.com/quote.ashx?p=w&t=GILD) | Daily | 12-09 (0주 전) | 🔔 38.2~50% | 45% | 160.73 | 165.84 ~ 152.56 (159.2) | -6.3% |
+> | [CB](https://finviz.com/quote.ashx?p=w&t=CB) | Daily | 12-09 (0주 전) | 🔔 38.2~50% | 46% | 355.89 | 364.9 ~ 341.58 (353.24) | -4.1% |
+> | [SMDS](https://finviz.com/quote.ashx?p=w&t=SMDS) | Daily | 12-10 (0주 전) | 🔔 38.2~50% | 48% | 9.4 | 9.86 ~ 8.81 (9.34) | -8.1% |
+> | [GFI](https://finviz.com/quote.ashx?p=w&t=GFI) | Daily | 12-10 (0주 전) | 🔔 38.2~50% | 41% | 36.53 | 37.55 ~ 33.91 (35.73) | -2.1% |
+> | [KOF](https://finviz.com/quote.ashx?p=w&t=KOF) | Daily | 12-11 (0주 전) | 🔔 38.2~50% | 42% | 111.72 | 113.66 ~ 107.25 (110.46) | +0.0% |
+> | [CRL](https://finviz.com/quote.ashx?p=w&t=CRL) | Daily | 10-21 (7주 전) | 🔔 30~38.2% | 36% | 325.86 | 334.14 ~ 273.5 (303.82) | -5.5% |
+> | [R](https://finviz.com/quote.ashx?p=w&t=R) | Daily | 10-22 (7주 전) | 🔔 30~38.2% | 35% | 277.26 | 281.67 ~ 247.85 (264.76) | +4.8% |
+> | [FTAI](https://finviz.com/quote.ashx?p=w&t=FTAI) | Daily | 10-29 (6주 전) | 🔔 30~38.2% | 36% | 184.52 | 188.09 ~ 164.1 (176.1) | -5.6% |
+> | [FROG](https://finviz.com/quote.ashx?p=w&t=FROG) | Daily | 11-06 (5주 전) | 🔔 30~38.2% | 31% | 107.71 | 108.06 ~ 88.58 (98.32) | +6.7% |
+> | [SITM](https://finviz.com/quote.ashx?p=w&t=SITM) | Daily | 11-06 (5주 전) | 🔔 30~38.2% | 32% | 148.1 | 148.98 ~ 127.66 (138.32) | +6.6% |
+> | [TTWO](https://finviz.com/quote.ashx?p=w&t=TTWO) | Daily | 11-10 (4주 전) | 🔔 30~38.2% | 37% | 222.29 | 226.52 ~ 202.14 (214.33) | -1.0% |
+> | [ALNY](https://finviz.com/quote.ashx?p=w&t=ALNY) | Daily | 11-13 (4주 전) | 🔔 30~38.2% | 31% | 171.3 | 171.84 ~ 155.59 (163.71) | +3.8% |
+> | [P](https://finviz.com/quote.ashx?p=w&t=P) | Daily | 11-18 (3주 전) | 🔔 30~38.2% | 34% | 108.57 | 109.89 ~ 95.65 (102.77) | +7.8% |
+> | [PDD](https://finviz.com/quote.ashx?p=w&t=PDD) | Daily | 11-19 (3주 전) | 🔔 30~38.2% | 36% | 86.53 | 87.54 ~ 80.21 (83.88) | +0.6% |
+> | [ZS](https://finviz.com/quote.ashx?p=w&t=ZS) | Daily | 11-20 (3주 전) | 🔔 30~38.2% | 32% | 262.27 | 264.47 ~ 204.31 (234.39) | +34.6% |
+> | [KYMR](https://finviz.com/quote.ashx?p=w&t=KYMR) | Daily | 11-24 (2주 전) | 🔔 30~38.2% | 34% | 154.58 | 158.11 ~ 125.9 (142.0) | -11.1% |
+> | [SNDK](https://finviz.com/quote.ashx?p=w&t=SNDK) | Daily | 11-27 (2주 전) | 🔔 30~38.2% | 38% | 91.44 | 94.64 ~ 78.86 (86.75) | +7.1% |
+> | [DOCU](https://finviz.com/quote.ashx?p=w&t=DOCU) | Daily | 12-04 (1주 전) | 🔔 30~38.2% | 35% | 83.07 | 84.43 ~ 72.55 (78.49) | -5.9% |
+> | [PKX](https://finviz.com/quote.ashx?p=w&t=PKX) | Daily | 12-07 (1주 전) | 🔔 30~38.2% | 30% | 51.51 | 51.52 ~ 47.56 (49.54) | +2.7% |
 
 > [!note]- 대기 62개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> SAIL 29%, GILD 29%, TLK 28%, PKX 28%, CART 27%, SMMT 27%, A 27%, NBIX 24%, QXO 24%, PANW 23%, GFI 23%, S 23%, PCOR 21%, TTWO 21%, MDLN 21%, RRC 21%, EFX 20%, FTNT 20%, GMAB 19%, U 18%, ACM 18%, COHR 18%, ENLT 18%, ALLE 18%, NTSK 17%, ARGX 17%, FRHC 17%, RIVN 16%, SKM 15%, AKAM 15%, SNY 15%, SKYD 14%, GEN 14%, RYAAY 13%, HTHT 13%, HAS 13%, SPOT 13%, MICC 12%, FWONA 12%, ANT 12%, GKOS 12%, CHTR 10%, IDXX 10%, MU 9%, RKT 8%, PDD 8%, TCOM 8%, VOD 8%, REGN 8%, RBLX 8%, CHWY 6%, HDB 4%, LSCC 4%, SHOP 4%, LTM 4%, APP 3%, AVGO 3%, UAL 3%, NTES 3%, INSM 2%, MOD 1%, ESLT 0%
+> QXO 30%, SMMT 30%, SKHY 30%, QNT 28%, DDOG 28%, GMAB 28%, ICLR 28%, U 28%, EFX 27%, UTHR 27%, CART 26%, A 25%, SAIL 24%, NBIX 20%, ALLE 20%, RRC 20%, MDLN 20%, PCOR 20%, S 20%, PANW 19%, SPOT 19%, FTNT 19%, NTSK 18%, ARGX 18%, RYAAY 18%, RIVN 17%, FWONA 16%, IDXX 16%, ACM 16%, TCOM 15%, NTES 14%, SNY 14%, LTM 14%, FRHC 14%, HAS 13%, ENLT 12%, ESLT 12%, UAL 12%, GEN 11%, AKAM 11%, APP 10%, CHTR 10%, SKM 9%, COHR 9%, REGN 8%, HTHT 8%, MU 8%, RBLX 8%, RKT 7%, GKOS 6%, AVGO 5%, SHOP 5%, SKYD 4%, MICC 3%, VOD 2%, ANT 1%, INSM 1%, LSCC 1%, TLK 1%, MOD 0%, CHWY 0%, HDB 0%
 
-⚠️ 70% 이탈로 종료: WDC, SMCI, VG, INIO, LITE, SOFI, CLS, NBIS, VRT, NXT, TEM, FISV, XYZ, CRWV, HUBS, AMD, ARM, NVDA, CRDO, STLA, HPQ, ASTS, BBD, ITUB, MSTR, PCVX, PSX
+⚠️ 70% 이탈로 종료: WDC, SMCI, VG, INIO, LITE, SOFI, CLS, NBIS, VRT, NXT, TEM, FISV, XYZ, CRWV, HUBS, AMD, ARM, UMC, NVDA, CRDO, STLA, HPQ, ASTS, BBD, ITUB, MSTR, PCVX
 
-### 🧭 김종봉 후보 — 추적 29개 · 풀백 8개
+### 🧭 김종봉 후보 — 추적 29개 · 풀백 7개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
-| [DKS](https://finviz.com/quote.ashx?p=w&t=DKS) | 주간 | 11-27 (2주 전) | 🔔 61.8~70% (마지막 방어선) | 66% | 133.66 | 149.65 ~ 131.63 (140.64) | -17.9% |
-| [TRU](https://finviz.com/quote.ashx?p=w&t=TRU) | 주간 | 10-23 (7주 전) | 🔔 38.2~50% | 44% | 73.92 | 77.23 ~ 67.88 (72.56) | -9.1% |
-| [WCN](https://finviz.com/quote.ashx?p=w&t=WCN) | 주간 | 10-23 (7주 전) | 🔔 38.2~50% | 42% | 175.94 | 182.03 ~ 161.6 (171.82) | -5.5% |
-| [RRC](https://finviz.com/quote.ashx?p=w&t=RRC) | 주간 | 10-30 (6주 전) | 🔔 38.2~50% | 39% | 48.24 | 50.27 ~ 41.42 (45.84) | -11.7% |
-| [EFX](https://finviz.com/quote.ashx?p=w&t=EFX) | 주간 | 10-23 (7주 전) | 🔔 30~38.2% | 34% | 175.83 | 178.45 ~ 154.53 (166.49) | -3.3% |
-| [FROG](https://finviz.com/quote.ashx?p=w&t=FROG) | 주간 | 11-13 (4주 전) | 🔔 30~38.2% | 38% | 103.68 | 107.51 ~ 87.3 (97.4) | -8.7% |
-| [FERG](https://finviz.com/quote.ashx?p=w&t=FERG) | 주간 | 11-13 (4주 전) | 🔔 30~38.2% | 33% | 248.33 | 249.76 ~ 227.82 (238.79) | -2.8% |
-| [TU](https://finviz.com/quote.ashx?p=w&t=TU) | 주간 | 11-20 (3주 전) | 🔔 30~38.2% | 37% | 9.81 | 10.05 ~ 8.61 (9.33) | -10.2% |
+| [DKS](https://finviz.com/quote.ashx?p=w&t=DKS) | 주간 | 11-27 (2주 전) | 🔔 61.8~70% (마지막 방어선) | 67% | 132.9 | 149.65 ~ 131.63 (140.64) | -18.4% |
+| [TRU](https://finviz.com/quote.ashx?p=w&t=TRU) | 주간 | 10-23 (7주 전) | 🔔 38.2~50% | 47% | 73.29 | 77.23 ~ 67.88 (72.56) | -9.9% |
+| [EFX](https://finviz.com/quote.ashx?p=w&t=EFX) | 주간 | 10-23 (7주 전) | 🔔 38.2~50% | 40% | 172.38 | 178.45 ~ 154.53 (166.49) | -5.2% |
+| [WCN](https://finviz.com/quote.ashx?p=w&t=WCN) | 주간 | 10-23 (7주 전) | 🔔 38.2~50% | 49% | 172.3 | 182.03 ~ 161.6 (171.82) | -7.5% |
+| [RRC](https://finviz.com/quote.ashx?p=w&t=RRC) | 주간 | 10-30 (6주 전) | 🔔 38.2~50% | 39% | 48.3 | 50.27 ~ 41.42 (45.84) | -11.6% |
+| [FERG](https://finviz.com/quote.ashx?p=w&t=FERG) | 주간 | 11-13 (4주 전) | 🔔 38.2~50% | 39% | 244.89 | 249.76 ~ 227.82 (238.79) | -4.2% |
+| [TU](https://finviz.com/quote.ashx?p=w&t=TU) | 주간 | 11-20 (3주 전) | 🔔 38.2~50% | 40% | 9.67 | 10.05 ~ 8.61 (9.33) | -11.5% |
 
-> [!note]- 대기 19개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> KYMR 27%, ROP 20%, LNG 19%, ICLR 19%, ACM 18%, SOLS 18%, PCOR 17%, ARGX 17%, GMAB 14%, NTSK 13%, GKOS 13%, CHTR 10%, HAS 10%, BAH 10%, PRAX 9%, BBIO 8%, RBLX 6%, APP 3%, INSM 2%
+> [!note]- 대기 20개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> FROG 30%, KYMR 25%, GMAB 22%, ROP 20%, SOLS 20%, LNG 18%, ARGX 18%, ICLR 17%, PCOR 16%, ACM 16%, NTSK 14%, HAS 10%, PRAX 10%, APP 10%, CHTR 10%, GKOS 8%, BAH 8%, RBLX 6%, INSM 1%, BBIO 0%
 
 ⚠️ 70% 이탈로 종료: FICO, FISV
 
