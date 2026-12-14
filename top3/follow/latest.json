@@ -525,24 +525,24 @@
       "ticker": "RRC",
       "kind": "D",
       "src": "T",
-      "date": "2026-10-26",
+      "date": "2026-12-11",
       "name": "Range Resources Corp",
       "sector": "Energy",
-      "chg": "+17.66%",
+      "chg": "+6.97%",
       "close": 48.24,
-      "high": 56.9,
+      "high": 51.23,
       "low": 36.75,
-      "retr": 43.0,
-      "zone": "🔔 38.2~50%",
-      "alert": true,
-      "order": 3,
+      "retr": 20.6,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
       "lv": {
-        "30": 50.86,
-        "50": 46.83,
-        "70": 42.8
+        "30": 46.89,
+        "50": 43.99,
+        "70": 41.09
       },
-      "weeks": 7,
-      "since": -9.9,
+      "weeks": 0,
+      "since": 0.0,
       "kinds": [
         "D"
       ]
@@ -595,6 +595,32 @@
       },
       "weeks": 7,
       "since": -29.7,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "SOFI",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-10-27",
+      "name": "SoFi Technologies Inc",
+      "sector": "Financial",
+      "chg": "+13.42%",
+      "close": 12.74,
+      "high": 17.74,
+      "low": 13.86,
+      "retr": 128.9,
+      "zone": "⚠️ 70% 이탈 → 종료",
+      "alert": false,
+      "order": 8,
+      "lv": {
+        "30": 16.58,
+        "50": 15.8,
+        "70": 15.02
+      },
+      "weeks": 6,
+      "since": -22.3,
       "kinds": [
         "D"
       ]
@@ -3440,7 +3466,7 @@
       "date": "2026-12-11",
       "name": "Roblox Corp",
       "sector": "Communication Services",
-      "chg": "+5.62%",
+      "chg": "+6.17%",
       "close": 71.58,
       "high": 74.17,
       "low": 40.75,
@@ -4136,5 +4162,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-14T10:11:45.333090+00:00"
+  "generated_utc": "2026-12-14T10:48:29.258955+00:00"
 }
