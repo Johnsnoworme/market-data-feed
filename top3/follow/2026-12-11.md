@@ -1,8 +1,8 @@
 # 🔔 풀백 추적 — 2026-12-11 뉴욕 종가 (8주)
 
-> 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 51개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
+> 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 52개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 130개 · 풀백 43개
+### 🏆 내 Top 3 — 추적 130개 · 풀백 44개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [ALAB](https://finviz.com/quote.ashx?p=w&t=ALAB) | Daily | 11-23 (3주 전) | 🔔 61.8~70% (마지막 방어선) | 70% | 187.07 | 212.86 ~ 186.73 (199.79) | -15.8% |
@@ -16,7 +16,7 @@
 | [UMC](https://finviz.com/quote.ashx?p=w&t=UMC) | Daily | 11-20 (3주 전) | 🔔 50~61.8% | 60% | 13.14 | 14.04 ~ 12.86 (13.45) | +9.1% |
 | [LI](https://finviz.com/quote.ashx?p=w&t=LI) | Daily | 11-26 (2주 전) | 🔔 50~61.8% | 50% | 11.49 | 11.95 ~ 11.04 (11.5) | -3.3% |
 
-> [!note]- 나머지 풀백 33개
+> [!note]- 나머지 풀백 34개
 > | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 > | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 > | [SNDK](https://finviz.com/quote.ashx?p=w&t=SNDK) | Daily | 11-27 (2주 전) | 🔔 50~61.8% | 53% | 85.59 | 94.64 ~ 78.86 (86.75) | +0.3% |
@@ -40,6 +40,7 @@
 > | [IONQ](https://finviz.com/quote.ashx?p=w&t=IONQ) | Daily | 12-04 (1주 전) | 🔔 38.2~50% | 45% | 29.0 | 31.44 ~ 25.06 (28.25) | -6.4% |
 > | [DOCU](https://finviz.com/quote.ashx?p=w&t=DOCU) | Daily | 12-04 (1주 전) | 🔔 38.2~50% | 38% | 81.94 | 84.43 ~ 72.55 (78.49) | -7.2% |
 > | [CB](https://finviz.com/quote.ashx?p=w&t=CB) | Daily | 12-09 (0주 전) | 🔔 38.2~50% | 45% | 356.23 | 364.9 ~ 341.58 (353.24) | -4.0% |
+> | [KOF](https://finviz.com/quote.ashx?p=w&t=KOF) | Daily | 12-11 (0주 전) | 🔔 38.2~50% | 42% | 111.69 | 113.66 ~ 107.25 (110.46) | +0.0% |
 > | [CRL](https://finviz.com/quote.ashx?p=w&t=CRL) | Daily | 10-21 (7주 전) | 🔔 30~38.2% | 35% | 326.71 | 334.14 ~ 273.5 (303.82) | -5.3% |
 > | [R](https://finviz.com/quote.ashx?p=w&t=R) | Daily | 10-22 (7주 전) | 🔔 30~38.2% | 34% | 278.35 | 281.67 ~ 247.85 (264.76) | +5.2% |
 > | [ICLR](https://finviz.com/quote.ashx?p=w&t=ICLR) | Daily | 10-28 (6주 전) | 🔔 30~38.2% | 30% | 198.55 | 198.59 ~ 171.31 (184.95) | -7.3% |
@@ -56,7 +57,7 @@
 > [!note]- 대기 60개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
 > SAIL 29%, GILD 29%, PKX 28%, CART 27%, SMMT 27%, A 27%, NBIX 24%, QXO 24%, PANW 23%, GFI 23%, S 23%, PCOR 21%, TTWO 21%, MDLN 21%, EFX 20%, FTNT 20%, GMAB 19%, U 18%, ACM 18%, COHR 18%, ENLT 18%, ALLE 18%, NTSK 17%, ARGX 17%, FRHC 17%, RIVN 16%, SKM 15%, AKAM 15%, SNY 15%, SKYD 14%, GEN 14%, RYAAY 13%, HTHT 13%, HAS 13%, SPOT 13%, MICC 12%, FWONA 12%, ANT 12%, GKOS 12%, CHTR 10%, IDXX 10%, MU 9%, RKT 8%, PDD 8%, TCOM 8%, VOD 8%, REGN 8%, RBLX 8%, CHWY 6%, HDB 4%, LSCC 4%, SHOP 4%, LTM 4%, APP 3%, AVGO 3%, UAL 3%, NTES 3%, INSM 2%, MOD 1%, ESLT 0%
 
-⚠️ 70% 이탈로 종료: WDC, SMCI, VG, INIO, LITE, SOFI, CLS, NBIS, VRT, NXT, TEM, FISV, XYZ, CRWV, HUBS, AMD, ARM, NVDA, CRDO, STLA, HPQ, ASTS, BBD, ITUB, MSTR, PCVX, PSX
+⚠️ 70% 이탈로 종료: WDC, SMCI, VG, INIO, LITE, SOFI, CLS, NBIS, VRT, NXT, TEM, FISV, XYZ, CRWV, HUBS, AMD, ARM, NVDA, CRDO, STLA, HPQ, ASTS, BBD, ITUB, PCVX, PSX
 
 ### 🧭 김종봉 후보 — 추적 29개 · 풀백 8개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
