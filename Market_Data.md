@@ -1,6 +1,6 @@
 # Market Data
 
-> 마지막 업데이트: 2026-12-14 09:42:37 UTC (데이터 출처: Finviz)
+> 마지막 업데이트: 2026-12-14 09:58:45 UTC (데이터 출처: Finviz)
 
 ## Fear & Greed Index
 24.5 / 100 (Extreme Fear)
@@ -8,16 +8,16 @@
 ## Daily Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
+| [RBLX](https://finviz.com/quote.ashx?t=RBLX) | Roblox Corp | Communication Services | +5.52% |
+| [TLK](https://finviz.com/quote.ashx?t=TLK) | Telkom Indonesia (Persero) Tbk PT ADR | Communication Services | +5.32% |
 | [KOF](https://finviz.com/quote.ashx?t=KOF) | Coca-Cola Femsa SAB de CV ADR | Consumer Defensive | +5.29% |
-| [RBLX](https://finviz.com/quote.ashx?t=RBLX) | Roblox Corp | Communication Services | +4.95% |
-| [PSX](https://finviz.com/quote.ashx?t=PSX) | Phillips 66 | Energy | +4.35% |
 
 👉 [Finviz Daily Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=111&f=cap_largeover&o=-change)
 
 ## Weekly Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
-| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +34.03% |
+| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +33.89% |
 | [CHWY](https://finviz.com/quote.ashx?t=CHWY) | Chewy Inc | Consumer Cyclical | +32.21% |
 | [FRHC](https://finviz.com/quote.ashx?t=FRHC) | Freedom Holding Corp | Financial | +28.65% |
 
@@ -26,7 +26,7 @@
 ## Monthly Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
-| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +138.82% |
+| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +138.59% |
 | [SMMT](https://finviz.com/quote.ashx?t=SMMT) | Summit Therapeutics Inc | Healthcare | +58.21% |
 | [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +52.47% |
 
