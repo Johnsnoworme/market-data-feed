@@ -958,5 +958,17 @@
     "tries": 0,
     "error": "",
     "updated_utc": "2026-12-14T19:40:14+00:00"
+  },
+  "qrFvVRiT7BY": {
+    "ch": "sosumonkey",
+    "title": "결국 무언가 부러져야 이번 하락장 끝난다? 연준의 실수 반복될까",
+    "name": "2026-12-15 결국 무언가 부러져야 이번 하락장 끝난다 연준의 실수 반복될까",
+    "daily": "2026-12-16",
+    "published_utc": "2026-12-15T11:53:19.920738+00:00",
+    "status": "done",
+    "model": "gemini-flash-latest",
+    "tries": 0,
+    "error": "",
+    "updated_utc": "2026-12-15T12:05:19+00:00"
   }
 }
