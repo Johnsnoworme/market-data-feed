@@ -1,6 +1,6 @@
 # Market Data
 
-> 마지막 업데이트: 2026-12-16 09:32:46 UTC (데이터 출처: Finviz)
+> 마지막 업데이트: 2026-12-16 09:49:57 UTC (데이터 출처: Finviz)
 
 ## Fear & Greed Index
 22.1 / 100 (Extreme Fear)
@@ -9,8 +9,8 @@
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
 | [APH](https://finviz.com/quote.ashx?t=APH) | Amphenol Corp | Technology | +5.92% |
-| [STM](https://finviz.com/quote.ashx?t=STM) | ST Microelectronics | Technology | +5.91% |
 | [PNC](https://finviz.com/quote.ashx?t=PNC) | PNC Financial Services Group Inc | Financial | +5.89% |
+| [LOW](https://finviz.com/quote.ashx?t=LOW) | Lowe's Cos. Inc | Consumer Cyclical | +5.85% |
 
 👉 [Finviz Daily Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=111&f=cap_largeover&o=-change)
 
@@ -19,7 +19,7 @@
 | :--- | :--- | :--- | :--- |
 | [SKYD](https://finviz.com/quote.ashx?t=SKYD) | Skydance Corp | Communication Services | +22.22% |
 | [LSCC](https://finviz.com/quote.ashx?t=LSCC) | Lattice Semiconductor Corp | Technology | +16.12% |
-| [ANT](https://finviz.com/quote.ashx?t=ANT) | Anthropic PBC | Technology | +13.23% |
+| [ANT](https://finviz.com/quote.ashx?t=ANT) | Anthropic PBC | Technology | +13.12% |
 
 👉 [Finviz Weekly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf1w)
 
@@ -27,7 +27,7 @@
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
 | [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +93.92% |
-| [QNT](https://finviz.com/quote.ashx?t=QNT) | Quantinuum Inc | Technology | +76.44% |
+| [QNT](https://finviz.com/quote.ashx?t=QNT) | Quantinuum Inc | Technology | +75.75% |
 | [SMMT](https://finviz.com/quote.ashx?t=SMMT) | Summit Therapeutics Inc | Healthcare | +59.72% |
 
 👉 [Finviz Monthly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf4w)
