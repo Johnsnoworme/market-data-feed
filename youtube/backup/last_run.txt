@@ -1,12 +1,5 @@
-2026-12-16 14:36 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: UeNAZmuubQ8 1시간 전 / qrFvVRiT7BY 1일 전 / j20BI5jMd7I 2일 전
+2026-12-16 22:41 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: UeNAZmuubQ8 9시간 전 / qrFvVRiT7BY 1일 전 / j20BI5jMd7I 2일 전
    사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
-   Gemini 실패 UeNAZmuubQ8: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash 
-   ⏳ 대기: 소수몽키 · UeNAZmuubQ8 · '올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까
+   ✅ 요약: 소수몽키 · UeNAZmuubQ8 · '올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까
 성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: _1aMT4BhnuY 2027년 금리 판이 바뀐다 미국 증시에 벌어질 일｜성상현의 매크로비욘드 풀버전 / HYZXEoIxw0g 3일 전 / ri9o7yTCKl0 4일 전
