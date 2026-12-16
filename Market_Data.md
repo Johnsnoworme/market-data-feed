@@ -1,6 +1,6 @@
 # Market Data
 
-> 마지막 업데이트: 2026-12-16 09:49:57 UTC (데이터 출처: Finviz)
+> 마지막 업데이트: 2026-12-16 09:57:06 UTC (데이터 출처: Finviz)
 
 ## Fear & Greed Index
 22.1 / 100 (Extreme Fear)
@@ -17,9 +17,9 @@
 ## Weekly Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
-| [SKYD](https://finviz.com/quote.ashx?t=SKYD) | Skydance Corp | Communication Services | +22.22% |
-| [LSCC](https://finviz.com/quote.ashx?t=LSCC) | Lattice Semiconductor Corp | Technology | +16.12% |
-| [ANT](https://finviz.com/quote.ashx?t=ANT) | Anthropic PBC | Technology | +13.12% |
+| [SKYD](https://finviz.com/quote.ashx?t=SKYD) | Skydance Corp | Communication Services | +22.17% |
+| [LSCC](https://finviz.com/quote.ashx?t=LSCC) | Lattice Semiconductor Corp | Technology | +16.19% |
+| [ANT](https://finviz.com/quote.ashx?t=ANT) | Anthropic PBC | Technology | +12.78% |
 
 👉 [Finviz Weekly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf1w)
 
