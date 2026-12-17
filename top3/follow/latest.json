@@ -1540,7 +1540,7 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-16",
-      "name": "Cerebras Systems Inc.",
+      "name": "Cerebras Systems Inc",
       "sector": "Technology",
       "chg": "+17.11%",
       "close": 127.61,
@@ -4245,7 +4245,7 @@
       "src": "T",
       "date": "2026-12-16",
       "name": "Alkermes plc",
-      "sector": "Health Care",
+      "sector": "Healthcare",
       "chg": "+27.20%",
       "close": 67.91,
       "high": 69.02,
@@ -4270,7 +4270,7 @@
       "kind": "D",
       "src": "T",
       "date": "2026-12-16",
-      "name": "Jabil Inc.",
+      "name": "Jabil Inc",
       "sector": "Technology",
       "chg": "+20.99%",
       "close": 287.42,
@@ -4448,5 +4448,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-17T02:47:03.620716+00:00"
+  "generated_utc": "2026-12-17T03:18:14.716331+00:00"
 }
