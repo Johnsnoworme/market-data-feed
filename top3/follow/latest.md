@@ -49,10 +49,10 @@
 > | [SMDS](https://finviz.com/quote.ashx?p=w&t=SMDS) | Daily | 12-10 (1주 전) | 🔔 30~38.2% | 36% | 9.7 | 9.86 ~ 8.81 (9.34) | -5.2% |
 > | [RYAAY](https://finviz.com/quote.ashx?p=w&t=RYAAY) | Daily | 12-10 (1주 전) | 🔔 30~38.2% | 37% | 57.26 | 57.91 ~ 53.97 (55.94) | +2.9% |
 
-> [!note]- 대기 80개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> PNC 31% 📏, SMMT 30%, KYMR 29%, CART 29%, RIVN 28%, GMAB 28%, MAR 28%, LOW 28%, HTHT 27%, CRWV 27%, ZS 27%, LTM 27%, MOH 27%, FWONA 26%, PCOR 26%, SNDK 25%, TLK 25%, ASX 24%, HOOD 24%, MICC 23%, CHWY 23%, BE 23%, SNY 22%, SKM 20%, IONQ 20%, BXP 19%, SAIL 18%, ACM 18%, ARGX 17%, GEN 17%, S 16%, RKT 14%, CHTR 14%, SKHY 13%, REGN 13%, ICLR 12%, IDXX 12%, SHOP 11%, FTNT 10%, GKOS 10%, JCI 9%, FROG 9%, RBLX 9%, PANW 8%, A 8%, PCG 7%, APH 7%, NTSK 7%, FRHC 7%, AKAM 6%, APP 5%, MU 5%, MDLN 5%, P 4%, HDB 4%, FN 4%, LSCC 4%, ANT 4%, ORCL 4%, JBL 4%, SITM 3%, ESLT 3%, RBRK 3%, CRDO 3%, DDOG 2%, STM 2%, ALAB 2%, ALKS 2%, QNT 2%, COHR 1%, INSM 1%, MPWR 1%, CBRS 1%, SKYD 1%, VOD 1%, MOD 1%, NET 1%, AVGO 0%, ARM 0%, ENLT 0%
+> [!note]- 대기 79개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> PNC 31% 📏, SMMT 30%, KYMR 29%, CART 29%, RIVN 28%, GMAB 28%, MAR 28%, LOW 28%, HTHT 27%, CRWV 27%, ZS 27%, LTM 27%, MOH 27%, FWONA 26%, PCOR 26%, TLK 25%, ASX 24%, HOOD 24%, MICC 23%, CHWY 23%, BE 23%, SNY 22%, SKM 20%, IONQ 20%, BXP 19%, SAIL 18%, ACM 18%, ARGX 17%, GEN 17%, S 16%, RKT 14%, CHTR 14%, SKHY 13%, REGN 13%, ICLR 12%, IDXX 12%, SHOP 11%, FTNT 10%, GKOS 10%, JCI 9%, FROG 9%, RBLX 9%, PANW 8%, A 8%, PCG 7%, APH 7%, NTSK 7%, FRHC 7%, AKAM 6%, APP 5%, MU 5%, MDLN 5%, P 4%, HDB 4%, FN 4%, LSCC 4%, ANT 4%, ORCL 4%, JBL 4%, SITM 3%, ESLT 3%, RBRK 3%, CRDO 3%, DDOG 2%, STM 2%, ALAB 2%, ALKS 2%, QNT 2%, COHR 1%, INSM 1%, MPWR 1%, CBRS 1%, SKYD 1%, VOD 1%, MOD 1%, NET 1%, AVGO 0%, ARM 0%, ENLT 0%
 
-⚠️ 70% 이탈로 종료: VG, INIO, LITE, SOFI, CLS, VRT, NXT, FISV, XYZ, QXO, HUBS, NVDA, STLA, DKS, ITUB, MSTR, PCVX
+⚠️ 70% 이탈로 종료: VG, INIO, LITE, SOFI, CLS, VRT, NXT, FISV, XYZ, QXO, HUBS, NVDA, STLA, DKS, ITUB, MSTR, PCVX, COIN
 
 ### 🧭 김종봉 후보 — 추적 29개 · 풀백 7개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |

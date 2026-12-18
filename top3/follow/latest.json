@@ -1276,32 +1276,6 @@
       ]
     },
     {
-      "ticker": "SNDK",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-27",
-      "name": "Sandisk Corp",
-      "sector": "Technology",
-      "chg": "+6.81%",
-      "close": 96.55,
-      "high": 106.48,
-      "low": 67.02,
-      "retr": 25.2,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 94.64,
-        "50": 86.75,
-        "70": 78.86
-      },
-      "weeks": 3,
-      "since": 13.1,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "HUBS",
       "kind": "D",
       "src": "T",
@@ -3252,6 +3226,32 @@
       ]
     },
     {
+      "ticker": "COIN",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-07",
+      "name": "Coinbase Global Inc",
+      "sector": "Financial",
+      "chg": "+7.92%",
+      "close": 92.87,
+      "high": 111.72,
+      "low": 90.32,
+      "retr": 88.1,
+      "zone": "⚠️ 70% 이탈 → 종료",
+      "alert": false,
+      "order": 8,
+      "lv": {
+        "30": 105.3,
+        "50": 101.02,
+        "70": 96.74
+      },
+      "weeks": 1,
+      "since": -5.8,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "FRHC",
       "kind": "D",
       "src": "T",
@@ -4292,5 +4292,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-18T08:42:51.012931+00:00"
+  "generated_utc": "2026-12-18T10:28:32.898629+00:00"
 }
