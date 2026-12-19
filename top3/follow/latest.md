@@ -2,7 +2,7 @@
 
 > 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 44개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 140개 · 풀백 36개
+### 🏆 내 Top 3 — 추적 139개 · 풀백 36개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [INIO](https://finviz.com/quote.ashx?p=w&t=INIO) | Daily | 10-26 (7주 전) | 🔔 61.8~70% (마지막 방어선) | 66% | 15.99 | 17.49 ~ 15.83 (16.66) | -3.8% |
@@ -46,8 +46,8 @@
 > | [KOF](https://finviz.com/quote.ashx?p=w&t=KOF) | Daily | 12-11 (1주 전) | 🔔 30~38.2% | 36% | 112.71 | 113.66 ~ 107.25 (110.46) | +0.9% |
 > | [PSX](https://finviz.com/quote.ashx?p=w&t=PSX) | Daily | 12-11 (1주 전) | 🔔 30~38.2% | 34% | 246.47 | 247.53 ~ 237.99 (242.76) | +4.3% |
 
-> [!note]- 대기 89개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> SMMT 30%, PKX 30%, SMDS 29%, LTM 29%, XP 29%, ALNY 29%, KYMR 28%, CART 28%, MOH 28%, CRWD 28%, ASX 28%, HTHT 26%, OKTA 26%, NBIS 26%, MTCH 26%, FTAI 25%, SKHY 25%, MICC 25%, FWONA 23%, LOW 23%, PCOR 23%, SNY 22%, MAR 22%, CRDO 22%, BE 22%, MU 22%, ARGX 21%, BXP 20%, HOOD 19%, SKYD 18%, CHWY 17%, ZS 17%, SKM 16%, ACM 14%, PNC 14% 📏, SHOP 13%, PAYC 13%, MDLN 12%, REGN 11%, ICLR 11%, FN 11%, IDXX 10%, A 9%, DDOG 9%, NET 9%, FTNT 9%, DRI 9%, GEN 8%, PCG 8%, PANW 8%, JCI 8%, RKT 8%, RBLX 8%, CRWV 7%, FROG 7%, GKOS 6%, SITM 6%, HDB 5%, S 5%, LSCC 5%, TLK 4%, ALAB 4%, APH 4%, FRHC 4%, JBL 4%, CBRS 4%, AVGO 3%, ORCL 3%, CHTR 3%, NTSK 3%, VOD 3%, ENLT 2%, RIVN 2%, APP 2%, MPWR 2%, QNT 2%, STM 2%, COHR 1%, P 1%, MOD 1%, INSM 1%, ANT 1%, AKAM 1%, IONQ 1%, ALKS 1%, ESLT 1%, RBRK 0%, ARM 0%, SAIL 0%
+> [!note]- 대기 88개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> SMMT 30%, PKX 30%, SMDS 29%, LTM 29%, XP 29%, ALNY 29%, KYMR 28%, CART 28%, MOH 28%, CRWD 28%, ASX 28%, HTHT 26%, OKTA 26%, NBIS 26%, MTCH 26%, FTAI 25%, SKHY 25%, MICC 25%, FWONA 23%, LOW 23%, PCOR 23%, SNY 22%, MAR 22%, CRDO 22%, BE 22%, MU 22%, ARGX 21%, BXP 20%, HOOD 19%, SKYD 18%, CHWY 17%, ZS 17%, SKM 16%, ACM 14%, PNC 14% 📏, SHOP 13%, PAYC 13%, MDLN 12%, REGN 11%, ICLR 11%, IDXX 10%, A 9%, DDOG 9%, NET 9%, FTNT 9%, DRI 9%, GEN 8%, PCG 8%, PANW 8%, JCI 8%, RKT 8%, RBLX 8%, CRWV 7%, FROG 7%, GKOS 6%, SITM 6%, HDB 5%, S 5%, LSCC 5%, TLK 4%, ALAB 4%, APH 4%, FRHC 4%, JBL 4%, CBRS 4%, AVGO 3%, ORCL 3%, CHTR 3%, NTSK 3%, VOD 3%, ENLT 2%, RIVN 2%, APP 2%, MPWR 2%, QNT 2%, STM 2%, COHR 1%, P 1%, MOD 1%, INSM 1%, ANT 1%, AKAM 1%, IONQ 1%, ALKS 1%, ESLT 1%, RBRK 0%, ARM 0%, SAIL 0%
 
 ⚠️ 70% 이탈로 종료: VG, LITE, SOFI, CLS, VRT, NXT, FISV, XYZ, HUBS, STLA, DKS, ITUB, MSTR, PCVX, COIN
 
