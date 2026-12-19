@@ -2,214 +2,6 @@
   "ny_date": "2026-12-18",
   "rows": [
     {
-      "ticker": "GMAB",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-10-28",
-      "name": "Genmab ADR",
-      "sector": "Healthcare",
-      "chg": "+28.25%",
-      "close": 51.6,
-      "high": 61.13,
-      "low": 32.21,
-      "retr": 33.0,
-      "zone": "🔔 30~38.2%",
-      "alert": true,
-      "order": 2,
-      "lv": {
-        "30": 52.45,
-        "50": 46.67,
-        "70": 40.89
-      },
-      "weeks": 7,
-      "since": -9.9,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
-      "ticker": "VG",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-10-23",
-      "name": "Venture Global Inc",
-      "sector": "Energy",
-      "chg": "+9.29%",
-      "close": 11.22,
-      "high": 15.06,
-      "low": 11.72,
-      "retr": 114.8,
-      "zone": "⚠️ 70% 이탈 → 종료",
-      "alert": false,
-      "order": 8,
-      "lv": {
-        "30": 14.06,
-        "50": 13.39,
-        "70": 12.72
-      },
-      "weeks": 8,
-      "since": -19.6,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
-      "ticker": "CART",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-10-23",
-      "name": "Maplebear Inc",
-      "sector": "Consumer Cyclical",
-      "chg": "+9.21%",
-      "close": 56.33,
-      "high": 62.0,
-      "low": 42.03,
-      "retr": 28.4,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 56.01,
-        "50": 52.01,
-        "70": 48.02
-      },
-      "weeks": 8,
-      "since": -0.2,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
-      "ticker": "FICO",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-10-23",
-      "name": "Fair Isaac",
-      "sector": "",
-      "chg": "",
-      "close": 633.16,
-      "high": 828.95,
-      "low": 586.05,
-      "retr": 80.6,
-      "zone": "⚠️ 70% 이탈 → 종료",
-      "alert": false,
-      "order": 8,
-      "lv": {
-        "30": 756.08,
-        "50": 707.5,
-        "70": 658.92
-      },
-      "weeks": 8,
-      "since": -22.3,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "TRU",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-10-23",
-      "name": "TransUnion",
-      "sector": "",
-      "chg": "",
-      "close": 70.21,
-      "high": 84.25,
-      "low": 60.86,
-      "retr": 60.0,
-      "zone": "🔔 50~61.8%",
-      "alert": true,
-      "order": 4,
-      "lv": {
-        "30": 77.23,
-        "50": 72.56,
-        "70": 67.88
-      },
-      "weeks": 8,
-      "since": -13.7,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "HAS",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-10-23",
-      "name": "Hasbro",
-      "sector": "",
-      "chg": "",
-      "close": 112.37,
-      "high": 123.88,
-      "low": 74.19,
-      "retr": 23.2,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 108.97,
-        "50": 99.04,
-        "70": 89.1
-      },
-      "weeks": 8,
-      "since": -3.7,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "EFX",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-10-23",
-      "name": "Equifax",
-      "sector": "",
-      "chg": "",
-      "close": 167.61,
-      "high": 196.4,
-      "low": 136.59,
-      "retr": 48.1,
-      "zone": "🔔 38.2~50%",
-      "alert": true,
-      "order": 3,
-      "lv": {
-        "30": 178.45,
-        "50": 166.49,
-        "70": 154.53
-      },
-      "weeks": 8,
-      "since": -7.8,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "WCN",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-10-23",
-      "name": "Waste Connections Inc.",
-      "sector": "",
-      "chg": "",
-      "close": 169.62,
-      "high": 197.35,
-      "low": 146.28,
-      "retr": 54.3,
-      "zone": "🔔 50~61.8%",
-      "alert": true,
-      "order": 4,
-      "lv": {
-        "30": 182.03,
-        "50": 171.82,
-        "70": 161.6
-      },
-      "weeks": 8,
-      "since": -8.9,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
       "ticker": "RRC",
       "kind": "D",
       "src": "T",
@@ -361,6 +153,32 @@
       },
       "weeks": 4,
       "since": 0.1,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "GMAB",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-10-28",
+      "name": "Genmab ADR",
+      "sector": "Healthcare",
+      "chg": "+28.25%",
+      "close": 51.6,
+      "high": 61.13,
+      "low": 32.21,
+      "retr": 33.0,
+      "zone": "🔔 30~38.2%",
+      "alert": true,
+      "order": 2,
+      "lv": {
+        "30": 52.45,
+        "50": 46.67,
+        "70": 40.89
+      },
+      "weeks": 7,
+      "since": -9.9,
       "kinds": [
         "D"
       ]
@@ -4396,5 +4214,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-19T02:37:44.364068+00:00"
+  "generated_utc": "2026-12-19T06:55:26.099581+00:00"
 }
