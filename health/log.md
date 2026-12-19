@@ -32,3 +32,4 @@
 - 2026-12-16 22:56 · 문제: Daily 스냅샷 2026-12-16 없음 (예약 실행 3번 모두 실패 또는 지연) · 조치: market_data.yml 자동 재실행 요청함
 - 2026-12-19 00:24 · 문제: Update Market Data 실패 (빨간색) · 조치: market_data.yml 자동 재실행 요청함
 - 2026-12-19 20:39 · 문제: Small Bottleneck Radar (소형 병목 레이더) 실패 (빨간색) · 조치: small_radar.yml 자동 재실행 요청함
+- 2026-12-20 02:11 · 문제: Small Bottleneck Radar (소형 병목 레이더) 실패 (빨간색) · 조치: small_radar.yml 자동 재실행 요청함
