@@ -3018,6 +3018,32 @@
       ]
     },
     {
+      "ticker": "PKX",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-07",
+      "name": "POSCO Holdings Inc ADR",
+      "sector": "Basic Materials",
+      "chg": "+7.96%",
+      "close": 51.56,
+      "high": 54.48,
+      "low": 44.6,
+      "retr": 29.6,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 51.52,
+        "50": 49.54,
+        "70": 47.56
+      },
+      "weeks": 1,
+      "since": 2.8,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "RBLX",
       "kind": "D",
       "src": "T",
@@ -4240,5 +4266,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-19T09:58:16.837421+00:00"
+  "generated_utc": "2026-12-19T23:56:59.985528+00:00"
 }
