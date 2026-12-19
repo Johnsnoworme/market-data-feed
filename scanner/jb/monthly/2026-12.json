@@ -7,11 +7,12 @@
       "first": "12/04",
       "weeks": [
         "12/04",
-        "12/11"
+        "12/11",
+        "12/18"
       ],
-      "last": "12/11",
+      "last": "12/18",
       "score": 34.3,
-      "up": 40.0,
+      "up": 64.2,
       "near": true
     },
     "PRAX": {
@@ -69,11 +70,12 @@
       "sector": "Communication Services",
       "first": "12/11",
       "weeks": [
-        "12/11"
+        "12/11",
+        "12/18"
       ],
-      "last": "12/11",
-      "score": 31.3,
-      "up": 36.5,
+      "last": "12/18",
+      "score": 31.5,
+      "up": 42.9,
       "near": true
     },
     "APP": {
@@ -81,14 +83,39 @@
       "sector": "Communication Services",
       "first": "12/11",
       "weeks": [
-        "12/11"
+        "12/11",
+        "12/18"
       ],
-      "last": "12/11",
-      "score": 23.5,
-      "up": 28.8,
+      "last": "12/18",
+      "score": 29.8,
+      "up": 41.2,
+      "near": true
+    },
+    "ALKS": {
+      "name": "Alkermes plc",
+      "sector": "Healthcare",
+      "first": "12/18",
+      "weeks": [
+        "12/18"
+      ],
+      "last": "12/18",
+      "score": 29.7,
+      "up": 54.8,
+      "near": true
+    },
+    "CHWY": {
+      "name": "Chewy, Inc.",
+      "sector": "Consumer Cyclical",
+      "first": "12/18",
+      "weeks": [
+        "12/18"
+      ],
+      "last": "12/18",
+      "score": 21.9,
+      "up": 34.9,
       "near": true
     }
   },
   "version": 3,
-  "last_week": "2026-12-11"
+  "last_week": "2026-12-18"
 }

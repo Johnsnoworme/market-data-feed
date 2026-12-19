@@ -120,7 +120,7 @@
     "sector": "Technology"
   },
   "APP": {
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "name": "AppLovin",
     "sector": "Communication Services"
   },
@@ -135,7 +135,7 @@
     "sector": "Technology"
   },
   "CHTR": {
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "name": "Charter Communications",
     "sector": "Communication Services"
   },
@@ -195,8 +195,8 @@
     "sector": "Health Care"
   },
   "NTSK": {
-    "date": "2026-12-11",
-    "name": "Netskope Inc.",
+    "date": "2026-12-18",
+    "name": "Netskope, Inc.",
     "sector": "Technology"
   },
   "PRAX": {
@@ -213,5 +213,15 @@
     "date": "2026-12-11",
     "name": "Booz Allen Hamilton Holding Corporation",
     "sector": "Consumer Discretionary"
+  },
+  "ALKS": {
+    "date": "2026-12-18",
+    "name": "Alkermes plc",
+    "sector": "Healthcare"
+  },
+  "CHWY": {
+    "date": "2026-12-18",
+    "name": "Chewy, Inc.",
+    "sector": "Consumer Cyclical"
   }
 }
