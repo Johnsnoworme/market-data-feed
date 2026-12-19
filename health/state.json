@@ -1,7 +1,8 @@
 {
   "day": "2026-12-19",
   "retries": {
-    "market_data.yml": 1
+    "market_data.yml": 1,
+    "small_radar.yml": 1
   },
-  "checked_utc": "2026-12-19T00:53:54+00:00"
+  "checked_utc": "2026-12-19T09:39:14+00:00"
 }
