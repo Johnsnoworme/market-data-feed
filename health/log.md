@@ -34,3 +34,4 @@
 - 2026-12-19 20:39 · 문제: Small Bottleneck Radar (소형 병목 레이더) 실패 (빨간색) · 조치: small_radar.yml 자동 재실행 요청함
 - 2026-12-20 02:11 · 문제: Small Bottleneck Radar (소형 병목 레이더) 실패 (빨간색) · 조치: small_radar.yml 자동 재실행 요청함
 - 2026-12-20 06:19 · 문제: Small Bottleneck Radar (소형 병목 레이더) 실패 (빨간색) · 조치: small_radar.yml 자동 재실행 요청함
+- 2026-12-20 11:01 · 문제: Small Bottleneck Radar (소형 병목 레이더) 실패 (빨간색) · 조치: small_radar.yml 재실행 한도 초과 — 원인 확인 필요
