@@ -2004,32 +2004,6 @@
       ]
     },
     {
-      "ticker": "UTHR",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-23",
-      "name": "United Therapeutics Corp",
-      "sector": "Healthcare",
-      "chg": "+5.66%",
-      "close": 561.06,
-      "high": 601.49,
-      "low": 468.97,
-      "retr": 30.5,
-      "zone": "🔔 30~38.2%",
-      "alert": true,
-      "order": 2,
-      "lv": {
-        "30": 561.73,
-        "50": 535.23,
-        "70": 508.73
-      },
-      "weeks": 4,
-      "since": 0.3,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "NVDA",
       "kind": "D",
       "src": "T",
@@ -4292,5 +4266,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-22T03:57:50.308248+00:00"
+  "generated_utc": "2026-12-22T04:11:15.351787+00:00"
 }
