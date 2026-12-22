@@ -4110,32 +4110,6 @@
       ]
     },
     {
-      "ticker": "PAYC",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-17",
-      "name": "Paycom Software Inc",
-      "sector": "Technology",
-      "chg": "+5.24%",
-      "close": 241.71,
-      "high": 247.5,
-      "low": 212.07,
-      "retr": 16.3,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 236.87,
-        "50": 229.79,
-        "70": 222.7
-      },
-      "weeks": 0,
-      "since": 1.2,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "APP",
       "kind": "J",
       "src": "J",
@@ -4292,5 +4266,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-22T03:20:00.834095+00:00"
+  "generated_utc": "2026-12-22T03:30:58.677860+00:00"
 }
