@@ -1328,6 +1328,32 @@
       ]
     },
     {
+      "ticker": "SOLS",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-11-13",
+      "name": "Solstice Advanced Materials Inc.",
+      "sector": "",
+      "chg": "",
+      "close": 74.25,
+      "high": 74.66,
+      "low": 53.73,
+      "retr": 2.0,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 68.38,
+        "50": 64.2,
+        "70": 60.01
+      },
+      "weeks": 5,
+      "since": 12.4,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
       "ticker": "FERG",
       "kind": "J",
       "src": "J",
@@ -3876,32 +3902,6 @@
       ]
     },
     {
-      "ticker": "STM",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-15",
-      "name": "ST Microelectronics",
-      "sector": "Technology",
-      "chg": "+6.51%",
-      "close": 47.11,
-      "high": 47.51,
-      "low": 36.96,
-      "retr": 3.8,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 44.34,
-        "50": 42.23,
-        "70": 40.12
-      },
-      "weeks": 0,
-      "since": 17.9,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "MAR",
       "kind": "D",
       "src": "T",
@@ -4266,5 +4266,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-22T02:47:16.920671+00:00"
+  "generated_utc": "2026-12-22T02:53:39.852713+00:00"
 }
