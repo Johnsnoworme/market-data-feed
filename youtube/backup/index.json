@@ -1033,14 +1033,26 @@
   },
   "rI38jQMnFqw": {
     "ch": "ssh",
-    "title": "2027년 주식 전망, 성장주 vs 가치주 1월엔 어디에 투자할까｜성상현의 매크로비욘드 1221 라이브",
-    "name": "2026-12-22 2027년 주식 전망, 성장주 vs 가치주 1월엔 어디에 투자할까｜성상현",
+    "title": "연준 피벗 시기와 돈이 몰릴 곳, 1999년 퀄컴 26배 폭등 다시 올까｜성상현의 매크로비욘드 1221 라이브",
+    "name": "2026-12-22 연준 피벗 시기와 돈이 몰릴 곳, 1999년 퀄컴 26배 폭등 다시 올까",
     "daily": "2026-12-23",
     "published_utc": "2026-12-22T10:24:50.825014+00:00",
-    "status": "stub",
-    "model": "",
+    "status": "done",
+    "model": "gemini-3.8-flash",
     "tries": 1,
-    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
-    "updated_utc": "2026-12-22T10:29:50+00:00"
+    "error": "",
+    "updated_utc": "2026-12-22T20:53:46+00:00"
+  },
+  "xvRHYoNfc4M": {
+    "ch": "sosumonkey",
+    "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
+    "name": "2026-12-22 AI 해킹 공포에 아날로그가 다시 뜬다 망한 줄 알았던 주식의 부활일까",
+    "daily": "2026-12-23",
+    "published_utc": "2026-12-22T11:53:46.969572+00:00",
+    "status": "done",
+    "model": "gemini-3.8-flash",
+    "tries": 0,
+    "error": "",
+    "updated_utc": "2026-12-22T20:53:46+00:00"
   }
 }

@@ -1,12 +1,6 @@
-2026-12-22 10:29 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: Fmzo43ttsqE 22시간 전 / UeNAZmuubQ8 5일 전 / qrFvVRiT7BY 6일 전
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: rI38jQMnFqw 5분 전 / T2-sRVlLxMc 1일 전 / eBPHb5Xp1ik 2일 전
+2026-12-22 20:53 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: xvRHYoNfc4M 9시간 전 / Fmzo43ttsqE 1일 전 / UeNAZmuubQ8 6일 전
    사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
-   Gemini 실패 rI38jQMnFqw: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash 
-   ⏳ 대기: 성상현 (매크로비욘드) · rI38jQMnFqw · 2027년 주식 전망, 성장주 vs 가치주 1월엔 어디에 투자할까｜성상현의 매크로비욘드 1221 라이브
+   ✅ 요약: 소수몽키 · xvRHYoNfc4M · AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: rI38jQMnFqw 10시간 전 / T2-sRVlLxMc 1일 전 / eBPHb5Xp1ik 2일 전
+   ✅ 요약: 성상현 (매크로비욘드) · rI38jQMnFqw · 연준 피벗 시기와 돈이 몰릴 곳, 1999년 퀄컴 26배 폭등 다시 올까｜성상현의 매크로비욘드 1221 라이브
