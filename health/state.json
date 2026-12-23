@@ -1,5 +1,7 @@
 {
   "day": "2026-12-23",
-  "retries": {},
-  "checked_utc": "2026-12-22T19:39:06+00:00"
+  "retries": {
+    "top3_follow.yml": 1
+  },
+  "checked_utc": "2026-12-23T01:45:55+00:00"
 }
