@@ -1354,6 +1354,32 @@
       ]
     },
     {
+      "ticker": "CRWD",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-18",
+      "name": "Crowdstrike Holdings Inc",
+      "sector": "Technology",
+      "chg": "+6.53%",
+      "close": 259.64,
+      "high": 278.37,
+      "low": 194.7,
+      "retr": 22.4,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 253.27,
+        "50": 236.53,
+        "70": 219.8
+      },
+      "weeks": 5,
+      "since": 9.5,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "P",
       "kind": "D",
       "src": "T",
@@ -4214,5 +4240,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-25T02:45:49.887894+00:00"
+  "generated_utc": "2026-12-25T03:11:40.575005+00:00"
 }
