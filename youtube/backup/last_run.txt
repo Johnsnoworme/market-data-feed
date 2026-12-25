@@ -1,3 +1,5 @@
-2026-12-25 01:54 UTC · Gemini 키 있음
+2026-12-25 10:48 UTC · Gemini 키 있음
 소수몽키: 목록 10개 읽음 · 위 3개: xvRHYoNfc4M 2일 전 / Fmzo43ttsqE 3일 전 / UeNAZmuubQ8 8일 전
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: rI38jQMnFqw 2일 전 / T2-sRVlLxMc 3일 전 / eBPHb5Xp1ik 4일 전
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: uPhMVO2VOPo 5시간 전 / rI38jQMnFqw 3일 전 / T2-sRVlLxMc 4일 전
+   사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
+   ✅ 요약: 성상현 (매크로비욘드) · uPhMVO2VOPo · 미국 부채 이자가 국방비를 넘었다, 인플레이션은 투표 없이 걷는 세금｜성상현의 매크로비욘드
