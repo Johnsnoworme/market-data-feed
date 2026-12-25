@@ -1,8 +1,8 @@
 # 🔔 풀백 추적 — 2026-12-24 뉴욕 종가 (8주)
 
-> 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 35개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
+> 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 36개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 136개 · 풀백 31개
+### 🏆 내 Top 3 — 추적 136개 · 풀백 32개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [FISV](https://finviz.com/quote.ashx?p=w&t=FISV) | Daily | 11-03 (7주 전) | 🔔 61.8~70% (마지막 방어선) | 68% | 50.65 | 58.85 ~ 50.29 (54.57) | -13.3% |
@@ -16,11 +16,12 @@
 | [ASX](https://finviz.com/quote.ashx?p=w&t=ASX) | Daily | 11-27 (3주 전) | 🔔 50~61.8% | 53% | 30.89 | 33.24 ~ 29.14 (31.19) | -1.4% |
 | [BBD](https://finviz.com/quote.ashx?p=w&t=BBD) | Daily | 11-27 (3주 전) | 🔔 50~61.8% | 55% | 2.52 | 2.69 ~ 2.42 (2.55) | -9.9% |
 
-> [!note]- 나머지 풀백 21개
+> [!note]- 나머지 풀백 22개
 > | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 > | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 > | [BAP](https://finviz.com/quote.ashx?p=w&t=BAP) | Daily | 12-03 (3주 전) | 🔔 50~61.8% | 55% | 349.08 | 358.52 ~ 343.32 (350.92) | -0.6% |
 > | [CRDO](https://finviz.com/quote.ashx?p=w&t=CRDO) | Daily | 12-17 (1주 전) | 🔔 50~61.8% | 56% | 94.15 | 100.49 ~ 90.79 (95.64) | -12.1% |
+> | [ASTS](https://finviz.com/quote.ashx?p=w&t=ASTS) | Daily | 12-21 (0주 전) | 🔔 50~61.8% | 56% | 27.83 | 31.34 ~ 25.86 (28.6) | -15.2% |
 > | [FN](https://finviz.com/quote.ashx?p=w&t=FN) | Daily | 11-03 (7주 전) | 🔔 38.2~50% | 39% | 348.47 | 360.96 ~ 305.7 (333.33) | -4.1% |
 > | [SNDK](https://finviz.com/quote.ashx?p=w&t=SNDK) | Daily | 11-27 (3주 전) | 🔔 38.2~50% | 48% | 87.46 | 94.64 ~ 78.86 (86.75) | +2.5% |
 > | [SKHY](https://finviz.com/quote.ashx?p=w&t=SKHY) | Daily | 11-27 (3주 전) | 🔔 38.2~50% | 44% | 124.43 | 130.1 ~ 113.99 (122.04) | +4.1% |
@@ -41,8 +42,8 @@
 > | [GFI](https://finviz.com/quote.ashx?p=w&t=GFI) | Daily | 12-10 (2주 전) | 🔔 30~38.2% | 34% | 37.19 | 37.55 ~ 33.91 (35.73) | -0.3% |
 > | [SITM](https://finviz.com/quote.ashx?p=w&t=SITM) | Daily | 12-17 (1주 전) | 🔔 30~38.2% | 31% | 158.39 | 158.87 ~ 131.9 (145.38) | -10.4% |
 
-> [!note]- 대기 98개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> ALNY 30%, TU 29%, UTHR 29%, UAL 29%, NBIX 29%, COHR 28%, ARM 26%, EFX 26%, STM 25%, MPWR 25%, CSGP 25%, PKX 23%, TCOM 23%, PCOR 22%, CRWD 22%, BE 22%, RRC 22%, MAR 22%, RIVN 22%, LOW 21%, CBRS 20%, DDOG 20%, ACM 18%, OKTA 18%, ORCL 18%, LTM 18%, SMDS 17%, FWONA 16%, HTHT 16%, PDD 16%, ENLT 15%, JBL 15%, ESLT 15%, MAAS 15%, MTCH 15%, HOOD 15%, MICC 14%, U 14%, APH 14%, RYAAY 14%, ARGX 14%, CHWY 14%, PSX 14%, ZS 13%, FROG 13%, QNT 12%, HDB 12%, FTAI 10%, MDLN 10%, ALKS 10%, DRI 10%, XP 9%, TLK 9%, PAYC 9%, FRHC 9%, MOH 8%, SAIL 8%, SKM 8%, SMCI 8%, LI 8%, RKT 8%, A 8%, SHOP 7%, AKAM 6%, SNY 6%, HPQ 6%, JCI 6%, NU 6%, ANT 6%, REGN 5%, LSCC 5%, RBLX 5%, CRWV 5%, BEKE 5%, BXP 4%, AVGO 4%, NTES 4%, P 3%, GNRC 3%, NTSK 3%, S 3%, PANW 3%, MSTR 3%, EXE 3%, FTNT 3%, CHTR 2%, PNC 2% 📏, GEN 2%, NET 2%, INSM 2%, SKYD 2%, GKOS 2%, APP 1%, MOD 1%, RBRK 1%, IDXX 1%, VOD 0%, PCG 0%
+> [!note]- 대기 97개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> ALNY 30%, TU 29%, UTHR 29%, UAL 29%, NBIX 29%, COHR 28%, ARM 26%, EFX 26%, STM 25%, MPWR 25%, CSGP 25%, PKX 23%, TCOM 23%, PCOR 22%, BE 22%, RRC 22%, MAR 22%, RIVN 22%, LOW 21%, CBRS 20%, DDOG 20%, ACM 18%, OKTA 18%, ORCL 18%, LTM 18%, SMDS 17%, FWONA 16%, HTHT 16%, PDD 16%, ENLT 15%, JBL 15%, ESLT 15%, MAAS 15%, MTCH 15%, HOOD 15%, MICC 14%, U 14%, APH 14%, RYAAY 14%, ARGX 14%, CHWY 14%, PSX 14%, ZS 13%, FROG 13%, QNT 12%, HDB 12%, FTAI 10%, MDLN 10%, ALKS 10%, DRI 10%, XP 9%, TLK 9%, PAYC 9%, FRHC 9%, MOH 8%, SAIL 8%, SKM 8%, SMCI 8%, LI 8%, RKT 8%, A 8%, SHOP 7%, AKAM 6%, SNY 6%, HPQ 6%, JCI 6%, NU 6%, ANT 6%, REGN 5%, LSCC 5%, RBLX 5%, CRWV 5%, BEKE 5%, BXP 4%, AVGO 4%, NTES 4%, P 3%, GNRC 3%, NTSK 3%, S 3%, PANW 3%, MSTR 3%, EXE 3%, FTNT 3%, CHTR 2%, PNC 2% 📏, GEN 2%, NET 2%, INSM 2%, SKYD 2%, GKOS 2%, APP 1%, MOD 1%, RBRK 1%, IDXX 1%, VOD 0%, PCG 0%
 
 ⚠️ 70% 이탈로 종료: NXT, XYZ, HUBS, UMC, STLA, DKS, PCVX
 

@@ -1354,32 +1354,6 @@
       ]
     },
     {
-      "ticker": "CRWD",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-18",
-      "name": "Crowdstrike Holdings Inc",
-      "sector": "Technology",
-      "chg": "+6.53%",
-      "close": 259.64,
-      "high": 278.37,
-      "low": 194.7,
-      "retr": 22.4,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 253.27,
-        "50": 236.53,
-        "70": 219.8
-      },
-      "weeks": 5,
-      "since": 9.5,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "P",
       "kind": "D",
       "src": "T",
@@ -2077,6 +2051,32 @@
       },
       "weeks": 4,
       "since": 4.9,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
+      "ticker": "ASTS",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-21",
+      "name": "AST SpaceMobile Inc",
+      "sector": "Technology",
+      "chg": "+16.75%",
+      "close": 27.83,
+      "high": 35.46,
+      "low": 21.74,
+      "retr": 55.6,
+      "zone": "🔔 50~61.8%",
+      "alert": true,
+      "order": 4,
+      "lv": {
+        "30": 31.34,
+        "50": 28.6,
+        "70": 25.86
+      },
+      "weeks": 0,
+      "since": -15.2,
       "kinds": [
         "D"
       ]
@@ -4214,5 +4214,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-25T02:32:35.197474+00:00"
+  "generated_utc": "2026-12-25T02:45:49.887894+00:00"
 }
