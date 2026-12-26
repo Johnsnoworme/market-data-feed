@@ -44,3 +44,4 @@
 - 2026-12-25 12:51 · 문제: 풀백 추적 2026-12-24 없음 (스냅샷은 있음) · 조치: top3_follow.yml 자동 재실행 요청함
 - 2026-12-26 21:38 · 문제: Small Bottleneck Radar (소형 병목 레이더) 실패 (빨간색) · 조치: small_radar.yml 자동 재실행 요청함
 - 2026-12-27 04:50 · 문제: Small Bottleneck Radar (소형 병목 레이더) 실패 (빨간색) · 조치: small_radar.yml 자동 재실행 요청함
+- 2026-12-27 09:26 · 문제: Small Bottleneck Radar (소형 병목 레이더) 실패 (빨간색) · 조치: small_radar.yml 자동 재실행 요청함
