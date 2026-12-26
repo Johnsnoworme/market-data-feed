@@ -236,32 +236,6 @@
       ]
     },
     {
-      "ticker": "FN",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-03",
-      "name": "Fabrinet",
-      "sector": "Technology",
-      "chg": "+15.45%",
-      "close": 348.47,
-      "high": 402.41,
-      "low": 264.25,
-      "retr": 39.0,
-      "zone": "🔔 38.2~50%",
-      "alert": true,
-      "order": 3,
-      "lv": {
-        "30": 360.96,
-        "50": 333.33,
-        "70": 305.7
-      },
-      "weeks": 7,
-      "since": -4.1,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "NBIX",
       "kind": "D",
       "src": "T",
@@ -3902,136 +3876,6 @@
       ]
     },
     {
-      "ticker": "APP",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-18",
-      "name": "AppLovin",
-      "sector": "",
-      "chg": "",
-      "close": 505.65,
-      "high": 509.68,
-      "low": 225.19,
-      "retr": 1.4,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 424.33,
-        "50": 367.43,
-        "70": 310.54
-      },
-      "weeks": 1,
-      "since": 2.8,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "CHTR",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-18",
-      "name": "Charter Communications",
-      "sector": "",
-      "chg": "",
-      "close": 184.47,
-      "high": 186.62,
-      "low": 101.11,
-      "retr": 2.5,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 160.97,
-        "50": 143.86,
-        "70": 126.76
-      },
-      "weeks": 1,
-      "since": 0.3,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "NTSK",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-18",
-      "name": "Netskope, Inc.",
-      "sector": "",
-      "chg": "",
-      "close": 40.01,
-      "high": 40.75,
-      "low": 8.69,
-      "retr": 2.3,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 31.13,
-        "50": 24.72,
-        "70": 18.31
-      },
-      "weeks": 1,
-      "since": 1.8,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "ALKS",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-18",
-      "name": "Alkermes plc",
-      "sector": "",
-      "chg": "",
-      "close": 66.95,
-      "high": 69.94,
-      "low": 38.98,
-      "retr": 9.7,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 60.65,
-        "50": 54.46,
-        "70": 48.27
-      },
-      "weeks": 1,
-      "since": -3.8,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "CHWY",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-18",
-      "name": "Chewy, Inc.",
-      "sector": "",
-      "chg": "",
-      "close": 26.86,
-      "high": 28.31,
-      "low": 17.58,
-      "retr": 13.5,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 25.09,
-        "50": 22.94,
-        "70": 20.8
-      },
-      "weeks": 1,
-      "since": 2.1,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
       "ticker": "CSGP",
       "kind": "D",
       "src": "T",
@@ -4186,7 +4030,137 @@
       "kinds": [
         "D"
       ]
+    },
+    {
+      "ticker": "APP",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-25",
+      "name": "AppLovin",
+      "sector": "",
+      "chg": "",
+      "close": 505.65,
+      "high": 509.68,
+      "low": 225.19,
+      "retr": 1.4,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 424.33,
+        "50": 367.43,
+        "70": 310.54
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
+      "ticker": "CHTR",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-25",
+      "name": "Charter Communications",
+      "sector": "",
+      "chg": "",
+      "close": 184.47,
+      "high": 186.2,
+      "low": 101.11,
+      "retr": 2.0,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 160.67,
+        "50": 143.65,
+        "70": 126.64
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
+      "ticker": "NTSK",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-25",
+      "name": "Netskope, Inc.",
+      "sector": "",
+      "chg": "",
+      "close": 40.01,
+      "high": 40.56,
+      "low": 10.36,
+      "retr": 1.8,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 31.5,
+        "50": 25.46,
+        "70": 19.42
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
+      "ticker": "ALKS",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-25",
+      "name": "Alkermes plc",
+      "sector": "",
+      "chg": "",
+      "close": 66.95,
+      "high": 69.94,
+      "low": 38.98,
+      "retr": 9.7,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 60.65,
+        "50": 54.46,
+        "70": 48.27
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
+      "ticker": "CHWY",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-25",
+      "name": "Chewy, Inc.",
+      "sector": "",
+      "chg": "",
+      "close": 26.86,
+      "high": 28.31,
+      "low": 17.58,
+      "retr": 13.5,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 25.09,
+        "50": 22.94,
+        "70": 20.8
+      },
+      "weeks": 0,
+      "since": 0.0,
+      "kinds": [
+        "J"
+      ]
     }
   ],
-  "generated_utc": "2026-12-26T01:50:25.930084+00:00"
+  "generated_utc": "2026-12-26T02:19:29.648605+00:00"
 }
