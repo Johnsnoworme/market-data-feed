@@ -2,162 +2,6 @@
   "ny_date": "2026-12-24",
   "rows": [
     {
-      "ticker": "FDXF",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-10-30",
-      "name": "FedEx Freight Holding Company Inc",
-      "sector": "Industrials",
-      "chg": "+14.91%",
-      "close": 124.74,
-      "high": 135.43,
-      "low": 103.48,
-      "retr": 33.5,
-      "zone": "🔔 30~38.2%",
-      "alert": true,
-      "order": 2,
-      "lv": {
-        "30": 125.84,
-        "50": 119.45,
-        "70": 113.07
-      },
-      "weeks": 8,
-      "since": -1.0,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
-      "ticker": "REGN",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-10-30",
-      "name": "Regeneron Pharmaceuticals Inc",
-      "sector": "Healthcare",
-      "chg": "+13.33%",
-      "close": 1049.51,
-      "high": 1068.0,
-      "low": 721.28,
-      "retr": 5.3,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 963.99,
-        "50": 894.64,
-        "70": 825.3
-      },
-      "weeks": 8,
-      "since": 13.2,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
-      "ticker": "GPN",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-20",
-      "name": "Global Payments Inc",
-      "sector": "Technology",
-      "chg": "+9.95%",
-      "close": 90.33,
-      "high": 97.63,
-      "low": 77.71,
-      "retr": 36.6,
-      "zone": "🔔 30~38.2%",
-      "alert": true,
-      "order": 2,
-      "lv": {
-        "30": 91.65,
-        "50": 87.67,
-        "70": 83.68
-      },
-      "weeks": 5,
-      "since": -1.4,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
-      "ticker": "RRC",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-10-30",
-      "name": "Range Resources Corporation",
-      "sector": "",
-      "chg": "",
-      "close": 47.92,
-      "high": 56.78,
-      "low": 34.71,
-      "retr": 40.2,
-      "zone": "🔔 38.2~50%",
-      "alert": true,
-      "order": 3,
-      "lv": {
-        "30": 50.16,
-        "50": 45.75,
-        "70": 41.33
-      },
-      "weeks": 8,
-      "since": -12.1,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "ICLR",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-10-30",
-      "name": "ICON plc",
-      "sector": "",
-      "chg": "",
-      "close": 215.32,
-      "high": 219.04,
-      "low": 108.8,
-      "retr": 3.4,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 185.97,
-        "50": 163.92,
-        "70": 141.87
-      },
-      "weeks": 8,
-      "since": 1.9,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "ROP",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-10-30",
-      "name": "Roper Technologies",
-      "sector": "",
-      "chg": "",
-      "close": 452.13,
-      "high": 507.24,
-      "low": 304.43,
-      "retr": 27.2,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 446.4,
-        "50": 405.83,
-        "70": 365.27
-      },
-      "weeks": 8,
-      "since": -3.1,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
       "ticker": "IDXX",
       "kind": "D",
       "src": "T",
@@ -1536,6 +1380,32 @@
       ]
     },
     {
+      "ticker": "GPN",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-20",
+      "name": "Global Payments Inc",
+      "sector": "Technology",
+      "chg": "+9.95%",
+      "close": 90.33,
+      "high": 97.63,
+      "low": 77.71,
+      "retr": 36.6,
+      "zone": "🔔 30~38.2%",
+      "alert": true,
+      "order": 2,
+      "lv": {
+        "30": 91.65,
+        "50": 87.67,
+        "70": 83.68
+      },
+      "weeks": 5,
+      "since": -1.4,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "HDB",
       "kind": "D",
       "src": "T",
@@ -2394,6 +2264,32 @@
       ]
     },
     {
+      "ticker": "ARGX",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-02",
+      "name": "Argen X SE ADR",
+      "sector": "Healthcare",
+      "chg": "+16.10%",
+      "close": 1157.28,
+      "high": 1215.28,
+      "low": 787.73,
+      "retr": 13.6,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 1087.02,
+        "50": 1001.51,
+        "70": 915.99
+      },
+      "weeks": 3,
+      "since": 1.0,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "DCI",
       "kind": "D",
       "src": "T",
@@ -2675,6 +2571,32 @@
       },
       "weeks": 3,
       "since": -11.1,
+      "kinds": [
+        "J"
+      ]
+    },
+    {
+      "ticker": "ARGX",
+      "kind": "J",
+      "src": "J",
+      "date": "2026-12-04",
+      "name": "argenx SE",
+      "sector": "",
+      "chg": "",
+      "close": 1157.28,
+      "high": 1215.28,
+      "low": 787.73,
+      "retr": 13.6,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 1087.02,
+        "50": 1001.51,
+        "70": 915.99
+      },
+      "weeks": 3,
+      "since": -2.6,
       "kinds": [
         "J"
       ]
@@ -4136,5 +4058,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-26T03:20:35.380836+00:00"
+  "generated_utc": "2026-12-26T07:48:32.201337+00:00"
 }
