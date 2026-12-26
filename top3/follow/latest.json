@@ -2394,32 +2394,6 @@
       ]
     },
     {
-      "ticker": "ARGX",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-02",
-      "name": "Argen X SE ADR",
-      "sector": "Healthcare",
-      "chg": "+16.10%",
-      "close": 1157.28,
-      "high": 1215.28,
-      "low": 787.73,
-      "retr": 13.6,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 1087.02,
-        "50": 1001.51,
-        "70": 915.99
-      },
-      "weeks": 3,
-      "since": 1.0,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "DCI",
       "kind": "D",
       "src": "T",
@@ -2701,32 +2675,6 @@
       },
       "weeks": 3,
       "since": -11.1,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
-      "ticker": "ARGX",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-04",
-      "name": "argenx SE",
-      "sector": "",
-      "chg": "",
-      "close": 1157.28,
-      "high": 1215.28,
-      "low": 787.73,
-      "retr": 13.6,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 1087.02,
-        "50": 1001.51,
-        "70": 915.99
-      },
-      "weeks": 3,
-      "since": -2.6,
       "kinds": [
         "J"
       ]
@@ -4188,5 +4136,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-26T03:05:43.442914+00:00"
+  "generated_utc": "2026-12-26T03:20:35.380836+00:00"
 }
