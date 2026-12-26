@@ -1,5 +1,7 @@
 {
   "day": "2026-12-26",
-  "retries": {},
-  "checked_utc": "2026-12-26T01:47:06+00:00"
+  "retries": {
+    "small_radar.yml": 1
+  },
+  "checked_utc": "2026-12-26T10:38:07+00:00"
 }
