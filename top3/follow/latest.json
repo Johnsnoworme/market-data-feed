@@ -2241,7 +2241,7 @@
       "ticker": "MSTR",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "name": "Strategy Inc",
       "sector": "Technology",
       "chg": "+7.31%",
@@ -4139,7 +4139,7 @@
       "ticker": "MAAS",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "name": "Maase Inc",
       "sector": "Technology",
       "chg": "+18.94%",
@@ -4165,7 +4165,7 @@
       "ticker": "GNRC",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "name": "Generac Holdings Inc",
       "sector": "Industrials",
       "chg": "+6.41%",
@@ -4188,5 +4188,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-25T11:27:36.538391+00:00"
+  "generated_utc": "2026-12-26T01:26:55.473436+00:00"
 }
