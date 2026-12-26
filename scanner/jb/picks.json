@@ -120,7 +120,7 @@
     "sector": "Technology"
   },
   "APP": {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "name": "AppLovin",
     "sector": "Communication Services"
   },
@@ -135,7 +135,7 @@
     "sector": "Technology"
   },
   "CHTR": {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "name": "Charter Communications",
     "sector": "Communication Services"
   },
@@ -195,7 +195,7 @@
     "sector": "Health Care"
   },
   "NTSK": {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "name": "Netskope, Inc.",
     "sector": "Technology"
   },
@@ -215,12 +215,12 @@
     "sector": "Consumer Discretionary"
   },
   "ALKS": {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "name": "Alkermes plc",
     "sector": "Healthcare"
   },
   "CHWY": {
-    "date": "2026-12-18",
+    "date": "2026-12-25",
     "name": "Chewy, Inc.",
     "sector": "Consumer Cyclical"
   }

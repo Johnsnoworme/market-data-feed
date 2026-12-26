@@ -1397,8 +1397,8 @@
   "APP": {
     "name": "AppLovin",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-18",
-    "expires": "2027-02-12",
+    "last_seen": "2026-12-25",
+    "expires": "2027-02-19",
     "kind": "🎯",
     "status": "active",
     "last_zone": ""
@@ -1424,8 +1424,8 @@
   "CHTR": {
     "name": "Charter Communications",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-18",
-    "expires": "2027-02-12",
+    "last_seen": "2026-12-25",
+    "expires": "2027-02-19",
     "kind": "🎯",
     "status": "active",
     "last_zone": ""
@@ -1514,8 +1514,8 @@
   "NTSK": {
     "name": "Netskope Inc.",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-18",
-    "expires": "2027-02-12",
+    "last_seen": "2026-12-25",
+    "expires": "2027-02-19",
     "kind": "🎯",
     "status": "active",
     "last_zone": ""
@@ -1550,8 +1550,8 @@
   "ALKS": {
     "name": "Alkermes plc",
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "expires": "2027-02-12",
+    "last_seen": "2026-12-25",
+    "expires": "2027-02-19",
     "kind": "🎯",
     "status": "active",
     "last_zone": ""
@@ -1559,8 +1559,8 @@
   "CHWY": {
     "name": "Chewy, Inc.",
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "expires": "2027-02-12",
+    "last_seen": "2026-12-25",
+    "expires": "2027-02-19",
     "kind": "🎯",
     "status": "active",
     "last_zone": ""
