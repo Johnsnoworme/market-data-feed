@@ -704,32 +704,6 @@
       ]
     },
     {
-      "ticker": "AMD",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-11-12",
-      "name": "Advanced Micro Devices Inc",
-      "sector": "Technology",
-      "chg": "+5.86%",
-      "close": 481.1,
-      "high": 594.0,
-      "low": 402.1,
-      "retr": 58.8,
-      "zone": "🔔 50~61.8%",
-      "alert": true,
-      "order": 4,
-      "lv": {
-        "30": 536.43,
-        "50": 498.05,
-        "70": 459.67
-      },
-      "weeks": 6,
-      "since": -17.8,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "AVGO",
       "kind": "D",
       "src": "T",
@@ -4058,5 +4032,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-27T01:29:48.525324+00:00"
+  "generated_utc": "2026-12-27T01:53:09.729867+00:00"
 }
