@@ -1066,5 +1066,17 @@
     "tries": 0,
     "error": "",
     "updated_utc": "2026-12-25T10:48:34+00:00"
+  },
+  "DtxzjT6uBac": {
+    "ch": "ssh",
+    "title": "AI 시대 자산 투자, 딱 다섯 가지만 가져라｜성상현의 매크로비욘드",
+    "name": "2026-12-27 AI 시대 자산 투자, 딱 다섯 가지만 가져라｜성상현의 매크로비욘드",
+    "daily": "2026-12-27",
+    "published_utc": "2026-12-27T06:30:32.190414+00:00",
+    "status": "stub",
+    "model": "",
+    "tries": 1,
+    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
+    "updated_utc": "2026-12-27T10:30:32+00:00"
   }
 }
