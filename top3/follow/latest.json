@@ -2654,32 +2654,6 @@
       ]
     },
     {
-      "ticker": "COIN",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-07",
-      "name": "Coinbase Global Inc",
-      "sector": "Financial",
-      "chg": "+7.92%",
-      "close": 101.72,
-      "high": 111.72,
-      "low": 90.32,
-      "retr": 46.7,
-      "zone": "🔔 38.2~50%",
-      "alert": true,
-      "order": 3,
-      "lv": {
-        "30": 105.3,
-        "50": 101.02,
-        "70": 96.74
-      },
-      "weeks": 2,
-      "since": 3.2,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "FRHC",
       "kind": "D",
       "src": "T",
@@ -4058,5 +4032,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-28T02:53:44.750777+00:00"
+  "generated_utc": "2026-12-28T03:16:02.726693+00:00"
 }
