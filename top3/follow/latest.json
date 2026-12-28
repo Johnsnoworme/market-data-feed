@@ -3408,6 +3408,32 @@
       ]
     },
     {
+      "ticker": "RBRK",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-18",
+      "name": "Rubrik Inc",
+      "sector": "Technology",
+      "chg": "+9.67%",
+      "close": 142.82,
+      "high": 143.28,
+      "low": 96.94,
+      "retr": 1.0,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 129.38,
+        "50": 120.11,
+        "70": 110.84
+      },
+      "weeks": 1,
+      "since": 8.8,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "PCG",
       "kind": "D",
       "src": "T",
@@ -4032,5 +4058,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-28T02:21:25.200561+00:00"
+  "generated_utc": "2026-12-28T02:53:44.750777+00:00"
 }
