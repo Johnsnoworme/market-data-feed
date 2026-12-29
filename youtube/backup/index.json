@@ -1078,5 +1078,17 @@
     "tries": 1,
     "error": "",
     "updated_utc": "2026-12-27T19:53:26+00:00"
+  },
+  "IeMPzoozkAw": {
+    "ch": "sosumonkey",
+    "title": "AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들",
+    "name": "2026-12-29 AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들",
+    "daily": "2026-12-29",
+    "published_utc": "2026-12-28T13:14:07.989527+00:00",
+    "status": "done",
+    "model": "gemini-flash-latest",
+    "tries": 0,
+    "error": "",
+    "updated_utc": "2026-12-29T00:14:07+00:00"
   }
 }
