@@ -1102,5 +1102,29 @@
     "tries": 0,
     "error": "",
     "updated_utc": "2026-12-29T11:20:13+00:00"
+  },
+  "p_g2IAvye2A": {
+    "ch": "sosumonkey",
+    "title": "CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까",
+    "name": "2026-12-30 CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까",
+    "daily": "2026-12-30",
+    "published_utc": "2026-12-29T13:51:58.644975+00:00",
+    "status": "stub",
+    "model": "",
+    "tries": 1,
+    "error": "gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash ",
+    "updated_utc": "2026-12-29T21:51:58+00:00"
+  },
+  "H3Zj1NG8mho": {
+    "ch": "sosumonkey",
+    "title": "AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들[재업로드]",
+    "name": "2026-12-29 AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들재업로드",
+    "daily": "2026-12-30",
+    "published_utc": "2026-12-29T12:51:58.644975+00:00",
+    "status": "done",
+    "model": "gemini-3.8-flash",
+    "tries": 0,
+    "error": "",
+    "updated_utc": "2026-12-29T21:51:58+00:00"
   }
 }
