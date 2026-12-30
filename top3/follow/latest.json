@@ -4004,33 +4004,7 @@
       "kinds": [
         "D"
       ]
-    },
-    {
-      "ticker": "BSP",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-28",
-      "name": "Bending Spoons S.p.A",
-      "sector": "Technology",
-      "chg": "+4.15%",
-      "close": 42.64,
-      "high": 43.88,
-      "low": 31.48,
-      "retr": 10.0,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 40.16,
-        "50": 37.68,
-        "70": 35.2
-      },
-      "weeks": 0,
-      "since": -0.9,
-      "kinds": [
-        "D"
-      ]
     }
   ],
-  "generated_utc": "2026-12-30T09:49:25.889605+00:00"
+  "generated_utc": "2026-12-30T11:46:28.571217+00:00"
 }
