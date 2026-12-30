@@ -1198,6 +1198,32 @@
       ]
     },
     {
+      "ticker": "ANT",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-23",
+      "name": "Anthropic PBC",
+      "sector": "Technology",
+      "chg": "+10.92%",
+      "close": 150.34,
+      "high": 161.87,
+      "low": 73.85,
+      "retr": 13.1,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 135.46,
+        "50": 117.86,
+        "70": 100.26
+      },
+      "weeks": 0,
+      "since": -1.7,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "UMC",
       "kind": "D",
       "src": "T",
@@ -4056,7 +4082,33 @@
       "kinds": [
         "D"
       ]
+    },
+    {
+      "ticker": "BSP",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-28",
+      "name": "Bending Spoons S.p.A",
+      "sector": "Technology",
+      "chg": "+4.15%",
+      "close": 42.64,
+      "high": 43.88,
+      "low": 31.48,
+      "retr": 10.0,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 40.16,
+        "50": 37.68,
+        "70": 35.2
+      },
+      "weeks": 0,
+      "since": -0.9,
+      "kinds": [
+        "D"
+      ]
     }
   ],
-  "generated_utc": "2026-12-30T03:33:29.489801+00:00"
+  "generated_utc": "2026-12-30T03:43:35.438582+00:00"
 }
