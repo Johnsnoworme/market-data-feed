@@ -1,13 +1,5 @@
-2026-12-29 21:51 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: p_g2IAvye2A 8시간 전 / H3Zj1NG8mho 9시간 전 / xvRHYoNfc4M 7일 전
+2026-12-30 02:16 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: p_g2IAvye2A 12시간 전 / H3Zj1NG8mho 13시간 전 / xvRHYoNfc4M 7일 전
    사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
-   Gemini 실패 p_g2IAvye2A: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-2.5-flash: HTTP 404 {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash 
-   ⏳ 대기: 소수몽키 · p_g2IAvye2A · CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까
-   ✅ 요약: 소수몽키 · H3Zj1NG8mho · AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들[재업로드]
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: GbYGk6RHGzs 16시간 전 / DtxzjT6uBac 2일 전 / uPhMVO2VOPo 4일 전
+   ✅ 요약: 소수몽키 · p_g2IAvye2A · CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: GbYGk6RHGzs 20시간 전 / DtxzjT6uBac 2일 전 / uPhMVO2VOPo 4일 전
