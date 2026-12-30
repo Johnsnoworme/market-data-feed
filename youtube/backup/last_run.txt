@@ -1,5 +1,3 @@
-2026-12-30 02:16 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: p_g2IAvye2A 12시간 전 / H3Zj1NG8mho 13시간 전 / xvRHYoNfc4M 7일 전
-   사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
-   ✅ 요약: 소수몽키 · p_g2IAvye2A · CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: GbYGk6RHGzs 20시간 전 / DtxzjT6uBac 2일 전 / uPhMVO2VOPo 4일 전
+2026-12-30 10:56 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: p_g2IAvye2A 21시간 전 / H3Zj1NG8mho 22시간 전 / xvRHYoNfc4M 7일 전
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: GbYGk6RHGzs 1일 전 / DtxzjT6uBac 3일 전 / uPhMVO2VOPo 5일 전
