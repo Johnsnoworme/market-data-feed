@@ -1354,6 +1354,32 @@
       ]
     },
     {
+      "ticker": "RKT",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-11-20",
+      "name": "Rocket Companies Inc",
+      "sector": "Financial",
+      "chg": "+4.25%",
+      "close": 15.22,
+      "high": 16.09,
+      "low": 10.18,
+      "retr": 14.7,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 14.32,
+        "50": 13.14,
+        "70": 11.95
+      },
+      "weeks": 5,
+      "since": 10.7,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "GMAB",
       "kind": "J",
       "src": "J",
@@ -4084,5 +4110,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-30T02:41:01.365198+00:00"
+  "generated_utc": "2026-12-30T02:58:53.824830+00:00"
 }
