@@ -1,9 +1,9 @@
 # Market Data
 
-> 마지막 업데이트: 2026-12-30 03:42:50 UTC (데이터 출처: Finviz)
+> 마지막 업데이트: 2026-12-30 08:35:02 UTC (데이터 출처: Finviz)
 
 ## Fear & Greed Index
-49.2 / 100 (Neutral)
+49.1 / 100 (Neutral)
 
 ## Daily Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
