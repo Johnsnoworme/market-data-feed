@@ -3564,32 +3564,6 @@
       ]
     },
     {
-      "ticker": "BEKE",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-22",
-      "name": "KE Holdings Inc ADR",
-      "sector": "Real Estate",
-      "chg": "+5.44%",
-      "close": 18.47,
-      "high": 19.19,
-      "low": 16.2,
-      "retr": 24.1,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 18.29,
-        "50": 17.7,
-        "70": 17.1
-      },
-      "weeks": 1,
-      "since": -2.8,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "EXE",
       "kind": "D",
       "src": "T",
@@ -3954,5 +3928,5 @@
       ]
     }
   ],
-  "generated_utc": "2026-12-31T09:48:56.227239+00:00"
+  "generated_utc": "2026-12-31T12:09:50.313139+00:00"
 }
