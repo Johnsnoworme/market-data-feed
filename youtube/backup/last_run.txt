@@ -1,3 +1,5 @@
-2026-12-31 01:58 UTC · Gemini 키 있음
-소수몽키: 목록 10개 읽음 · 위 3개: idp89EgIpJA 13시간 전 / p_g2IAvye2A 1일 전 / H3Zj1NG8mho 1일 전
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: GbYGk6RHGzs 1일 전 / DtxzjT6uBac 3일 전 / uPhMVO2VOPo 5일 전
+2026-12-31 11:16 UTC · Gemini 키 있음
+소수몽키: 목록 10개 읽음 · 위 3개: idp89EgIpJA 22시간 전 / p_g2IAvye2A 1일 전 / H3Zj1NG8mho 1일 전
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: gTVqwayNGpc 5시간 전 / GbYGk6RHGzs 2일 전 / DtxzjT6uBac 4일 전
+   사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
+   ✅ 요약: 성상현 (매크로비욘드) · gTVqwayNGpc · [27년 자산시장 전망] 2027년 증시 전망 미국 금리인상 언제 끝날까｜성상현의 매크로비욘드
