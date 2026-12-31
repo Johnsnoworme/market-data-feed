@@ -1150,5 +1150,17 @@
     "tries": 0,
     "error": "",
     "updated_utc": "2026-12-31T11:16:42+00:00"
+  },
+  "g5cqGRALSe4": {
+    "ch": "sosumonkey",
+    "title": "1년에 딱 한번 투자하고 놔두면 시장 이긴다? 역발상 고배당 투자법 또 먹힐까",
+    "name": "2027-01-01 1년에 딱 한번 투자하고 놔두면 시장 이긴다 역발상 고배당 투자법 또 먹",
+    "daily": "2027-01-01",
+    "published_utc": "2026-12-31T14:27:24.912934+00:00",
+    "status": "done",
+    "model": "gemini-flash-latest",
+    "tries": 0,
+    "error": "",
+    "updated_utc": "2026-12-31T21:27:24+00:00"
   }
 }
