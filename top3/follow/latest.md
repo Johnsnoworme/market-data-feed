@@ -2,7 +2,7 @@
 
 > 🏆 내 Top 3 · 🧭 김종봉 후보 — 뜬 날부터 8주 추적 · **풀백 구간(30~70%) 총 55개** · 1파 = 오르기 시작한 저점 → 신호 후 최고가 · 티커 = Finviz 주봉
 
-### 🏆 내 Top 3 — 추적 131개 · 풀백 51개
+### 🏆 내 Top 3 — 추적 130개 · 풀백 51개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [TTWO](https://finviz.com/quote.ashx?p=w&t=TTWO) | Daily | 11-10 (7주 전) | 🔔 61.8~70% (마지막 방어선) | 66% | 204.85 | 226.52 ~ 202.14 (214.33) | -8.8% |
@@ -61,8 +61,8 @@
 > | [SMCI](https://finviz.com/quote.ashx?p=w&t=SMCI) | Daily | 12-23 (1주 전) | 🔔 30~38.2% | 35% | 25.65 | 26.04 ~ 23.02 (24.53) | -6.4% |
 > | [ASML](https://finviz.com/quote.ashx?p=w&t=ASML) | Daily | 12-28 (0주 전) | 🔔 30~38.2% | 31% | 1354.29 | 1355.27 ~ 1286.6 (1320.93) | -3.4% |
 
-> [!note]- 대기 67개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> BE 29%, RKT 29%, JBL 29%, JCI 28%, SMDS 28%, PNC 27% 📏, QNT 26%, MAR 26%, CHWY 26%, SCCO 26%, ACM 26%, FRHC 23%, HPQ 23%, BEKE 22%, MSTR 22%, XP 22%, NTES 20%, SHOP 20%, ANT 20%, TLK 19%, TECK 19%, SKM 19%, DLTR 19%, U 18%, HDB 17%, DDOG 17%, IONQ 17%, PCG 16%, ALKS 16%, HTHT 16%, ARGX 15%, OKTA 15%, LSCC 15%, AVGO 15%, AKAM 14%, A 14%, ESLT 13%, CRWD 13%, MRNA 12%, SNY 12%, GNRC 12%, P 11%, CHTR 11%, PSX 11%, LI 10%, FCX 10%, DRI 10%, VOD 10%, SAIL 10%, S 9%, ZS 9%, PANW 9%, NET 9%, BSP 9%, PAYC 9%, PKX 8%, MOH 7%, GKOS 6%, NTSK 6%, APP 6%, FTNT 5%, FROG 4%, RBLX 4%, RBRK 4%, BEP 3%, INSM 1%, MOD 1%
+> [!note]- 대기 66개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> BE 29%, RKT 29%, JBL 29%, JCI 28%, SMDS 28%, PNC 27% 📏, QNT 26%, MAR 26%, CHWY 26%, SCCO 26%, ACM 26%, FRHC 23%, HPQ 23%, BEKE 22%, MSTR 22%, XP 22%, NTES 20%, SHOP 20%, ANT 20%, TLK 19%, TECK 19%, SKM 19%, DLTR 19%, U 18%, HDB 17%, DDOG 17%, IONQ 17%, PCG 16%, ALKS 16%, HTHT 16%, ARGX 15%, OKTA 15%, LSCC 15%, AVGO 15%, AKAM 14%, A 14%, ESLT 13%, CRWD 13%, MRNA 12%, SNY 12%, GNRC 12%, P 11%, CHTR 11%, PSX 11%, LI 10%, FCX 10%, DRI 10%, VOD 10%, SAIL 10%, S 9%, ZS 9%, PANW 9%, NET 9%, PAYC 9%, PKX 8%, MOH 7%, GKOS 6%, NTSK 6%, APP 6%, FTNT 5%, FROG 4%, RBLX 4%, RBRK 4%, BEP 3%, INSM 1%, MOD 1%
 
 ⚠️ 70% 이탈로 종료: QXO, NBIS, HUBS, UMC, NVDA, CRDO, STLA, DKS, ASTS, ITUB, PCVX, COIN, MAAS
 
