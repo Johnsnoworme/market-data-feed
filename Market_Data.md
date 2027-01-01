@@ -1,33 +1,33 @@
 # Market Data
 
-> 마지막 업데이트: 2026-12-31 08:33:16 UTC (데이터 출처: Finviz)
+> 마지막 업데이트: 2027-01-01 01:57:47 UTC (데이터 출처: Finviz)
 
 ## Fear & Greed Index
-44.4 / 100 (Fear)
+40.8 / 100 (Fear)
 
 ## Daily Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
-| [RBRK](https://finviz.com/quote.ashx?t=RBRK) | Rubrik Inc | Technology | +10.17% |
-| [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +8.17% |
-| [S](https://finviz.com/quote.ashx?t=S) | SentinelOne Inc | Technology | +7.74% |
+| [FCX](https://finviz.com/quote.ashx?t=FCX) | Freeport-McMoRan Inc | Basic Materials | +12.53% |
+| [SCCO](https://finviz.com/quote.ashx?t=SCCO) | Southern Copper Corp | Basic Materials | +4.53% |
+| [TECK](https://finviz.com/quote.ashx?t=TECK) | Teck Resources Ltd | Basic Materials | +4.35% |
 
 👉 [Finviz Daily Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=111&f=cap_largeover&o=-change)
 
 ## Weekly Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
-| [RBRK](https://finviz.com/quote.ashx?t=RBRK) | Rubrik Inc | Technology | +17.28% |
-| [S](https://finviz.com/quote.ashx?t=S) | SentinelOne Inc | Technology | +15.84% |
-| [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +15.40% |
+| [RBRK](https://finviz.com/quote.ashx?t=RBRK) | Rubrik Inc | Technology | +18.92% |
+| [S](https://finviz.com/quote.ashx?t=S) | SentinelOne Inc | Technology | +14.48% |
+| [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +12.05% |
 
 👉 [Finviz Weekly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf1w)
 
 ## Monthly Top 3
 | 티커 | 회사 이름 | 섹터 | 변동률 |
 | :--- | :--- | :--- | :--- |
-| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +77.10% |
-| [QNT](https://finviz.com/quote.ashx?t=QNT) | Quantinuum Inc | Technology | +61.14% |
-| [LSCC](https://finviz.com/quote.ashx?t=LSCC) | Lattice Semiconductor Corp | Technology | +57.18% |
+| [MOD](https://finviz.com/quote.ashx?t=MOD) | Modexus Solutions Inc | Industrials | +74.36% |
+| [RBRK](https://finviz.com/quote.ashx?t=RBRK) | Rubrik Inc | Technology | +66.55% |
+| [NTSK](https://finviz.com/quote.ashx?t=NTSK) | Netskope Inc | Technology | +57.89% |
 
 👉 [Finviz Monthly Top 3 Large-Cap Screener 전체보기](https://finviz.com/screener.ashx?v=141&f=cap_largeover&o=-perf4w)
