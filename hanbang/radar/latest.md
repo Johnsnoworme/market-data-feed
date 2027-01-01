@@ -7,8 +7,8 @@
 > 가격·거래량만 본다 (이동평균 없음). 읽는 법 → 옵시디언 [[📖 한 방 대시보드 설명서]]. 매수 추천이 아니다.
 
 ## 🧩 오늘의 흐름 — 최근 Top 3·김종봉 신호가 몰린 테마
-- **🖥️ 소프트웨어** 22개: NTSK(Software - Infrastructure), S(Software - Infrastructure), ZS(Software - Infrastructure), PCOR(Software - Application), RBRK(Software - Infrastructure), SAIL(Software - Infrastructure), PANW(Software - Infrastructure), FROG(Software - Application), QNT(Software - Application), U(Software - Application), FTNT(Software - Infrastructure), DOCU(Software - Application), OKTA(Software - Infrastructure), NET(Software - Infrastructure), SHOP(Software - Application), AKAM(Software - Infrastructure), PAYC(Software - Application), CRWD(Software - Infrastructure), ORCL(Software - Infrastructure), DDOG(Software - Application), CRWV(Software - Infrastructure), MSTR(Software - Application)
-- **🧬 AI 바이오·헬스** 14개: GKOS(Medical Devices), ALKS(Drug Manufacturers - Specialty & Generic), GMAB(Biotechnology), KYMR(Biotechnology), MRNA(Biotechnology), SNY(Drug Manufacturers - General), SMMT(Biotechnology), BBIO(Biotechnology), ARGX(Biotechnology), PRAX(Biotechnology), GILD(Drug Manufacturers - General), A(Diagnostics & Research), UTHR(Drug Manufacturers - Specialty & Generic), ALNY(Biotechnology)
+- **🖥️ 소프트웨어** 23개: NTSK(Software - Infrastructure), S(Software - Infrastructure), ZS(Software - Infrastructure), PCOR(Software - Application), RBRK(Software - Infrastructure), SAIL(Software - Infrastructure), BSP(Software - Application), PANW(Software - Infrastructure), FROG(Software - Application), QNT(Software - Application), U(Software - Application), FTNT(Software - Infrastructure), DOCU(Software - Application), OKTA(Software - Infrastructure), NET(Software - Infrastructure), SHOP(Software - Application), AKAM(Software - Infrastructure), PAYC(Software - Application), CRWD(Software - Infrastructure), ORCL(Software - Infrastructure), DDOG(Software - Application), CRWV(Software - Infrastructure), MSTR(Software - Application)
+- **🧬 AI 바이오·헬스** 15개: GKOS(Medical Devices), ALKS(Drug Manufacturers - Specialty & Generic), INSM(Biotechnology), GMAB(Biotechnology), KYMR(Biotechnology), MRNA(Biotechnology), SNY(Drug Manufacturers - General), SMMT(Biotechnology), BBIO(Biotechnology), ARGX(Biotechnology), PRAX(Biotechnology), GILD(Drug Manufacturers - General), A(Diagnostics & Research), UTHR(Drug Manufacturers - Specialty & Generic), ALNY(Biotechnology)
 - **🧠 AI 칩·장비** 13개: LSCC(Semiconductors), AVGO(Semiconductors), MPWR(Semiconductors), STM(Semiconductors), AMD(Semiconductors), ASML(Semiconductor Equipment & Materials), ASX(Semiconductors), CBRS(Semiconductors), SITM(Semiconductors), MU(Semiconductors), SKHY(Semiconductors), ARM(Semiconductors), ALAB(Semiconductors)
 - **🌐 AI 플랫폼·인터넷** 9개: CHTR(Telecom Services), CHWY(Internet Retail), TU(Telecom Services), PDD(Internet Retail), MTCH(Internet Content & Information), VOD(Telecom Services), TLK(Telecom Services), SKYD(Entertainment), SKM(Telecom Services)
 - **🔌 AI 인프라 (메모리·광·부품)** 8개: P(Computer Hardware), HPQ(Computer Hardware), JBL(Electronic Components), APH(Electronic Components), COHR(Scientific & Technical Instruments), IONQ(Computer Hardware), SMCI(Computer Hardware), SNDK(Computer Hardware)
@@ -54,19 +54,19 @@
 | ---: | :--- | :--- | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
 | 1 | [NTSK](https://finviz.com/quote.ashx?t=NTSK&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🧭김종봉 (12월4주) | 🟢 고점 근처 (5%) | +156%p | -3% | 7 | 🟡 적자·고성장 | 4 |
 | 2 | [GKOS](https://finviz.com/quote.ashx?t=GKOS&p=w) | 🧬 AI 바이오·헬스 🐕 중형 | 🏆Top3 D (12월2주) | 🟢 고점 근처 (6%) | +78%p | -2% | 8 | 🟡 적자·고성장 | 4 |
-| 3 | [GMAB](https://finviz.com/quote.ashx?t=GMAB&p=w) | 🧬 AI 바이오·헬스 🐕 중형 | 🧭김종봉 (11월3주) | 🟢 고점 근처 (23%) | +63%p | -12% | 8 | ✅ 숫자 좋음 | 4 |
-| 4 | [RBRK](https://finviz.com/quote.ashx?t=RBRK&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (12월5주) | 🟢 고점 근처 (4%) | +56%p | +0% | 7 | 🟡 적자·고성장 | 4 |
-| 5 | [CHWY](https://finviz.com/quote.ashx?t=CHWY&p=w) | 🌐 AI 플랫폼·인터넷 🐕 중형 | 🧭김종봉 (12월4주) | 🟢 고점 근처 (26%) | +54%p | -25% | 5 | ✅ 숫자 좋음 | 3 |
-| 6 | [LSCC](https://finviz.com/quote.ashx?t=LSCC&p=w) | 🧠 AI 칩·장비 🐕 중형 | 🏆Top3 D (12월2주) | 🟢 고점 근처 (15%) | +47%p | -8% | 7 | ✅ 숫자 좋음 | 4 |
-| 7 | [MRNA](https://finviz.com/quote.ashx?t=MRNA&p=w) | 🧬 AI 바이오·헬스 🐘 대형 | ⭐워치 2군 · 🏆Top3 D (12월5주) | 🟢 고점 근처 (12%) | +46%p | -5% | 4 | 🟡 적자·고성장 | 3 |
-| 8 | [SNY](https://finviz.com/quote.ashx?t=SNY&p=w) | 🧬 AI 바이오·헬스 🐘 대형 | 🏆Top3 D (11월4주) | 🟢 고점 근처 (12%) | +41%p | -3% | 10 | ✅ 숫자 좋음 | 4 |
-| 9 | [PANW](https://finviz.com/quote.ashx?t=PANW&p=w) | 🖥️ 소프트웨어 🐘 대형 | ⭐워치 2군 · 🏆Top3 D (11월3주) | 🟢 고점 근처 (9%) | +40%p | -2% | 7 | ✅ 숫자 좋음 | 5 |
-| 10 | [FROG](https://finviz.com/quote.ashx?t=FROG&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🧭김종봉 (11월2주) | 🟢 고점 근처 (4%) | +38%p | +0% | 5 | 🟡 적자·고성장 | 3 |
-| 11 | [BBIO](https://finviz.com/quote.ashx?t=BBIO&p=w) | 🧬 AI 바이오·헬스 🐕 중형 | 🧭김종봉 (11월4주) | 🟢 고점 근처 (26%) | +38%p | -8% | 6 | 🟡 적자·고성장 | 3 |
-| 12 | [QNT](https://finviz.com/quote.ashx?t=QNT&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (12월3주) | 🟢 고점 근처 (26%) | +34%p | -30% | 3 | 🟡 적자·고성장 | 2 |
-| 13 | [ARGX](https://finviz.com/quote.ashx?t=ARGX&p=w) | 🧬 AI 바이오·헬스 🐘 대형 | 🧭김종봉 (12월1주) | 🟢 고점 근처 (15%) | +33%p | -4% | 8 | ✅ 숫자 좋음 | 4 |
-| 14 | [ESLT](https://finviz.com/quote.ashx?t=ESLT&p=w) | 🚀 우주·방산 🐕 중형 | 🏆Top3 D (11월3주) | 🟢 고점 근처 (13%) | +32%p | -17% | 7 | ✅ 숫자 좋음 | 4 |
-| 15 | [U](https://finviz.com/quote.ashx?t=U&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (12월2주) · 🦅드러켄밀러 26Q3 늘림 | 🟢 고점 근처 (18%) | +32%p | -3% | 7 | 🟡 적자·고성장 | 5 |
+| 3 | [INSM](https://finviz.com/quote.ashx?t=INSM&p=w) | 🧬 AI 바이오·헬스 🐕 중형 | 🧭김종봉 (11월4주) | 🟢 고점 근처 (1%) | +67%p | -4% | 8 | 🟡 적자·고성장 | 4 |
+| 4 | [GMAB](https://finviz.com/quote.ashx?t=GMAB&p=w) | 🧬 AI 바이오·헬스 🐕 중형 | 🧭김종봉 (11월3주) | 🟢 고점 근처 (23%) | +63%p | -12% | 8 | ✅ 숫자 좋음 | 4 |
+| 5 | [RBRK](https://finviz.com/quote.ashx?t=RBRK&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (12월5주) | 🟢 고점 근처 (4%) | +56%p | +0% | 7 | 🟡 적자·고성장 | 4 |
+| 6 | [CHWY](https://finviz.com/quote.ashx?t=CHWY&p=w) | 🌐 AI 플랫폼·인터넷 🐕 중형 | 🧭김종봉 (12월4주) | 🟢 고점 근처 (26%) | +54%p | -25% | 5 | ✅ 숫자 좋음 | 3 |
+| 7 | [LSCC](https://finviz.com/quote.ashx?t=LSCC&p=w) | 🧠 AI 칩·장비 🐕 중형 | 🏆Top3 D (12월2주) | 🟢 고점 근처 (15%) | +47%p | -8% | 7 | ✅ 숫자 좋음 | 4 |
+| 8 | [MRNA](https://finviz.com/quote.ashx?t=MRNA&p=w) | 🧬 AI 바이오·헬스 🐘 대형 | ⭐워치 2군 · 🏆Top3 D (12월5주) | 🟢 고점 근처 (12%) | +46%p | -5% | 4 | 🟡 적자·고성장 | 3 |
+| 9 | [BSP](https://finviz.com/quote.ashx?t=BSP&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (12월4주) | 🟢 고점 근처 (9%) | +42%p | -23% | 4 | ✅ 숫자 좋음 | 2 |
+| 10 | [SNY](https://finviz.com/quote.ashx?t=SNY&p=w) | 🧬 AI 바이오·헬스 🐘 대형 | 🏆Top3 D (11월4주) | 🟢 고점 근처 (12%) | +41%p | -3% | 10 | ✅ 숫자 좋음 | 4 |
+| 11 | [PANW](https://finviz.com/quote.ashx?t=PANW&p=w) | 🖥️ 소프트웨어 🐘 대형 | ⭐워치 2군 · 🏆Top3 D (11월3주) | 🟢 고점 근처 (9%) | +40%p | -2% | 7 | ✅ 숫자 좋음 | 5 |
+| 12 | [FROG](https://finviz.com/quote.ashx?t=FROG&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🧭김종봉 (11월2주) | 🟢 고점 근처 (4%) | +38%p | +0% | 5 | 🟡 적자·고성장 | 3 |
+| 13 | [BBIO](https://finviz.com/quote.ashx?t=BBIO&p=w) | 🧬 AI 바이오·헬스 🐕 중형 | 🧭김종봉 (11월4주) | 🟢 고점 근처 (26%) | +38%p | -8% | 6 | 🟡 적자·고성장 | 3 |
+| 14 | [QNT](https://finviz.com/quote.ashx?t=QNT&p=w) | 🖥️ 소프트웨어 🐕 중형 | 🏆Top3 D (12월3주) | 🟢 고점 근처 (26%) | +34%p | -30% | 3 | 🟡 적자·고성장 | 2 |
+| 15 | [ARGX](https://finviz.com/quote.ashx?t=ARGX&p=w) | 🧬 AI 바이오·헬스 🐘 대형 | 🧭김종봉 (12월1주) | 🟢 고점 근처 (15%) | +33%p | -4% | 8 | ✅ 숫자 좋음 | 4 |
 
 > 🙈 18개월 지도 테마 밖이라 숨김 46개 (워치리스트는 예외)
 
@@ -172,6 +172,7 @@
 | [ACM](https://finviz.com/quote.ashx?t=ACM&p=w) | 🧭김종봉 | 2026-11-20 | 🟢 고점 근처 (26%) | 8/10 | +44%p |
 | [P](https://finviz.com/quote.ashx?t=P&p=w) | 🏆D | 2026-11-18 | 🟢 고점 근처 (11%) | 8/10 | +12%p |
 | [OKTA](https://finviz.com/quote.ashx?t=OKTA&p=w) | 🏆D | 2026-11-18 | 🟢 고점 근처 (15%) | 8/10 | +28%p |
+| [INSM](https://finviz.com/quote.ashx?t=INSM&p=w) | 🧭김종봉 | 2026-11-27 | 🟢 고점 근처 (1%) | 8/10 | +67%p |
 | [ZS](https://finviz.com/quote.ashx?t=ZS&p=w) | 🏆D | 2026-11-20 | 🟢 고점 근처 (9%) | 8/10 | +62%p |
 | [GMAB](https://finviz.com/quote.ashx?t=GMAB&p=w) | 🧭김종봉 | 2026-11-20 | 🟢 고점 근처 (23%) | 8/10 | +63%p |
 | [GKOS](https://finviz.com/quote.ashx?t=GKOS&p=w) | 🏆D | 2026-12-09 | 🟢 고점 근처 (6%) | 8/10 | +78%p |
@@ -223,6 +224,7 @@
 | [A](https://finviz.com/quote.ashx?t=A&p=w) | 🏆D | 2026-11-23 | 🟢 고점 근처 (14%) | 4/10 | +20%p |
 | [DDOG](https://finviz.com/quote.ashx?t=DDOG&p=w) | 🏆D | 2026-12-14 | 🟢 고점 근처 (17%) | 4/10 | -17%p |
 | [MRNA](https://finviz.com/quote.ashx?t=MRNA&p=w) | 🏆D | 2026-12-29 | 🟢 고점 근처 (12%) | 4/10 | +46%p |
+| [BSP](https://finviz.com/quote.ashx?t=BSP&p=w) | 🏆D | 2026-12-28 | 🟢 고점 근처 (9%) | 4/10 | +42%p |
 | [FCX](https://finviz.com/quote.ashx?t=FCX&p=w) | 🏆D | 2026-12-31 | 🟢 고점 근처 (10%) | 4/10 | -8%p |
 | [SCCO](https://finviz.com/quote.ashx?t=SCCO&p=w) | 🏆D | 2026-12-31 | 🟢 고점 근처 (26%) | 4/10 | -16%p |
 | [QNT](https://finviz.com/quote.ashx?t=QNT&p=w) | 🏆D | 2026-12-18 | 🟢 고점 근처 (26%) | 3/10 | +34%p |
