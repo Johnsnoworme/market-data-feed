@@ -3902,6 +3902,32 @@
       ]
     },
     {
+      "ticker": "BSP",
+      "kind": "D",
+      "src": "T",
+      "date": "2026-12-28",
+      "name": "Bending Spoons S.p.A",
+      "sector": "Technology",
+      "chg": "+4.15%",
+      "close": 42.75,
+      "high": 43.88,
+      "low": 31.48,
+      "retr": 9.1,
+      "zone": "🟢 고점 근처 (0~30%)",
+      "alert": false,
+      "order": 1,
+      "lv": {
+        "30": 40.16,
+        "50": 37.68,
+        "70": 35.2
+      },
+      "weeks": 0,
+      "since": -0.6,
+      "kinds": [
+        "D"
+      ]
+    },
+    {
       "ticker": "FCX",
       "kind": "D",
       "src": "T",
@@ -3980,5 +4006,5 @@
       ]
     }
   ],
-  "generated_utc": "2027-01-01T10:09:10.480374+00:00"
+  "generated_utc": "2027-01-01T12:39:21.550205+00:00"
 }
