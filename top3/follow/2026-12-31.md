@@ -62,11 +62,11 @@
 > | [ASML](https://finviz.com/quote.ashx?p=w&t=ASML) | Daily | 12-28 (0주 전) | 🔔 30~38.2% | 31% | 1354.29 | 1355.27 ~ 1286.6 (1320.93) | -3.4% |
 
 > [!note]- 대기 66개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> BE 29%, RKT 29%, JBL 29%, JCI 28%, SMDS 28%, PNC 27% 📏, QNT 26%, MAR 26%, CHWY 26%, SCCO 26%, ACM 26%, FRHC 23%, HPQ 23%, BEKE 22%, MSTR 22%, XP 22%, NTES 20%, SHOP 20%, ANT 20%, TLK 19%, TECK 19%, SKM 19%, DLTR 19%, U 18%, HDB 17%, DDOG 17%, IONQ 17%, PCG 16%, ALKS 16%, HTHT 16%, ARGX 15%, OKTA 15%, LSCC 15%, AVGO 15%, AKAM 14%, A 14%, ESLT 13%, CRWD 13%, MRNA 12%, SNY 12%, GNRC 12%, P 11%, CHTR 11%, PSX 11%, LI 10%, FCX 10%, DRI 10%, VOD 10%, SAIL 10%, S 9%, ZS 9%, PANW 9%, NET 9%, BSP 9%, PAYC 9%, PKX 8%, MOH 7%, GKOS 6%, NTSK 6%, APP 6%, FROG 4%, RBLX 4%, RBRK 4%, BEP 3%, INSM 1%, MOD 1%
+> BE 29%, RKT 29%, JBL 29%, JCI 28%, SMDS 28%, PNC 27% 📏, QNT 26%, MAR 26%, CHWY 26%, SCCO 26%, ACM 26%, FRHC 23%, HPQ 23%, BEKE 22%, MSTR 22%, XP 22%, NTES 20%, SHOP 20%, ANT 20%, TLK 19%, TECK 19%, SKM 19%, DLTR 19%, U 18%, HDB 17%, DDOG 17%, IONQ 17%, PCG 16%, ALKS 16%, HTHT 16%, ARGX 15%, OKTA 15%, LSCC 15%, AVGO 15%, AKAM 14%, A 14%, ESLT 13%, CRWD 13%, MRNA 12%, SNY 12%, GNRC 12%, P 11%, CHTR 11%, PSX 11%, LI 10%, FCX 10%, DRI 10%, VOD 10%, SAIL 10%, S 9%, ZS 9%, PANW 9%, NET 9%, BSP 9%, PAYC 9%, PKX 8%, MOH 7%, GKOS 6%, NTSK 6%, APP 6%, FTNT 5%, RBLX 4%, RBRK 4%, BEP 3%, INSM 1%, MOD 1%
 
 ⚠️ 70% 이탈로 종료: QXO, NBIS, HUBS, UMC, NVDA, CRDO, STLA, DKS, ASTS, ITUB, PCVX, COIN, MAAS
 
-### 🧭 김종봉 후보 — 추적 23개 · 풀백 4개
+### 🧭 김종봉 후보 — 추적 21개 · 풀백 4개
 | 티커 | 신호 | 신호일 | 구간 | 되돌림 | 종가 | 30% ~ 70% 가격 (50%) | 신호일 이후 |
 | :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: |
 | [FERG](https://finviz.com/quote.ashx?p=w&t=FERG) | 주간 | 11-13 (7주 전) | 🔔 50~61.8% | 57% | 235.18 | 249.76 ~ 227.82 (238.79) | -8.0% |
@@ -74,9 +74,9 @@
 | [SOLS](https://finviz.com/quote.ashx?p=w&t=SOLS) | 주간 | 11-13 (7주 전) | 🔔 30~38.2% | 31% | 68.08 | 68.38 ~ 60.01 (64.2) | +3.1% |
 | [TU](https://finviz.com/quote.ashx?p=w&t=TU) | 주간 | 11-20 (6주 전) | 🔔 30~38.2% | 31% | 10.02 | 10.05 ~ 8.61 (9.33) | -8.3% |
 
-> [!note]- 대기 17개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> KYMR 28%, BBIO 26%, ACM 26%, GMAB 23%, CHWY 20%, LNG 17%, PCOR 17%, ARGX 15%, CHTR 11%, ALKS 9%, GKOS 6%, BAH 5%, APP 5%, NTSK 5%, FROG 4%, RBLX 3%, INSM 1%
+> [!note]- 대기 16개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
+> KYMR 28%, BBIO 26%, ACM 26%, GMAB 23%, CHWY 20%, LNG 17%, ARGX 15%, CHTR 11%, ALKS 9%, GKOS 6%, BAH 5%, APP 5%, NTSK 5%, FROG 4%, RBLX 3%, INSM 1%
 
-⚠️ 70% 이탈로 종료: FISV, DKS
+⚠️ 70% 이탈로 종료: DKS
 
 > 알림 = '지켜볼 자리'. 진입은 7개 룰을 차트로 직접 확인 · 옵션: 9~12개월 ATM, +100% 익절 / 6개월 안 정리, 종가 70% 이탈 = 정리 ([[2026-09-28 레이더 백테스트 보고서]])
