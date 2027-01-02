@@ -2186,32 +2186,6 @@
       ]
     },
     {
-      "ticker": "FTNT",
-      "kind": "D",
-      "src": "T",
-      "date": "2026-12-04",
-      "name": "Fortinet Inc.",
-      "sector": "Technology",
-      "chg": "+8.31%",
-      "close": 213.67,
-      "high": 219.0,
-      "low": 118.62,
-      "retr": 5.3,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 188.89,
-        "50": 168.81,
-        "70": 148.73
-      },
-      "weeks": 4,
-      "since": 19.9,
-      "kinds": [
-        "D"
-      ]
-    },
-    {
       "ticker": "AKAM",
       "kind": "D",
       "src": "T",
@@ -4006,5 +3980,5 @@
       ]
     }
   ],
-  "generated_utc": "2027-01-02T03:32:02.677044+00:00"
+  "generated_utc": "2027-01-02T03:41:11.180867+00:00"
 }
