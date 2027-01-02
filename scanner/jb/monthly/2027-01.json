@@ -1,0 +1,67 @@
+{
+  "month": "2027-01",
+  "tickers": {
+    "NTSK": {
+      "name": "Netskope, Inc.",
+      "sector": "Technology",
+      "first": "01/01",
+      "weeks": [
+        "01/01"
+      ],
+      "last": "01/01",
+      "score": 34.3,
+      "up": 82.7,
+      "near": true
+    },
+    "APP": {
+      "name": "AppLovin",
+      "sector": "Communication Services",
+      "first": "01/01",
+      "weeks": [
+        "01/01"
+      ],
+      "last": "01/01",
+      "score": 32.5,
+      "up": 41.6,
+      "near": true
+    },
+    "ALKS": {
+      "name": "Alkermes plc",
+      "sector": "Healthcare",
+      "first": "01/01",
+      "weeks": [
+        "01/01"
+      ],
+      "last": "01/01",
+      "score": 29.7,
+      "up": 44.7,
+      "near": true
+    },
+    "CHTR": {
+      "name": "Charter Communications",
+      "sector": "Communication Services",
+      "first": "01/01",
+      "weeks": [
+        "01/01"
+      ],
+      "last": "01/01",
+      "score": 28.9,
+      "up": 38.0,
+      "near": true
+    },
+    "CHWY": {
+      "name": "Chewy, Inc.",
+      "sector": "Consumer Cyclical",
+      "first": "01/01",
+      "weeks": [
+        "01/01"
+      ],
+      "last": "01/01",
+      "score": 21.7,
+      "up": 30.8,
+      "near": true
+    }
+  },
+  "version": 3,
+  "last_week": "2027-01-01"
+}
