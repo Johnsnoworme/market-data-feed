@@ -2,7 +2,7 @@
 
 ## 🌤️ 시장 날씨: 🔴 폭풍 → 🛍️ 빅 세일 모드
 > 좋은 종목(⭐워치·✅숫자)이 공포로 크게 빠진 것 우선. 단 바닥 신호(🧲 매집·저점 방어·지수보다 덜 빠짐)가 보일 때만, 나눠서
-> QQQ 고점 대비 -12.6% · 최근 20일 -0.4% · 대장주 8개 중 지수보다 강함 5개 (AAPL, AMZN, META, AVGO, TSLA) · Fear & Greed 40.7 Fear · 🟢공포 후보 0개
+> QQQ 고점 대비 -12.6% · 최근 20일 -0.4% · 대장주 8개 중 지수보다 강함 4개 (AAPL, AMZN, AVGO, TSLA) · Fear & Greed 40.7 Fear · 🟢공포 후보 0개
 
 > 가격·거래량만 본다 (이동평균 없음). 읽는 법 → 옵시디언 [[📖 한 방 대시보드 설명서]]. 매수 추천이 아니다.
 
@@ -81,7 +81,6 @@
 | [AMD](https://finviz.com/quote.ashx?t=AMD&p=w) | 🔔 62~70% 방어선 (66%) | -28% | -14%p | 5/10 | 🔔 눌림 구간 |
 | [GOOGL](https://finviz.com/quote.ashx?t=GOOGL&p=w) | ⚠️ 70% 이탈 (91%) | -30% | -6%p | 6/10 |  |
 | [HOOD](https://finviz.com/quote.ashx?t=HOOD&p=w) | 🔔 50~62% (52%) | -44% | -26%p | 4/10 | 🟢 크게 빠짐 🔔 눌림 구간 |
-| [META](https://finviz.com/quote.ashx?t=META&p=w) | 🟢 고점 근처 (30%) | -10% | +8%p | 5/10 |  |
 | [MSTR](https://finviz.com/quote.ashx?t=MSTR&p=w) | 🟢 고점 근처 (22%) | -67% | -50%p | 5/10 | 🟢 크게 빠짐 |
 | [NVDA](https://finviz.com/quote.ashx?t=NVDA&p=w) | ⬇️ 1파 저점 아래 (187%) | -44% | -31%p | 3/10 | 🟢 크게 빠짐 |
 | [PLTR](https://finviz.com/quote.ashx?t=PLTR&p=w) | 🟢 고점 근처 (6%) | -1% | +21%p | 5/10 | 🔥 지수보다 강함 |
