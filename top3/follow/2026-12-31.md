@@ -75,7 +75,7 @@
 | [TU](https://finviz.com/quote.ashx?p=w&t=TU) | 주간 | 11-20 (6주 전) | 🔔 30~38.2% | 31% | 10.02 | 10.05 ~ 8.61 (9.33) | -8.3% |
 
 > [!note]- 대기 17개 (아직 30% 전 또는 신고가 · 📏 = 1파가 8% 미만이라 알림 제외)
-> KYMR 28%, CHWY 26%, BBIO 26%, ACM 26%, GMAB 23%, LNG 17%, PCOR 17%, ALKS 16%, ARGX 15%, CHTR 11%, GKOS 6%, APP 6%, BAH 5%, NTSK 5%, FROG 4%, RBLX 3%, INSM 1%
+> KYMR 28%, BBIO 26%, ACM 26%, GMAB 23%, CHWY 20%, LNG 17%, PCOR 17%, ARGX 15%, CHTR 11%, ALKS 9%, GKOS 6%, BAH 5%, APP 5%, NTSK 5%, FROG 4%, RBLX 3%, INSM 1%
 
 ⚠️ 70% 이탈로 종료: FISV, DKS
 
