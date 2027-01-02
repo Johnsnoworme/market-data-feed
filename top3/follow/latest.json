@@ -3096,32 +3096,6 @@
       ]
     },
     {
-      "ticker": "BAH",
-      "kind": "J",
-      "src": "J",
-      "date": "2026-12-11",
-      "name": "Booz Allen Hamilton Holding Corporation",
-      "sector": "",
-      "chg": "",
-      "close": 109.92,
-      "high": 112.59,
-      "low": 58.65,
-      "retr": 5.0,
-      "zone": "🟢 고점 근처 (0~30%)",
-      "alert": false,
-      "order": 1,
-      "lv": {
-        "30": 96.41,
-        "50": 85.62,
-        "70": 74.83
-      },
-      "weeks": 3,
-      "since": 2.3,
-      "kinds": [
-        "J"
-      ]
-    },
-    {
       "ticker": "ORCL",
       "kind": "D",
       "src": "T",
@@ -3931,7 +3905,7 @@
       "ticker": "FCX",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "name": "Freeport-McMoRan Inc",
       "sector": "Basic Materials",
       "chg": "+12.53%",
@@ -3957,7 +3931,7 @@
       "ticker": "SCCO",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "name": "Southern Copper Corp",
       "sector": "Basic Materials",
       "chg": "+4.53%",
@@ -3983,7 +3957,7 @@
       "ticker": "TECK",
       "kind": "D",
       "src": "T",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "name": "Teck Resources Ltd",
       "sector": "Basic Materials",
       "chg": "+4.35%",
@@ -4006,5 +3980,5 @@
       ]
     }
   ],
-  "generated_utc": "2027-01-01T12:39:21.550205+00:00"
+  "generated_utc": "2027-01-02T02:05:29.331927+00:00"
 }
