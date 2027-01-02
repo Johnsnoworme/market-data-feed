@@ -1,3 +1,5 @@
-2027-01-01 21:44 UTC · Gemini 키 있음
+2027-01-02 02:15 UTC · Gemini 키 있음
 소수몽키: 목록 10개 읽음 · 위 3개: g5cqGRALSe4 1일 전 / idp89EgIpJA 2일 전 / p_g2IAvye2A 3일 전
-성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: gTVqwayNGpc 1일 전 / GbYGk6RHGzs 3일 전 / DtxzjT6uBac 5일 전
+성상현 (매크로비욘드): 목록 10개 읽음 · 위 3개: 5Pjvknw56c8 15분 전 / gTVqwayNGpc 1일 전 / GbYGk6RHGzs 3일 전
+   사용할 Gemini 모델: gemini-3.8-flash, gemini-2.5-flash, gemini-flash-latest, gemini-omni-flash-preview, gemini-omni-1.2-flash
+   ✅ 요약: 성상현 (매크로비욘드) · 5Pjvknw56c8 · [27년 자산시장 전망] 내년 봄 무서운 소식 뜬다 팔기 전에 '이것'부터 하세요｜성상현의 매크로비욘드
